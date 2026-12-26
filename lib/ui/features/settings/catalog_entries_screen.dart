@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 
 import '../../../data/repositories/readlog_repository.dart';
+import '../../../l10n/catalog_labels.dart';
 import '../../../l10n/context_localizations.dart';
 import 'settings_search_index.dart';
 
@@ -121,7 +122,7 @@ class _CatalogEntriesSettingsScreenState
                               Icons.drag_handle_rounded,
                               color: Theme.of(context).colorScheme.outline,
                             ),
-                      title: Text(name),
+                      title: Text(widget.kind == CatalogEntryKind.genre ? catalogGenreLabel(context, name) : name),
                       subtitle: Text(l10n.catalogBookCount(count)),
                       onTap: _isSelecting
                           ? () => _toggleSelection(name)

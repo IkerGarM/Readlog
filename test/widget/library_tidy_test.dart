@@ -63,6 +63,7 @@ void main() {
           GlobalCupertinoLocalizations.delegate,
         ],
         supportedLocales: AppLocalizations.supportedLocales,
+  locale: const Locale('es'),
         home: LibraryTidyScreen(repository: repository),
       ),
     );

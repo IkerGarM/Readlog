@@ -124,6 +124,7 @@ void main() {
           GlobalCupertinoLocalizations.delegate,
         ],
         supportedLocales: AppLocalizations.supportedLocales,
+  locale: const Locale('es'),
         home: Builder(
           builder: (context) => Scaffold(
             body: TextButton(

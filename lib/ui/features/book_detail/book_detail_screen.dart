@@ -19,6 +19,7 @@ import '../../../data/services/spine_image_editor.dart';
 import '../../../domain/models/book.dart';
 import '../../../domain/use_cases/cover_color.dart';
 import '../../../domain/models/reading_activity.dart';
+import '../../../l10n/catalog_labels.dart';
 import '../../../l10n/context_localizations.dart';
 import '../../core/widgets/book_cover_widget.dart';
 import 'spine_image_editor_dialog.dart';
@@ -987,7 +988,7 @@ class _BookDetailScreenState extends State<BookDetailScreen> {
                           ),
                           items: [
                             for (final f in BookFormat.values)
-                              DropdownMenuItem(value: f, child: Text(f.label)),
+                              DropdownMenuItem(value: f, child: Text(f.localizedLabel(context))),
                           ],
                           onChanged: (v) {
                             if (v != null) setModalState(() => format = v);
@@ -1341,7 +1342,10 @@ class _BookInfoTab extends StatelessWidget {
           Wrap(
             spacing: 8,
             runSpacing: 6,
-            children: [for (final g in book.genres) Chip(label: Text(g))],
+            children: [
+                for (final g in book.genres)
+                  Chip(label: Text(catalogGenreLabel(context, g))),
+              ],
           ),
           const SizedBox(height: 12),
         ],
@@ -1368,12 +1372,12 @@ class _BookInfoTab extends StatelessWidget {
             children: [
               ListTile(
                 title: Text(context.l10n.format),
-                trailing: Text(book.format.label),
+                trailing: Text(book.format.localizedLabel(context)),
               ),
               ListTile(
                 title: Text(context.l10n.language),
                 trailing: Text(
-                  ReadlogCatalogs.languageLabel(book.languageCode),
+                  catalogLanguageLabel(context, book.languageCode),
                 ),
               ),
               if (book.bestIsbn != null)
@@ -1605,7 +1609,7 @@ class _BookPurchasesTab extends StatelessWidget {
           Card(
             margin: const EdgeInsets.only(bottom: 8),
             child: ListTile(
-              title: Text(p.kind.label),
+              title: Text(p.kind.localizedLabel(context)),
               subtitle: Text(
                 [
                   if (p.storeOrPerson != null) p.storeOrPerson!,

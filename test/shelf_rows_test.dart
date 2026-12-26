@@ -33,6 +33,7 @@ Widget host(Widget child) => MaterialApp(
     GlobalCupertinoLocalizations.delegate,
   ],
   supportedLocales: AppLocalizations.supportedLocales,
+  locale: const Locale('es'),
   home: Scaffold(
     body: SingleChildScrollView(
       child: Align(

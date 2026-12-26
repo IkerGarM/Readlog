@@ -5,6 +5,7 @@ import 'package:share_plus/share_plus.dart';
 import '../../../core/constants/catalogs.dart';
 import '../../../data/repositories/readlog_repository.dart';
 import '../../../domain/models/goal_and_profile.dart';
+import '../../../l10n/catalog_labels.dart';
 import '../../../l10n/context_localizations.dart';
 import '../../core/widgets/book_cover_widget.dart';
 import 'library_view_model.dart';
@@ -221,7 +222,7 @@ class _ShelfDetailScreenState extends State<ShelfDetailScreen> {
           ),
           for (final opt in BookSortOption.values)
             ListTile(
-              title: Text(opt.label),
+              title: Text(opt.localizedLabel(context)),
               trailing: shelf.preferredSortCode == opt.code
                   ? const Icon(Icons.check_rounded)
                   : null,

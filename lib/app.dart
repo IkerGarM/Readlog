@@ -231,6 +231,7 @@ class _ReadlogAppState extends State<ReadlogApp> with WidgetsBindingObserver {
             GlobalCupertinoLocalizations.delegate,
           ],
           supportedLocales: AppLocalizations.supportedLocales,
+          locale: Locale(widget.repository.settings.localeCode),
           theme: ReadlogTheme.buildTheme(widget.repository.settings),
           builder: (context, child) => Stack(
             fit: StackFit.expand,

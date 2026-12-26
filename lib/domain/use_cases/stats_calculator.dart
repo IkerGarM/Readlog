@@ -362,10 +362,10 @@ class StatsCalculator {
     final formatCounts = <String, int>{};
     final languageCounts = <String, int>{};
     final pageBuckets = <String, int>{
-      '< 200 pág.': 0,
-      '200–399 pág.': 0,
-      '400–599 pág.': 0,
-      '600+ pág.': 0,
+      'lt200': 0,
+      'b200_399': 0,
+      'b400_599': 0,
+      'gte600': 0,
     };
     final ratingBuckets = <String, int>{};
 
@@ -381,20 +381,26 @@ class StatsCalculator {
           authorCounts[a.trim()] = (authorCounts[a.trim()] ?? 0) + 1;
         }
       }
-      formatCounts[b.format.label] = (formatCounts[b.format.label] ?? 0) + 1;
-      final langLabel = ReadlogCatalogs.languageLabel(b.languageCode);
-      languageCounts[langLabel] = (languageCounts[langLabel] ?? 0) + 1;
+      formatCounts[b.format.code] = (formatCounts[b.format.code] ?? 0) + 1;
+      final langCode = (b.languageCode ?? '')
+          .trim()
+          .toLowerCase()
+          .split('-')
+          .first
+          .split('_')
+          .first;
+      languageCounts[langCode] = (languageCounts[langCode] ?? 0) + 1;
 
       final p = b.pageCount;
       if (p != null && p > 0) {
         if (p < 200) {
-          pageBuckets['< 200 pág.'] = pageBuckets['< 200 pág.']! + 1;
+          pageBuckets['lt200'] = pageBuckets['lt200']! + 1;
         } else if (p < 400) {
-          pageBuckets['200–399 pág.'] = pageBuckets['200–399 pág.']! + 1;
+          pageBuckets['b200_399'] = pageBuckets['b200_399']! + 1;
         } else if (p < 600) {
-          pageBuckets['400–599 pág.'] = pageBuckets['400–599 pág.']! + 1;
+          pageBuckets['b400_599'] = pageBuckets['b400_599']! + 1;
         } else {
-          pageBuckets['600+ pág.'] = pageBuckets['600+ pág.']! + 1;
+          pageBuckets['gte600'] = pageBuckets['gte600']! + 1;
         }
       }
       if (b.rating != null && b.rating! > 0) {

@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 
 import '../../../data/repositories/readlog_repository.dart';
 import '../../../domain/models/shelf.dart';
+import '../../../l10n/catalog_labels.dart';
 import '../../../l10n/context_localizations.dart';
 import '../settings/catalog_entries_screen.dart';
 import '../settings/shelves_settings_screen.dart';
@@ -170,7 +171,7 @@ class _LibraryCatalogManagerState extends State<LibraryCatalogManager>
         final name = entries[index];
         return ListTile(
           key: ValueKey('${kind.name}:$name'),
-          title: Text(name),
+          title: Text(kind == _CatalogKind.genre ? catalogGenreLabel(context, name) : name),
           trailing: PopupMenuButton<_CatalogAction>(
             onSelected: (action) {
               if (action == _CatalogAction.rename) {

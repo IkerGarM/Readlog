@@ -9,6 +9,7 @@ import 'package:share_plus/share_plus.dart';
 import '../../../data/repositories/readlog_repository.dart';
 import '../../../domain/models/book.dart';
 import '../../../domain/use_cases/stats_calculator.dart';
+import '../../../l10n/catalog_labels.dart';
 import '../../../l10n/context_localizations.dart';
 import 'past_summaries_screen.dart';
 import 'summary_image.dart';
@@ -416,7 +417,7 @@ class _StatsScreenState extends State<StatsScreen> {
                       children: [
                         for (final f in BookFormat.values)
                           FilterChip(
-                            label: Text(f.label),
+                            label: Text(f.localizedLabel(context)),
                             selected: temp.formats.contains(f.code),
                             onSelected: (sel) {
                               final next = {...temp.formats};
@@ -662,7 +663,7 @@ class _MilestonesTab extends StatelessWidget {
                   ),
                   const SizedBox(height: 6),
                   Text(
-                    '${next.first.title}: ${next.first.currentValue} / ${next.first.nextThreshold} ${next.first.unit}',
+                    '${milestoneTitle(context, next.first.id)}: ${next.first.currentValue} / ${next.first.nextThreshold} ${milestoneUnit(context, next.first.id)}',
                   ),
                   const SizedBox(height: 8),
                   LinearProgressIndicator(
@@ -688,7 +689,7 @@ class _MilestonesTab extends StatelessWidget {
                     mainAxisAlignment: MainAxisAlignment.spaceBetween,
                     children: [
                       Text(
-                        m.title,
+                        milestoneTitle(context, m.id),
                         style: const TextStyle(fontWeight: FontWeight.bold),
                       ),
                       Chip(
@@ -703,7 +704,7 @@ class _MilestonesTab extends StatelessWidget {
                     ],
                   ),
                   Text(
-                    m.description,
+                    milestoneDescription(context, m.id),
                     style: Theme.of(context).textTheme.bodySmall,
                   ),
                   const SizedBox(height: 8),
@@ -715,10 +716,10 @@ class _MilestonesTab extends StatelessWidget {
                   const SizedBox(height: 4),
                   Text(
                     m.nextThreshold != null
-                        ? '${m.currentValue} / ${m.nextThreshold} ${m.unit}'
+                        ? '${m.currentValue} / ${m.nextThreshold} ${milestoneUnit(context, m.id)}'
                         : context.l10n.milestoneCompleted(
                             m.currentValue,
-                            m.unit,
+                            milestoneUnit(context, m.id),
                           ),
                     style: Theme.of(context).textTheme.bodySmall,
                   ),
@@ -763,6 +764,7 @@ class _BooksBreakdownTab extends StatelessWidget {
         _DistributionCard(
           title: context.l10n.booksByGenre,
           counts: stats.genreCounts,
+          mapLabel: catalogGenreLabel,
         ),
         _DistributionCard(
           title: context.l10n.booksByAuthor,
@@ -771,14 +773,18 @@ class _BooksBreakdownTab extends StatelessWidget {
         _DistributionCard(
           title: context.l10n.formatDistribution,
           counts: stats.formatCounts,
+          mapLabel: (ctx, code) =>
+              BookFormat.fromCode(code).localizedLabel(ctx),
         ),
         _DistributionCard(
           title: context.l10n.languageDistribution,
           counts: stats.languageCounts,
+          mapLabel: catalogLanguageLabel,
         ),
         _DistributionCard(
           title: context.l10n.pageCountDistribution,
           counts: stats.pageBucketCounts,
+          mapLabel: pageBucketLabel,
         ),
         _DistributionCard(
           title: context.l10n.ratingDistribution,
@@ -958,10 +964,15 @@ class _StatMetricCard extends StatelessWidget {
 }
 
 class _DistributionCard extends StatelessWidget {
-  const _DistributionCard({required this.title, required this.counts});
+  const _DistributionCard({
+    required this.title,
+    required this.counts,
+    this.mapLabel,
+  });
 
   final String title;
   final Map<String, int> counts;
+  final String Function(BuildContext, String)? mapLabel;
 
   @override
   Widget build(BuildContext context) {
@@ -991,7 +1002,10 @@ class _DistributionCard extends StatelessWidget {
                         mainAxisAlignment: MainAxisAlignment.spaceBetween,
                         children: [
                           Expanded(
-                            child: Text(e.key, overflow: TextOverflow.ellipsis),
+                            child: Text(
+                              mapLabel?.call(context, e.key) ?? e.key,
+                              overflow: TextOverflow.ellipsis,
+                            ),
                           ),
                           Text(
                             '${e.value} (${total == 0 ? 0 : ((e.value / total) * 100).round()}%)',

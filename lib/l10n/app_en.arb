@@ -1,0 +1,2206 @@
+{
+  "@@locale": "en",
+  "addBook": "Add book",
+  "library": "Library",
+  "statistics": "Statistics",
+  "explore": "Explore",
+  "profile": "Profile",
+  "add": "Add",
+  "save": "Save",
+  "driveSyncTooltip": "Drive: {state}",
+  "@driveSyncTooltip": {
+    "placeholders": {
+      "state": {
+        "type": "String"
+      }
+    }
+  },
+  "decoration": "Decoration",
+  "shelfDecorationTooltip": "Add decoration to the shelf",
+  "decorationEditTooltip": "{decoration} (tap to edit)",
+  "@decorationEditTooltip": {
+    "placeholders": {
+      "decoration": {
+        "type": "String"
+      }
+    }
+  },
+  "searchBooksHint": "Search by title, author or ISBN...",
+  "selectedCount": "{count} selected",
+  "@selectedCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "selectAll": "Select all",
+  "cancelSelection": "Cancel selection",
+  "closeSearch": "Close search",
+  "searchInBooks": "Search your books",
+  "sortAndFilter": "Sort and filter",
+  "moreOptions": "More options",
+  "selectBooks": "Select books",
+  "shelvesAndDisplay": "Shelves and display",
+  "newShelf": "New shelf",
+  "series": "Series",
+  "quotesAndNotes": "Quotes and notes",
+  "purchaseRecords": "Purchase records",
+  "quotesCount": "Quotes and notes ({count})",
+  "@quotesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "purchasesCount": "Purchases ({count})",
+  "@purchasesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "moveShelf": "Move shelf",
+  "format": "Format",
+  "language": "Language",
+  "addGenre": "Add genre",
+  "addTag": "Add tag",
+  "stack": "Stack",
+  "delete": "Delete",
+  "moveSelectedBooksTo": "Move selected books to...",
+  "changeFormat": "Change format",
+  "assignLanguage": "Assign language",
+  "newGenreOptional": "New genre (optional)",
+  "cancel": "Cancel",
+  "create": "Create",
+  "tagName": "Tag name",
+  "apply": "Apply",
+  "newShelfName": "Shelf name",
+  "shelfShareTitle": "Shelf \"{shelf}\" on Readlog ({count} books):",
+  "@shelfShareTitle": {
+    "placeholders": {
+      "shelf": {
+        "type": "String"
+      },
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "sortShelfTitle": "Sort \"{shelf}\"",
+  "@sortShelfTitle": {
+    "placeholders": {
+      "shelf": {
+        "type": "String"
+      }
+    }
+  },
+  "resetManual": "Reset to Manual",
+  "applyOrder": "Apply order",
+  "customizeShelfTitle": "Customize \"{shelf}\"",
+  "@customizeShelfTitle": {
+    "placeholders": {
+      "shelf": {
+        "type": "String"
+      }
+    }
+  },
+  "chooseIcon": "Choose icon",
+  "chooseColor": "Choose color",
+  "chooseShelfBoardColor": "Choose shelf board color",
+  "reset": "Reset",
+  "saveCustomization": "Save customization",
+  "bookNooksTitle": "Book Nooks · {shelf}",
+  "@bookNooksTitle": {
+    "placeholders": {
+      "shelf": {
+        "type": "String"
+      }
+    }
+  },
+  "bookNooksDescription": "Add decorative objects on your shelf board (all unlocked).",
+  "editDecoration": "Edit decoration",
+  "editCorners": "Edit corners",
+  "cornerEditTitle": "Corner edit mode",
+  "cornerEditHint": "Tap + to add a decoration. Tap one to resize it or long-press to move it.",
+  "cornerEditDone": "Done!",
+  "removeDecoration": "Remove decoration",
+  "horizontalPosition": "Horizontal position on the board",
+  "size": "Size",
+  "remove": "Remove",
+  "clearAll": "Clear all",
+  "sortBy": "Sort by",
+  "byShelf": "By shelf",
+  "byFormat": "By format",
+  "byAuthors": "By authors",
+  "byGenres": "By genres",
+  "byDate": "By date",
+  "onlyBooksWithoutPageCount": "Show only books without page counts",
+  "displayMode": "Display mode",
+  "layout": "Layout",
+  "bookHeight": "Book height",
+  "spacing": "Spacing",
+  "progressAndRatingIndicators": "Progress and rating indicators",
+  "progressInReadingBooks": "Progress on Reading books",
+  "progressInToReadBooks": "Progress on To Read books",
+  "ratingInFinishedBooks": "Rating on Finished books",
+  "progressInAbandonedBooks": "Progress on Abandoned books",
+  "visualElements": "Visual elements",
+  "bookCountPerShelf": "Book count per shelf",
+  "goalBadges": "Goal badges",
+  "favoriteBadges": "Favorite badges",
+  "shelfColors": "Shelf colors",
+  "shareShelf": "Share shelf",
+  "sortBooks": "Sort books",
+  "customizeShelf": "Customize shelf",
+  "emptyShelf": "No books in \"{shelf}\" yet.",
+  "@emptyShelf": {
+    "placeholders": {
+      "shelf": {
+        "type": "String"
+      }
+    }
+  },
+  "noMatchingBooks": "No books match your search or filters.",
+  "pageAbbreviation": "{count} p.",
+  "@pageAbbreviation": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "bookListStatus": "Status: {status}",
+  "@bookListStatus": {
+    "placeholders": {
+      "status": {
+        "type": "String"
+      }
+    }
+  },
+  "bookListGenre": "Genre: {genre}",
+  "@bookListGenre": {
+    "placeholders": {
+      "genre": {
+        "type": "String"
+      }
+    }
+  },
+  "libraryReady": "Your library is ready",
+  "libraryEmptyDescription": "Scan an ISBN, search online or add your first book manually to organize your shelves and log readings.",
+  "addFirstBook": "Add first book",
+  "shareShelfBookLine": "• {title} — {author}",
+  "@shareShelfBookLine": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      },
+      "author": {
+        "type": "String"
+      }
+    }
+  },
+  "shelf": "Shelf",
+  "shelfNotFound": "Shelf not found.",
+  "filterInShelf": "Filter in this shelf...",
+  "stackBooks": "Stack books",
+  "exitSelection": "Exit selection",
+  "noBooksInShelf": "No books in \"{shelf}\".",
+  "@noBooksInShelf": {
+    "placeholders": {
+      "shelf": {
+        "type": "String"
+      }
+    }
+  },
+  "manualSort": "Manual",
+  "createSeries": "Create series",
+  "seriesBooksCount": "{count} books",
+  "@seriesBooksCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "standaloneBooks": "Standalone",
+  "standaloneBooksCount": "{count} books without a series",
+  "@standaloneBooksCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "newSeries": "New series",
+  "seriesName": "Series name",
+  "quotes": "Quotes",
+  "quote": "Quote",
+  "note": "Note",
+  "notes": "Notes",
+  "newQuoteNote": "New quote/note",
+  "searchQuotesHint": "Search quotes, notes or titles...",
+  "all": "All",
+  "noQuotesNotes": "No quotes or notes logged yet.",
+  "deletedBook": "Deleted book",
+  "pageNumber": "p. {page}",
+  "@pageNumber": {
+    "placeholders": {
+      "page": {
+        "type": "int"
+      }
+    }
+  },
+  "newQuoteOrNote": "New quote or note",
+  "book": "Book",
+  "content": "Content",
+  "optionalPage": "Page (optional)",
+  "searchPurchaseHint": "Search by book or store...",
+  "purchasesTotal": "Total logged in purchases",
+  "noPurchaseRecords": "No records yet. You can add purchases, loans or gifts from any book's page.",
+  "readingGoals": "Reading goals",
+  "newGoal": "New goal",
+  "createFirstGoal": "Create first goal",
+  "goalTitleFallback": "{metric} goal ({period})",
+  "@goalTitleFallback": {
+    "placeholders": {
+      "metric": {
+        "type": "String"
+      },
+      "period": {
+        "type": "String"
+      }
+    }
+  },
+  "goalDateRange": "{start} – {end} · {activity}",
+  "@goalDateRange": {
+    "placeholders": {
+      "start": {
+        "type": "String"
+      },
+      "end": {
+        "type": "String"
+      },
+      "activity": {
+        "type": "String"
+      }
+    }
+  },
+  "goalProgress": "{current} of {target} {metric} ({percent}%)",
+  "@goalProgress": {
+    "placeholders": {
+      "current": {
+        "type": "int"
+      },
+      "target": {
+        "type": "int"
+      },
+      "metric": {
+        "type": "String"
+      },
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "editGoal": "Edit goal",
+  "whatToCount": "What to count",
+  "period": "Period",
+  "thisMonth": "This month",
+  "next30Days": "Next 30 days",
+  "restOfYear": "Rest of the year",
+  "targetAndName": "Amount and name",
+  "targetAmount": "Target amount",
+  "estimatedPace": "Estimated required pace: ~{pace} {metric} per month",
+  "@estimatedPace": {
+    "placeholders": {
+      "pace": {
+        "type": "String"
+      },
+      "metric": {
+        "type": "String"
+      }
+    }
+  },
+  "optionalName": "Optional name",
+  "pinToProfile": "Pin to profile",
+  "ringColor": "Ring color",
+  "chooseSpecificBooks": "Choose specific books (optional)",
+  "personalNote": "Personal note",
+  "saveGoal": "Save goal",
+  "shareProfile": "Share profile",
+  "settings": "Settings",
+  "view": "View",
+  "createReadingGoal": "Create your reading goal",
+  "createGoal": "Create goal",
+  "completedPercent": "{percent}% completed",
+  "@completedPercent": {
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "detail": "Detail",
+  "bookNotFound": "Book not found.",
+  "removeFavorite": "Remove from favorites",
+  "markFavorite": "Mark as favorite",
+  "privateBook": "Private book",
+  "visibleBook": "Visible book",
+  "editBookDetails": "Edit details",
+  "startReread": "Start reread",
+  "changeCover": "Change cover",
+  "customSpine": "Upload/adjust real spine",
+  "takeSpinePhoto": "Take spine photo",
+  "editSpinePhoto": "Adjust spine photo",
+  "rotateSpinePhoto": "Rotate 90°",
+  "spineCrop": "Crop",
+  "spineBrightness": "Brightness",
+  "spineSaturation": "Saturation",
+  "imageCouldNotBeEdited": "The selected image could not be processed.",
+  "spineImagePickFailed": "The spine photo could not be opened or saved.",
+  "deleteBook": "Delete book",
+  "readingProgress": "Progress: {current} / {total} p. ({percent}%)",
+  "@readingProgress": {
+    "placeholders": {
+      "current": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      },
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "currentPage": "Current page: {page}",
+  "@currentPage": {
+    "placeholders": {
+      "page": {
+        "type": "int"
+      }
+    }
+  },
+  "logReading": "Log reading",
+  "pause": "Pause",
+  "start": "Start",
+  "bookInfoTab": "Details",
+  "sessionsTab": "Sessions",
+  "purchasesLoansTab": "Purchases / Loans",
+  "readingSessionTitle": "Log reading session",
+  "audiobookSession": "Listening session (audiobook)",
+  "durationMinutes": "Duration (min)",
+  "pageReached": "Page reached (before: {page})",
+  "@pageReached": {
+    "placeholders": {
+      "page": {
+        "type": "int"
+      }
+    }
+  },
+  "shortNoteOptional": "Short note (optional)",
+  "saveSession": "Save session",
+  "addQuoteOrNote": "Add quote or note",
+  "text": "Text",
+  "purchaseLoanGiftTitle": "Log purchase / loan / gift",
+  "purchase": "Purchase",
+  "loan": "Loan",
+  "gift": "Gift",
+  "priceOptional": "Price (optional)",
+  "storeOrPerson": "Store or person",
+  "saveChanges": "Save changes",
+  "description": "Description",
+  "genres": "Genres",
+  "tags": "Tags",
+  "isbn": "ISBN",
+  "publisher": "Publisher",
+  "publication": "Publication",
+  "seriesNameLabel": "Series",
+  "readingStart": "Reading start",
+  "readingFinish": "Finish",
+  "readingHistory": "Readings and rereads",
+  "readNumber": "Reading {number}",
+  "@readNumber": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "readStartedAt": "Start: {date}",
+  "@readStartedAt": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "readFinishedAt": "End: {date}",
+  "@readFinishedAt": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "firstReadingSession": "Log first session",
+  "readingSessionSummary": "{pages} p. · {minutes} min",
+  "@readingSessionSummary": {
+    "placeholders": {
+      "pages": {
+        "type": "int"
+      },
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "noBookQuotes": "No quotes or notes for this book.",
+  "pageNumberFull": "Page {page}",
+  "@pageNumberFull": {
+    "placeholders": {
+      "page": {
+        "type": "int"
+      }
+    }
+  },
+  "registerPurchaseLoan": "Log purchase / loan",
+  "noBookPurchases": "No purchase or loan records.",
+  "title": "Title",
+  "authorsSeparatedByComma": "Authors (separated by comma)",
+  "pages": "Pages",
+  "scanBarcode": "Scan barcode",
+  "isbnCameraOrScanner": "ISBN reading via camera or USB scanner",
+  "searchOnline": "Search online",
+  "searchTitleAuthorIsbnFilters": "Title, author or ISBN with filters",
+  "addManually": "Add manually",
+  "recommendations": "Recommendations",
+  "gutenbergOptionTitle": "Free books (Gutenberg)",
+  "gutenbergOptionSubtitle": "Public domain: download the EPUB for free",
+  "gutenbergSearchTitle": "Gutenberg",
+  "gutenbergFreeBadge": "Public domain",
+  "gutenbergDownloads": "{count} downloads",
+  "@gutenbergDownloads": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "gutenbergDownload": "Download",
+  "gutenbergRead": "Read",
+  "gutenbergImporting": "Adding…",
+  "gutenbergNoResults": "No matching free books.\nTry another title or author.",
+  "gutenbergSearchError": "Could not search Gutenberg. Try again.",
+  "gutenbergImportError": "Could not add the book. Try again.",
+  "gutenbergAddedToReading": "\"{title}\" added to To Read.",
+  "@gutenbergAddedToReading": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "done": "Done",
+  "ebookNoEpub": "This book has no EPUB file.",
+  "ebookLoadError": "Could not open the ebook. Try again.",
+  "ebookReaderSettings": "Reading settings",
+  "ebookFontSize": "Font size",
+  "ebookLineHeight": "Line height",
+  "ebookTheme": "Theme",
+  "ebookThemeLight": "Light",
+  "ebookThemeSepia": "Sepia",
+  "ebookThemeDark": "Dark",
+  "ebookUseGlobalSettings": "Use global settings",
+  "ebookSaveAsDefaults": "Save as defaults",
+  "ebookChapters": "Chapters",
+  "ebookChapterNumber": "Chapter {number}",
+  "@ebookChapterNumber": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "ebookChapterOf": "Chapter {current} of {total}",
+  "@ebookChapterOf": {
+    "placeholders": {
+      "current": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "ebookPreviousChapter": "Previous chapter",
+  "ebookNextChapter": "Next chapter",
+  "ebookAddEbook": "Add ebook",
+  "ebookAddEpubFile": "Choose EPUB file",
+  "ebookSearchGutenbergForBook": "Search free libraries",
+  "ebookRemoveEbook": "Remove ebook",
+  "ebookEpubAttached": "EPUB added to the book.",
+  "ebookEpubRemoved": "EPUB removed from the book.",
+  "ebookPickEpub": "Select a .epub file",
+  "ebookInvalidEpub": "The file is not a valid EPUB.",
+  "ebookAddDocument": "Add EPUB/PDF",
+  "ebookPickDocument": "Select a .epub or .pdf file",
+  "ebookPdfAttached": "PDF added to the book.",
+  "ebookPdfRemoved": "PDF removed from the book.",
+  "ebookInvalidPdf": "The file is not a valid PDF.",
+  "ebookReadPdf": "Read PDF",
+  "ebookRemovePdf": "Remove PDF",
+  "ebookImportFile": "Import EPUB/PDF file",
+  "ebookImportFileSubtitle": "EPUB or PDF from your device",
+  "ebookImportFileError": "Could not import the file. Try again.",
+  "documentAddedToReading": "\"{title}\" added to To Read.",
+  "@documentAddedToReading": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "pdfNoFile": "This book has no PDF file.",
+  "pdfLoadError": "Could not open the PDF. Try again.",
+  "pdfPageOf": "Page {current} of {total}",
+  "@pdfPageOf": {
+    "placeholders": {
+      "current": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "ebookQuote": "Save quote or note",
+  "ebookQuoteCopyFirst": "Select and copy the chapter text before saving the quote.",
+  "quoteSaved": "Quote saved.",
+  "ebookBookmarkAdd": "Save bookmark",
+  "ebookBookmarkRemove": "Remove bookmark from this chapter",
+  "ebookBookmarks": "Bookmarks",
+  "noBookmarksYet": "No bookmarks in this book yet.",
+  "addedToBulkQueue": "Added to batch: {title}",
+  "@addedToBulkQueue": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "pageCount": "{count} pages",
+  "@pageCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "addToLibrary": "Add to library",
+  "bookAddedToLibrary": "\"{title}\" added to your library.",
+  "@bookAddedToLibrary": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "booksAdded": "{count} books added.",
+  "@booksAdded": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "scanIsbn": "Scan ISBN",
+  "flash": "Flash",
+  "bulkMode": "Bulk mode",
+  "isbnExample": "E.g. 9788497592208",
+  "retry": "Retry",
+  "saveAll": "Save all",
+  "scanBarcodeTooltip": "Scan barcode",
+  "advancedSearchTooltip": "Advanced search",
+  "searchTitleAuthorIsbn": "Title, author or ISBN...",
+  "sortOrder": "Order: {sort}",
+  "@sortOrder": {
+    "placeholders": {
+      "sort": {
+        "type": "String"
+      }
+    }
+  },
+  "addBookNamed": "Add \"{title}\"",
+  "@addBookNamed": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "bookSavedToLibrary": "\"{title}\" saved to your library.",
+  "@bookSavedToLibrary": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "clear": "Clear",
+  "allFormats": "All",
+  "author": "Author",
+  "externalAverageRating": "Average rating (0–5)",
+  "applyFilters": "Apply filters",
+  "advancedSearch": "Advanced search",
+  "unspecified": "Unspecified",
+  "saveToLibrary": "Save to library",
+  "exploreRecommendations": "Explore & Recommendations",
+  "refresh": "Refresh",
+  "weekly": "Weekly",
+  "monthly": "Monthly",
+  "lastYear": "Last year",
+  "milestonesCount": "Milestones {unlocked}/{total}",
+  "@milestonesCount": {
+    "placeholders": {
+      "unlocked": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "goalsChip": "Goals",
+  "goalsChipProgress": "Goals {current}/{target}",
+  "@goalsChipProgress": {
+    "placeholders": {
+      "current": {
+        "type": "int"
+      },
+      "target": {
+        "type": "int"
+      }
+    }
+  },
+  "readingSummaries": "Reading summaries",
+  "statisticsFilters": "Statistics filters",
+  "monthlySummaryTitle": "{month} {year} summary",
+  "@monthlySummaryTitle": {
+    "placeholders": {
+      "month": {
+        "type": "String"
+      },
+      "year": {
+        "type": "int"
+      }
+    }
+  },
+  "yearlySummaryTitle": "{year} yearly summary",
+  "@yearlySummaryTitle": {
+    "placeholders": {
+      "year": {
+        "type": "int"
+      }
+    }
+  },
+  "shareCard": "Share card",
+  "shareSummaryImage": "Share image",
+  "saveSummaryImage": "Save image",
+  "summaryImageError": "Could not generate or share the image: {error}",
+  "@summaryImageError": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "includeWishlist": "Include Wishlist",
+  "applyStatisticsFilters": "Apply filters",
+  "booksInMetrics": "Books in metrics",
+  "finished": "Finished",
+  "pagesRead": "Pages read",
+  "daysRead": "Days read",
+  "averagePagesPerDay": "Average p./day",
+  "sessionsBestStreak": "Sessions / Best streak",
+  "levelProgress": "Level {current}/{max}",
+  "@levelProgress": {
+    "placeholders": {
+      "current": {
+        "type": "int"
+      },
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "averageLength": "Average length",
+  "longestBook": "Longest book",
+  "booksByGenre": "Books by genre",
+  "booksByAuthor": "Books by author",
+  "formatDistribution": "Format distribution",
+  "languageDistribution": "Language distribution",
+  "pageCountDistribution": "Page count distribution",
+  "ratingDistribution": "Rating distribution",
+  "averageDaysToFinish": "Average days to finish",
+  "fastestFinish": "Fastest finish",
+  "mostPagesInDay": "Most pages in a day",
+  "shortestBook": "Shortest book",
+  "readingSpeed": "Reading speed",
+  "averageRating": "Average rating",
+  "abandonmentRate": "Abandonment rate",
+  "abandonedBooks": "Abandoned books",
+  "notEnoughData": "Not enough data yet.",
+  "manualBookSubtitle": "Full details, cover and publishing info",
+  "recommendationsSubtitle": "Popular and fiction / non-fiction lists",
+  "isbnNotFound": "Book not found ({isbn})",
+  "@isbnNotFound": {
+    "placeholders": {
+      "isbn": {
+        "type": "String"
+      }
+    }
+  },
+  "noIsbnMatch": "We couldn't find an automatic match for this code. You can retry or search for it manually online.",
+  "scannedBooksCount": "Scanned in batch ({count})",
+  "@scannedBooksCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "desktopScannerTitle": "Desktop mode / USB scanner",
+  "desktopScannerDescription": "Scan the barcode with a USB scanner or type the ISBN-10 / ISBN-13 and press Enter.",
+  "isbnCodeDigits": "ISBN code (10 or 13 digits)",
+  "flashlight": "Flash",
+  "searchLanguage": "Language",
+  "yearRange": "Year {start}–{end}",
+  "@yearRange": {
+    "placeholders": {
+      "start": {
+        "type": "int"
+      },
+      "end": {
+        "type": "int"
+      }
+    }
+  },
+  "genre": "Genre",
+  "recentSearches": "Recent searches",
+  "noOnlineResults": "We couldn't find results with those criteria.\nTry another term or add the book manually.",
+  "searchFilters": "Search filters",
+  "byLanguage": "By language",
+  "byGenre": "By genre",
+  "publicationYearRange": "Publication year: {start} – {end}",
+  "@publicationYearRange": {
+    "placeholders": {
+      "start": {
+        "type": "int"
+      },
+      "end": {
+        "type": "int"
+      }
+    }
+  },
+  "bookType": "Book type",
+  "search": "Search",
+  "inLibrary": "IN LIBRARY",
+  "addCopy": "Add copy",
+  "bookDetails": "Book details",
+  "coverSelected": "Cover selected",
+  "coverFromFile": "Cover from file",
+  "coverUrlOptional": "or cover URL",
+  "titleRequired": "Title *",
+  "enterTitle": "Enter a title",
+  "authorsSeparatedByCommaLabel": "Author(s), separated by comma",
+  "totalPages": "Total pages",
+  "startDate": "Start date",
+  "startDateValue": "Start: {date}",
+  "@startDateValue": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "endDate": "End date",
+  "endDateValue": "End: {date}",
+  "@endDateValue": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "tagsSeparatedByComma": "Tags (separated by comma)",
+  "publicationDetails": "Publishing details",
+  "publicationDate": "Publication date",
+  "exploreOfflineError": "Could not load recommendations offline.",
+  "tabActivity": "Activity",
+  "tabMilestones": "Milestones",
+  "tabBooks": "Books",
+  "tabHistory": "History",
+  "tabInsights": "Insights",
+  "monthlyPagesRead": "{count} pages",
+  "@monthlyPagesRead": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "monthlySessionsStreak": "{sessions} sessions · Current streak: {days} days",
+  "@monthlySessionsStreak": {
+    "placeholders": {
+      "sessions": {
+        "type": "int"
+      },
+      "days": {
+        "type": "int"
+      }
+    }
+  },
+  "booksFinishedCount": "{count} books finished",
+  "@booksFinishedCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "pagesBestStreak": "{pages} pages · Best streak: {days} days",
+  "@pagesBestStreak": {
+    "placeholders": {
+      "pages": {
+        "type": "int"
+      },
+      "days": {
+        "type": "int"
+      }
+    }
+  },
+  "shareSummaryText": "Readlog · {title}: {value} ({detail})",
+  "@shareSummaryText": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      },
+      "value": {
+        "type": "String"
+      },
+      "detail": {
+        "type": "String"
+      }
+    }
+  },
+  "wishlistMetricNote": "Excluded by default to keep real reading metrics.",
+  "shelvesFilter": "By shelf",
+  "formatFilter": "By format",
+  "yearComparison": "Comparison with {year}: {current} p. vs {previous} p.",
+  "@yearComparison": {
+    "placeholders": {
+      "year": {
+        "type": "int"
+      },
+      "current": {
+        "type": "int"
+      },
+      "previous": {
+        "type": "int"
+      }
+    }
+  },
+  "nextMilestone": "Next milestone",
+  "milestoneLevel": "Level {current}/{max}",
+  "@milestoneLevel": {
+    "placeholders": {
+      "current": {
+        "type": "int"
+      },
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "milestoneCompleted": "Completed ({current} {unit})",
+  "@milestoneCompleted": {
+    "placeholders": {
+      "current": {
+        "type": "int"
+      },
+      "unit": {
+        "type": "String"
+      }
+    }
+  },
+  "daysCount": "{count} days",
+  "@daysCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "pagesCount": "{count} p.",
+  "@pagesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "recentlyAdded": "Recently added",
+  "pagesPerHour": "{count} pages/hour",
+  "@pagesPerHour": {
+    "placeholders": {
+      "count": {
+        "type": "String"
+      }
+    }
+  },
+  "ratingStars": "{rating} ★",
+  "@ratingStars": {
+    "placeholders": {
+      "rating": {
+        "type": "String"
+      }
+    }
+  },
+  "abandonedBooksSummary": "{abandoned} of {started}",
+  "@abandonedBooksSummary": {
+    "placeholders": {
+      "abandoned": {
+        "type": "int"
+      },
+      "started": {
+        "type": "int"
+      }
+    }
+  },
+  "daysCountFormatted": "{count} days",
+  "@daysCountFormatted": {
+    "placeholders": {
+      "count": {
+        "type": "String"
+      }
+    }
+  },
+  "profileShareMessage": "Reading profile of {name} ({username}) on Readlog: {books} books finished, {pages} pages read, {days} days read.",
+  "@profileShareMessage": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "username": {
+        "type": "String"
+      },
+      "books": {
+        "type": "int"
+      },
+      "pages": {
+        "type": "int"
+      },
+      "days": {
+        "type": "int"
+      }
+    }
+  },
+  "editProfile": "Edit profile",
+  "profileName": "Name",
+  "profileUsername": "Username",
+  "profileBio": "Bio",
+  "changeProfilePhoto": "Change photo",
+  "profileCardStats": "Statistics",
+  "profileCardGoal": "Reading goal",
+  "profileCardCalendar": "Calendar",
+  "profileCardShelves": "Shelves",
+  "profileCardReadingNow": "Reading now",
+  "profileCardLibrarySummary": "Reading summary",
+  "profileCardReadingIdentity": "Quick info",
+  "profileCardCustomShelf": "Custom shelf",
+  "profileCardQuoteOfDay": "Quote of the day",
+  "profileCardFavoriteBooks": "Favorite books",
+  "librarySummaryTitle": "Reading summary",
+  "summaryTotalBooks": "Total books",
+  "summaryFinishedBooks": "Finished",
+  "summaryTotalPages": "Pages",
+  "summaryDaysRead": "Days read",
+  "summaryCurrentStreak": "Current streak",
+  "summaryBestStreak": "Best streak",
+  "readingIdentityTitle": "Quick info",
+  "insufficientData": "Insufficient data",
+  "bestReadingDay": "Best reading day",
+  "averageSessionDuration": "Average session",
+  "notApplicable": "N/A",
+  "pagesPerDay": "{pages} p./day",
+  "@pagesPerDay": {
+    "placeholders": {
+      "pages": {
+        "type": "int"
+      }
+    }
+  },
+  "hoursMinutes": "{hours}h {mins}min",
+  "@hoursMinutes": {
+    "placeholders": {
+      "hours": {
+        "type": "int"
+      },
+      "mins": {
+        "type": "int"
+      }
+    }
+  },
+  "minutesOnly": "{mins}min",
+  "@minutesOnly": {
+    "placeholders": {
+      "mins": {
+        "type": "int"
+      }
+    }
+  },
+  "customShelfTitle": "Custom shelf",
+  "quoteOfTheDayTitle": "Quote of the day",
+  "favoriteBooksTitle": "Favorite books",
+  "profilePhotoError": "Could not select the photo: {error}",
+  "@profilePhotoError": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "profileSaveError": "Could not save the profile: {error}",
+  "@profileSaveError": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "summaryStatistics": "Summary statistics",
+  "booksReading": "Books (reading)",
+  "libraryTotalWishlist": "Total in library (including Wishlist): {count}",
+  "@libraryTotalWishlist": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "goalEmptyDescription": "Set books, pages or time for this year or month.",
+  "shelves": "Shelves",
+  "readingNow": "Reading now",
+  "goalYear": "{year} goal",
+  "@goalYear": {
+    "placeholders": {
+      "year": {
+        "type": "int"
+      }
+    }
+  },
+  "goalCurrentProgress": "{current} / {target} {metric}",
+  "@goalCurrentProgress": {
+    "placeholders": {
+      "current": {
+        "type": "int"
+      },
+      "target": {
+        "type": "int"
+      },
+      "metric": {
+        "type": "String"
+      }
+    }
+  },
+  "goalStartsInDays": "Starts in {days} days",
+  "@goalStartsInDays": {
+    "placeholders": {
+      "days": {
+        "type": "int"
+      }
+    }
+  },
+  "goalUntilDate": "Until {date}",
+  "@goalUntilDate": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "readingCalendar": "Reading calendar",
+  "calendarOptions": "Calendar options",
+  "calendarFirstDay": "First day of the week",
+  "calendarAdjacentDays": "Show adjacent month days",
+  "calendarTimelineLines": "Show timeline lines",
+  "calendarTimelineSection": "Book timeline lines",
+  "calendarTimelineAlways": "Always",
+  "calendarTimelineEmptyBooksOnly": "Only for books without entries",
+  "calendarTimelineNever": "Never",
+  "calendarPreview": "Preview",
+  "monday": "Monday",
+  "tuesday": "Tuesday",
+  "wednesday": "Wednesday",
+  "thursday": "Thursday",
+  "friday": "Friday",
+  "saturday": "Saturday",
+  "sunday": "Sunday",
+  "calendarSaveError": "Could not save the options: {error}",
+  "@calendarSaveError": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "pagesReadForYear": "Pages read · {year}",
+  "@pagesReadForYear": {
+    "placeholders": {
+      "year": {
+        "type": "int"
+      }
+    }
+  },
+  "viewCover": "View cover",
+  "view3dSpine": "View 3D spine",
+  "themeMidnight": "Midnight",
+  "themeObsidian": "Warm obsidian",
+  "themeForest": "Night forest",
+  "themePlum": "Deep plum",
+  "themeParchment": "Light parchment",
+  "themePaper": "Nordic paper",
+  "themeCustom": "Custom",
+  "themeUnknown": "Theme",
+  "searchIndexError": "Could not search the library: {error}",
+  "@searchIndexError": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "driveAvailablePlatforms": "Google Drive sync is available on Android, iOS and Windows.",
+  "driveConnectError": "Could not connect Google Drive: {error}",
+  "@driveConnectError": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "driveUnsupportedPlatform": "Google Drive sync is not configured for this platform.",
+  "configureGoogleDrive": "Set up Google Drive",
+  "desktopOAuthClientId": "Desktop OAuth Client ID",
+  "googleClientIdHint": "...apps.googleusercontent.com",
+  "saveAndConnect": "Save and connect",
+  "googleBooks": "Google Books",
+  "apiKeyOptional": "API key (optional)",
+  "missingLocalImage": "No local image found to export.",
+  "saveReadlogExport": "Save Readlog export",
+  "createBackupError": "Could not create the backup: {error}",
+  "@createBackupError": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "cannotAccessSelectedFile": "Could not access the selected file.",
+  "cannotReadSelectedFile": "Could not read the selected file.",
+  "invalidFileError": "The file is not valid: {error}",
+  "@invalidFileError": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "importNamedFile": "Import {name}",
+  "@importNamedFile": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "completeBackupDetails": "The backup contains {books} books, {sessions} sessions, {quotes} quotes/notes and the rest of your data and settings. It will merge by ID without duplicating records.",
+  "@completeBackupDetails": {
+    "placeholders": {
+      "books": {
+        "type": "int"
+      },
+      "sessions": {
+        "type": "int"
+      },
+      "quotes": {
+        "type": "int"
+      }
+    }
+  },
+  "importBookCounts": "{books} new books and {duplicates} duplicates that will be skipped.",
+  "@importBookCounts": {
+    "placeholders": {
+      "books": {
+        "type": "int"
+      },
+      "duplicates": {
+        "type": "int"
+      }
+    }
+  },
+  "import": "Import",
+  "restoreBackupError": "Could not restore the backup: {error}",
+  "@restoreBackupError": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "completeBackupRestored": "Readlog complete backup restored.",
+  "importResultSummary": "{name}: {added} added, {duplicates} duplicates skipped.",
+  "@importResultSummary": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "added": {
+        "type": "int"
+      },
+      "duplicates": {
+        "type": "int"
+      }
+    }
+  },
+  "cannotAccessKoboFile": "Could not access the Kobo file.",
+  "koboImportSummary": "Kobo: {books} books processed, {quotes} quotes and notes imported.",
+  "@koboImportSummary": {
+    "placeholders": {
+      "books": {
+        "type": "int"
+      },
+      "quotes": {
+        "type": "int"
+      }
+    }
+  },
+  "koboImportError": "Could not import the Kobo database: {error}",
+  "@koboImportError": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "configuration": "Settings",
+  "synchronization": "Synchronization",
+  "driveNotConnected": "Google Drive is not connected.",
+  "driveAccount": "Account: {email}",
+  "@driveAccount": {
+    "placeholders": {
+      "email": {
+        "type": "String"
+      }
+    }
+  },
+  "sync": "Sync",
+  "connect": "Connect",
+  "disconnect": "Disconnect",
+  "exportLibrary": "Export library",
+  "exportLibraryDescription": "Choose what to include and save the ZIP.",
+  "importKoboDatabase": "Import Kobo database",
+  "importKoboDescription": "Progress, bookmarks and annotations from KoboReader.sqlite.",
+  "exportSection": "Export",
+  "importSection": "Import",
+  "exportContentsNote": "Everything is included by default; social features do not exist in Readlog. If you include Reading, books always go with it.",
+  "exportGroupBooks": "Books and images",
+  "exportGroupReading": "Reading: sessions, quotes, notes and goals",
+  "exportGroupLibrary": "Library: shelves, genres, tags, series, purchases and decorations",
+  "exportGroupAccount": "Account: profile and settings",
+  "importFromGoodreads": "Import from Goodreads",
+  "importFromStoryGraph": "Import from StoryGraph",
+  "importFromBookmory": "Import from Bookmory",
+  "importFromReadlog": "Import Readlog backup",
+  "importGoodreadsSubtitle": "CSV or ZIP of your Goodreads library",
+  "importStoryGraphSubtitle": "StoryGraph CSV",
+  "importBookmorySubtitle": "Bookmory CSV",
+  "importReadlogSubtitle": "Complete readlog_export.zip backup",
+  "importInstructionsGoodreads": "In Goodreads go to Settings → Import/Export and click \"Export Library\". Download the ZIP and choose the file here (the ZIP or the CSV inside works).",
+  "importInstructionsStoryGraph": "In StoryGraph go to Settings → Import/Export and click \"Export data\" to download your CSV.",
+  "importInstructionsBookmory": "In Bookmory export your library to CSV from your account's export option.",
+  "importInstructionsReadlog": "In the other Readlog installation: Settings → Import and export → Export library. Choose the readlog_export.zip file.",
+  "selectFile": "Select file",
+  "searchServices": "Search services",
+  "catalogKeys": "Catalog keys",
+  "googleBooksOptional": "Google Books (optional).",
+  "theme": "Theme",
+  "searchSettings": "Search settings...",
+  "clearSearch": "Clear search",
+  "customTheme": "Custom theme (4 colors)",
+  "themeBackgroundColor": "Background",
+  "themeSurfaceColor": "Surface",
+  "themeAccentColor": "Accent",
+  "themeTextColor": "Text",
+  "hexColor": "Hex color (RRGGBB or AARRGGBB)",
+  "invalidHexColor": "Enter 6 or 8 hexadecimal digits.",
+  "backgrounds": "Backgrounds",
+  "backgroundPattern": "Background style",
+  "backgroundNone": "None",
+  "backgroundDots": "Dots",
+  "backgroundLines": "Lines",
+  "backgroundPaper": "Grid paper",
+  "settingsSectionLibrary": "LIBRARY",
+  "settingsSectionDevices": "DEVICES",
+  "settingsSectionHelp": "HELP AND INFORMATION",
+  "settingsSectionHelpSubtitle": "Tips, updates and legal",
+  "settingsThemeSubtitle": "Light, dark or custom",
+  "settingsLanguageSubtitle": "English",
+  "settingsProfileDesign": "Profile design",
+  "settingsProfileDesignSubtitle": "Cards and shelves",
+  "profileDesignChooseCards": "Choose your cards",
+  "profileDesignChooseCardsDescription": "Enable the cards you want to see on your profile. This is how they will look.",
+  "profileDesignShelfStyleTitle": "Profile shelf view",
+  "profileDesignShelfStyleDescription": "How your shelves are shown in the Shelves widget.",
+  "profileShelfStyleStandard": "Default",
+  "profileShelfStyleMini": "Mini shelf",
+  "profileShelfStyleSpine": "Spine",
+  "profileDesignWidgetsTitle": "Widgets and order",
+  "profileDesignWidgetsDescription": "Show or hide each widget and drag to change the order.",
+  "profileDesignWidgetProfileCards": "Profile cards",
+  "profileDesignWidgetGoal": "Yearly goal",
+  "profileDesignWidgetShelves": "Shelves",
+  "profileDesignDragHandle": "Drag to reorder",
+  "profileDesignReset": "Restore defaults",
+  "profileDesignResetDone": "Profile defaults restored.",
+  "profileDesignPreviewEmpty": "No data to show here yet.",
+  "settingsCalendarDisplay": "Calendar display",
+  "settingsCalendarDisplaySubtitle": "Timeline lines",
+  "settingsCoverColors": "Cover colors",
+  "settingsCoverColorsSubtitle": "Color ring",
+  "coverColorsExtract": "Extract colors from covers",
+  "coverColorsExtractHint": "Use the dominant color of each new cover",
+  "coverColorsAllDone": "All your books already have colors",
+  "coverColorsGenerate": "{count, plural, =1{Generate colors (1 book)} other{Generate colors ({count} books)}}",
+  "@coverColorsGenerate": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "coverColorsGenerated": "{count, plural, =0{Could not read any cover} =1{Color generated for 1 book} other{Colors generated for {count} books}}",
+  "@coverColorsGenerated": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "coverColorsRingTitle": "Your library in color",
+  "coverColorsRingHint": "Each slice is a book, by its pages. Tap or swipe the ring to explore",
+  "coverColorsPages": "{count, plural, =1{1 page} other{{count} pages}}",
+  "@coverColorsPages": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "coverColorsOpenBook": "View book",
+  "coverColorsToneWarm": "Your dominant tone is warm",
+  "coverColorsToneCold": "Your dominant tone is cool",
+  "coverColorsToneNeutral": "Your dominant tone is neutral",
+  "colorGroupRed": "Reds",
+  "colorGroupOrange": "Oranges",
+  "colorGroupYellow": "Yellows",
+  "colorGroupGreen": "Greens",
+  "colorGroupBlue": "Blues",
+  "colorGroupPurple": "Purples",
+  "colorGroupPink": "Pinks",
+  "colorGroupLight": "Light",
+  "colorGroupDark": "Dark",
+  "colorGroupGray": "Grays",
+  "coverColorsTonePages": "{count, plural, =1{average of 1 page} other{average of {count} pages}}",
+  "@coverColorsTonePages": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "coverColorsEmpty": "Add books to see the ring",
+  "coverColorsTotal": "{count, plural, =1{1 book} other{{count} books}}",
+  "@coverColorsTotal": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "settingsSeriesSubtitle": "View all series",
+  "settingsSortLibrary": "Sort library",
+  "settingsSortLibrarySubtitle": "Alphabetical, date, etc.",
+  "settingsReadingSpeedSubtitle": "N pages/hour",
+  "readingSpeedPagesPerHour": "pages per hour",
+  "settingsSummaries": "Summaries",
+  "settingsSummariesSubtitle": "Monthly and yearly",
+  "settingsQuotesAndNotes": "Quotes and notes",
+  "settingsQuotesAndNotesSubtitle": "All your quotes",
+  "settingsPurchaseRecords": "Purchase records",
+  "settingsPurchaseRecordsSubtitle": "Price and date",
+  "settingsKoboSync": "Kobo Sync",
+  "settingsTips": "Tips and tours",
+  "settingsTipsSubtitle": "Quick guides",
+  "settingsPreviousUpdates": "Previous updates",
+  "settingsPreviousUpdatesSubtitle": "Change history",
+  "settingsSuggestions": "Suggestions",
+  "settingsSuggestionsSubtitle": "Send feedback",
+  "settingsAbout": "About",
+  "settingsAboutSubtitle": "Version and license",
+  "settingsTerms": "Terms of use",
+  "settingsTermsSubtitle": "Terms of service",
+  "settingsPrivacy": "Privacy policy",
+  "settingsPrivacySubtitle": "Your data and Drive",
+  "settingsLegacySubtitle": "Full settings (while screens are migrated)",
+  "settingsAccountSubtitle": "Edit profile, Drive and delete data",
+  "settingsNotifications": "Notifications",
+  "settingsNotificationsSubtitle": "Reminders, battery and monthly summary",
+  "settingsRemindersEnabled": "Reading reminders",
+  "settingsRemindersEnabledSubtitle": "Get notified to keep reading",
+  "settingsReminderDays": "DAYS",
+  "settingsReminderTime": "TIME",
+  "settingsBatteryWarning": "Battery optimization notice",
+  "settingsBatteryWarningSubtitle": "Shown when you enable reminders",
+  "settingsBatteryOptimization": "Battery optimization",
+  "settingsBatteryOptimizationSubtitle": "Allow notifications to work in the background",
+  "settingsMonthlySummary": "Monthly summary",
+  "settingsMonthlySummarySubtitle": "On the 1st of each month, if there was activity",
+  "monthlySummaryNotificationTitle": "Your month summary",
+  "monthlySummaryNotificationBody": "See how your reading went last month.",
+  "notificationsNotAvailable": "Notifications not available",
+  "notificationsAndroidOnly": "This feature is only available on Android",
+  "notificationsPermissionDenied": "Notification permission denied",
+  "batterySettingsError": "Error opening battery settings",
+  "settingsSaved": "Settings saved",
+  "settingsAccount": "Account",
+  "settingsAccountName": "NAME",
+  "settingsAccountNameLabel": "Full name",
+  "settingsAccountUsername": "USERNAME",
+  "settingsAccountUsernameLabel": "Username",
+  "settingsAccountBio": "BIO",
+  "settingsAccountBioLabel": "Bio (optional)",
+  "settingsAccountInfo": "ACCOUNT INFORMATION",
+  "settingsAccountEmail": "Email",
+  "settingsAccountEmailNotConnected": "Not connected",
+  "signOut": "Sign out",
+  "signOutConfirm": "Sign out? Your local data will remain intact.",
+  "signOutDescription": "Disconnect Google Drive (your local data stays)",
+  "signedOut": "Signed out",
+  "deleteAccount": "Delete account",
+  "deleteAccountExportWarning": "For security, export your data before deleting your account.",
+  "deleteAccountTypeToConfirm": "Type 'delete' to confirm.",
+  "deleteAccountConfirmWord": "delete",
+  "deleteAccountDrive": "Delete account and Drive data",
+  "deleteAccountDriveWarning": "Also delete your library copy in Google Drive? If you keep it, Drive will be signed out so it does not restore itself.",
+  "accountDeleted": "Account deleted",
+  "deleteAccountError": "Error deleting account",
+  "profileSaved": "Profile saved",
+  "driveDisconnected": "Drive disconnected",
+  "driveDisconnectConfirm": "Disconnect Google Drive? Your local data will remain intact.",
+  "readingSpeedAdjustment": "Fine adjustment (10–120 p./h)",
+  "pastSummaries": "Previous summaries",
+  "pastSummariesMonths": "Months",
+  "pastSummariesYears": "Years",
+  "pastSummariesEmpty": "No previous months or years with activity yet",
+  "pastMonthDetail": "{sessions} sessions · {books} books finished",
+  "@pastMonthDetail": {
+    "placeholders": {
+      "sessions": {
+        "type": "String"
+      },
+      "books": {
+        "type": "String"
+      }
+    }
+  },
+  "readingSpeedSubtitle": "{pages} pages/h · {minutes} min/page",
+  "@readingSpeedSubtitle": {
+    "placeholders": {
+      "pages": {
+        "type": "String"
+      },
+      "minutes": {
+        "type": "String"
+      }
+    }
+  },
+  "manageLibraryData": "Manage shelves and catalogs",
+  "libraryCatalogsTitle": "Shelves and catalogs",
+  "shelvesTab": "Shelves",
+  "genresTab": "Genres",
+  "tagsTab": "Tags",
+  "newGenreName": "Genre name",
+  "newTagName": "Tag name",
+  "renameShelfTitle": "Rename shelf",
+  "renameGenreTitle": "Rename genre",
+  "renameTagTitle": "Rename tag",
+  "renameAction": "Rename",
+  "shelfHiddenStatus": "Hidden",
+  "hideShelf": "Hide shelf",
+  "showShelf": "Show shelf",
+  "deleteShelfConfirmation": "Delete \"{name}\"? {count, plural, =0{It contains no books.} one{Its only book will be moved to \"To Read\".} other{Its # books will be moved to \"To Read\".}}",
+  "@deleteShelfConfirmation": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "deleteCatalogConfirmation": "Delete \"{name}\"? {count, plural, =0{It is not assigned to any book.} one{It will be removed from one book.} other{It will be removed from # books.}}",
+  "@deleteCatalogConfirmation": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "personalReview": "Personal review",
+  "chaptersTotalOptional": "Total chapters (optional)",
+  "chaptersReadOptional": "Chapters read (optional)",
+  "chaptersTotalCount": "Total chapters: {count}",
+  "@chaptersTotalCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "chaptersRead": "Chapters read",
+  "chapterCount": "{count, plural, =0{0 chapters} one{1 chapter} other{# chapters}}",
+  "chapterCountMustBePositive": "Total chapters must be a number greater than zero.",
+  "chaptersReadMustBeNonNegative": "Chapters read must be zero or more.",
+  "@chapterCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "tidyLibraryTitle": "Tidy and clean library",
+  "tidyLibraryIntro": "Review similar authors and genres and unify them. You will see the changes before applying them and can undo them.",
+  "tidyLibraryEmpty": "We found no authors or genres to unify.",
+  "tidyKindAuthor": "Author",
+  "tidyKindGenre": "Genre",
+  "tidyAffectedBooks": "Affected books: {count}",
+  "@tidyAffectedBooks": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "tidyApply": "Apply changes ({count})",
+  "@tidyApply": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "tidyConfirmTitle": "Apply the changes?",
+  "tidyConfirmBody": "The books in the checked suggestions will be updated. You can undo it from this screen.",
+  "tidyApplied": "Books updated: {count}",
+  "@tidyApplied": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "tidyUndo": "Undo",
+  "tidyUndone": "Changes undone.",
+  "tidyLibraryMenu": "Tidy and clean library",
+  "isbnInvalid": "The code {isbn} is not a valid ISBN. Check the digits.",
+  "@isbnInvalid": {
+    "placeholders": {
+      "isbn": {
+        "type": "String"
+      }
+    }
+  },
+  "readingReminders": "Reading reminders",
+  "readingRemindersDescription": "Get a daily reminder to continue your reading.",
+  "readingReminderTime": "Reminder time",
+  "readingReminderPermissionDenied": "Allow notifications to enable reminders.",
+  "readingReminderNotificationTitle": "Time to read",
+  "readingReminderNotificationBody": "Spend a few minutes on today's book.",
+  "reminderBatteryTitle": "Battery optimization",
+  "reminderBatteryMessage": "For reminders to arrive on time, disable battery optimization for Readlog in Android settings.",
+  "reminderBatteryOpenSettings": "Open settings",
+  "reminderBatteryDismiss": "Not now",
+  "desktopOAuthClientSecret": "Client secret (leave empty if already saved)",
+  "bookshelfSettings": "Bookshelf",
+  "shelfWoodLabel": "Shelf wood",
+  "shelfLightingLabel": "Shelf lighting",
+  "shelfLightingNone": "No light",
+  "shelfLightingWarm": "Warm light",
+  "shelfLightingCool": "Cool light",
+  "shelfLightingSpotlight": "Soft spotlight",
+  "shelfWallLabel": "Wall background",
+  "shelfWallNone": "Theme",
+  "shelfWallPlaster": "Soft plaster",
+  "shelfWallWoodPanel": "Wood panel",
+  "shelfWallBrick": "Subtle brick",
+  "shelfWallClassic": "Classic library",
+  "shelfPreview": "Preview",
+  "settingsSectionAccount": "Account",
+  "settingsSectionAppearance": "Appearance",
+  "settingsSectionReading": "Reading",
+  "importExport": "Import and export",
+  "importExportSubtitle": "Backup, CSV, ZIP and Kobo",
+  "settingsKeywordsSync": "drive google cloud backup account sync connect disconnect",
+  "settingsKeywordsReminders": "reminders notifications alerts alarm time days",
+  "settingsKeywordsTheme": "theme colors dark light mode custom accent",
+  "settingsKeywordsBackground": "background pattern dots lines paper",
+  "settingsKeywordsShelf": "shelf bookcase wood light wall cover spine list height spacing indicators",
+  "settingsKeywordsImportExport": "export import csv zip kobo goodreads storygraph bookmory backup",
+  "settingsKeywordsCatalogKeys": "api key keys google books catalog search books",
+  "settingsKeywordsReadingSpeed": "speed pace pages hour minutes reading",
+  "settingsNoResults": "No results for \"{query}\"",
+  "@settingsNoResults": {
+    "placeholders": {
+      "query": {
+        "type": "String"
+      }
+    }
+  },
+  "settingsVersion": "Readlog v{version}",
+  "@settingsVersion": {
+    "placeholders": {
+      "version": {
+        "type": "String"
+      }
+    }
+  },
+  "settingsComingSoon": "Coming soon: this screen is built in its corresponding task.",
+  "koboSyncImportOnlyTitle": "Import from Kobo",
+  "koboSyncImportOnlyDescription": "Continuous bidirectional sync with Kobo is not viable without modifying the device. This screen lets you import reading data from KoboReader.sqlite.",
+  "koboSyncStepsTitle": "Steps to import from Kobo",
+  "koboSyncStep1": "Connect your Kobo e-reader to your PC via USB.",
+  "koboSyncStep2": "Open the reader on your PC and copy the KoboReader.sqlite file (located in .kobo/KoboReader.sqlite) to a folder on your PC.",
+  "koboSyncStep3": "Safely eject the reader and disconnect it from the PC.",
+  "koboSyncStep4": "Use the button below to select the file and import your data.",
+  "appName": "Readlog",
+  "appDescription": "Personal library, reading tracking, goals and statistics.",
+  "licenses": "Licenses",
+  "deleteAccountContinue": "Continue",
+  "deleteAccountKeepDriveCopy": "Keep copy",
+  "deleteAccountDriveError": "Your local data was deleted, but the Drive copy could not be deleted.",
+  "themeAndColors": "Theme and colors",
+  "themesTab": "Themes",
+  "backgroundTab": "Background",
+  "themeLight": "Light",
+  "themeDark": "Dark",
+  "customThemeName": "Custom theme {n}",
+  "@customThemeName": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "createCustomTheme": "Create custom theme",
+  "editCustomTheme": "Edit theme",
+  "deleteCustomTheme": "Delete theme",
+  "deleteCustomThemeConfirm": "Delete this custom theme? If it is in use, it will switch back to the Midnight theme.",
+  "customThemeLimit": "Maximum 3 custom themes.",
+  "backgroundYourPhoto": "Your photo",
+  "backgroundPickPhoto": "Choose photo",
+  "backgroundChangePhoto": "Change photo",
+  "backgroundPhotoError": "Could not use the photo: {error}",
+  "@backgroundPhotoError": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "backgroundImageArcos": "Arches",
+  "backgroundImageAurora": "Aurora",
+  "backgroundImageBauhaus": "Bauhaus",
+  "backgroundImageBibliotecaNogal": "Walnut library",
+  "backgroundImageBokeh": "Bokeh",
+  "backgroundImageBotanico": "Botanical",
+  "backgroundImageConfeti": "Confetti",
+  "backgroundImageCosmos": "Cosmos",
+  "backgroundImageCuadricula": "Grid",
+  "backgroundImageCurvasNivel": "Contour lines",
+  "backgroundImageDamero": "Checkerboard",
+  "backgroundImageEspectro": "Spectrum",
+  "backgroundImageEspiga": "Wheat ear",
+  "backgroundImageEstanteriaRoble": "Oak bookshelf",
+  "backgroundImageFlujo": "Flow",
+  "backgroundImageIsometrico": "Isometric",
+  "backgroundImageMarmoleado": "Marbled",
+  "backgroundImagePapel": "Paper (texture)",
+  "backgroundImageParedLadrillo": "Brick wall",
+  "backgroundImageParedYeso": "Plaster wall",
+  "backgroundImagePergamino": "Parchment",
+  "backgroundImagePuntos": "Dots (texture)",
+  "backgroundImageResplandor": "Glow",
+  "backgroundImageSemitono": "Halftone",
+  "backgroundImageSemitono2": "Halftone 2",
+  "backgroundImageTejido": "Weave",
+  "backgroundImageTerrazo": "Terrazzo",
+  "settingsHomeWidgets": "Home screen widgets",
+  "settingsHomeWidgetsSubtitle": "Shelf, quote, timer and more",
+  "widgetAddInstructions": "Long-press an empty spot on the home screen, tap \"Widgets\", find Readlog and drag the one you want. They update when you use the app.",
+  "widgetShelfName": "Shelf",
+  "widgetShelfHelp": "Covers of your current or recent reads.",
+  "widgetQuoteHelp": "Your profile quote or, if none, one of your saved quotes each day.",
+  "widgetTimerName": "Timer",
+  "widgetTimerHelp": "Opens your current book with the timer running.",
+  "widgetProgressName": "Progress",
+  "widgetProgressHelp": "Progress of the book you are reading.",
+  "widgetGoalName": "Reading goal",
+  "widgetGoalHelp": "Your active goal, prioritizing the one pinned to your profile.",
+  "widgetStreakName": "Streak",
+  "widgetStreakHelp": "Consecutive days reading.",
+  "widgetCalendarName": "Calendar",
+  "widgetCalendarHelp": "Days of the month with recorded reading.",
+  "widgetReading": "Reading",
+  "widgetShelfRecent": "Recent",
+  "widgetNoBooks": "No books yet",
+  "widgetNoQuotes": "Save a quote to see it here",
+  "widgetNoCurrentBook": "You are not reading any book",
+  "widgetOpenLibrary": "Open library",
+  "widgetNoGoal": "No active goals",
+  "widgetWeekdays": "M T W T F S S",
+  "widgetMonths": "January February March April May June July August September October November December",
+  "widgetProgressValue": "{percent}% · page {current} of {total}",
+  "@widgetProgressValue": {
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      },
+      "current": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "widgetGoalBooks": "{done} of {target} books",
+  "@widgetGoalBooks": {
+    "placeholders": {
+      "done": {
+        "type": "int"
+      },
+      "target": {
+        "type": "int"
+      }
+    }
+  },
+  "widgetGoalPages": "{done} of {target} pages",
+  "@widgetGoalPages": {
+    "placeholders": {
+      "done": {
+        "type": "int"
+      },
+      "target": {
+        "type": "int"
+      }
+    }
+  },
+  "widgetGoalMinutes": "{done} of {target} minutes",
+  "@widgetGoalMinutes": {
+    "placeholders": {
+      "done": {
+        "type": "int"
+      },
+      "target": {
+        "type": "int"
+      }
+    }
+  },
+  "widgetStreakDays": "{days, plural, =1{1 day} other{{days} days}}",
+  "@widgetStreakDays": {
+    "placeholders": {
+      "days": {
+        "type": "int"
+      }
+    }
+  },
+  "catalogBookCount": "{count, plural, =0{0 books} =1{1 book} other{{count} books}}",
+  "@catalogBookCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "shelfSortTooltip": "Sort shelves",
+  "shelfSortManual": "Manual order",
+  "shelfSortAlphaAsc": "Alphabetical (A–Z)",
+  "shelfSortAlphaDesc": "Alphabetical (Z–A)",
+  "shelfSortBookCount": "By book count",
+  "shelfIconLabel": "Icon",
+  "shelfColorLabel": "Color",
+  "editShelfTitle": "Edit shelf",
+  "newShelfTitle": "New shelf",
+  "editAction": "Edit",
+  "catalogSelectedCount": "{count, plural, =1{1 selected} other{{count} selected}}",
+  "@catalogSelectedCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "catalogSelectAll": "Select all",
+  "catalogDeleteSelectedConfirm": "{count, plural, =1{Delete the selected item? It will be removed from the books that use it.} other{Delete the {count} selected items? They will be removed from the books that use them.}}",
+  "@catalogDeleteSelectedConfirm": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "emptyTagsTitle": "You have no tags yet",
+  "emptyTagsSubtitle": "Create tags to organize your books by topic, mood or collection.",
+  "addTagButton": "Add tag",
+  "emptyGenresTitle": "You have no genres yet",
+  "addGenreButton": "Add genre",
+  "openDedicatedCatalogs": "Open detailed view",
+  "shelfSystemBadge": "System",
+  "shelfOnlyWithBooks": "Only with books",
+  "shelfReadingProgress": "Average progress: {percent}%",
+  "@shelfReadingProgress": {
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "catalogDuplicateTitle": "Possible duplicate",
+  "catalogDuplicateBody": "\"{existing}\" already exists, which is similar to \"{candidate}\" (difference in accents or capitalization). Do you want to add it anyway?",
+  "@catalogDuplicateBody": {
+    "placeholders": {
+      "existing": {
+        "type": "String"
+      },
+      "candidate": {
+        "type": "String"
+      }
+    }
+  },
+  "catalogAddAnyway": "Add anyway",
+  "freeLibrariesTitle": "Free libraries",
+  "freeLibrariesOptionTitle": "Free book libraries",
+  "freeLibrariesOptionSubtitle": "Gutenberg, Open Library, Internet Archive and more",
+  "bookSources": "Book sources",
+  "bookSourcesSubtitle": "Libraries and sites to search for EPUBs",
+  "settingsKeywordsBookSources": "sources libraries gutenberg openlibrary archive internet epub download free",
+  "addBookSource": "Add source",
+  "sourceNameLabel": "Name",
+  "sourceDomainLabel": "Domain",
+  "sourceFieldsRequired": "Enter the source name and domain.",
+  "sourceDomainInvalid": "Invalid domain. Use something like manybooks.net.",
+  "sourceKindApi": "API",
+  "sourceKindSite": "Web search",
+  "googleCseTitle": "Google Custom Search",
+  "googleCseConfigured": "Configured: results are shown in the app",
+  "googleCseNotConfigured": "Not configured: web search opens Google in the browser",
+  "googleCseExplanation": "Optional. Shows results from sources without API (site:domain) inside Readlog. Create an engine at programmablesearchengine.google.com and copy the API key and CX.",
+  "googleCseApiKey": "Google API key",
+  "googleCseCx": "Search engine CX",
+  "siteSearchNeedsGoogle": "This source has no API. To search \"{query}\" Google will open with site:{domain}.",
+  "@siteSearchNeedsGoogle": {
+    "placeholders": {
+      "query": {
+        "type": "String"
+      },
+      "domain": {
+        "type": "String"
+      }
+    }
+  },
+  "openInBrowser": "Open in browser",
+  "sourceSearchError": "Could not search. Try again.",
+  "sourceNoResults": "No results in this source.",
+  "sourceAddedToReading": "\"{title}\" added to To Read.",
+  "@sourceAddedToReading": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "sourceImportError": "Could not add the book. Try again.",
+  "download": "Download",
+  "read": "Read",
+  "importing": "Adding…",
+  "freeBadge": "Free",
+  "noBookSourcesEnabled": "No active sources. Enable them in Settings → Book sources.",
+  "genreFiction": "Fiction",
+  "genreNonfiction": "Nonfiction",
+  "genreFantasy": "Fantasy",
+  "genreSciFi": "Science fiction",
+  "genreMysterySuspense": "Mystery & suspense",
+  "genreRomance": "Romance",
+  "genreHorror": "Horror",
+  "genreHistoricalFiction": "Historical fiction",
+  "genreClassics": "Classics",
+  "genrePoetry": "Poetry",
+  "genreEssay": "Essay",
+  "genreBiographyMemoir": "Biography & memoir",
+  "genreHistory": "History",
+  "genrePhilosophy": "Philosophy",
+  "genrePsychology": "Psychology",
+  "genreScience": "Science",
+  "genreTechnology": "Technology",
+  "genreSelfHelp": "Self-help",
+  "genreBusinessEconomics": "Business & economics",
+  "genreComics": "Comics & graphic novels",
+  "genreManga": "Manga",
+  "genreYoungAdult": "Young adult (YA)",
+  "genreChildren": "Children",
+  "genreAdventure": "Adventure",
+  "genreArtDesign": "Art & design",
+  "genreTravel": "Travel",
+  "genreCooking": "Cooking",
+  "genreReligion": "Religion & spirituality",
+  "genreDrama": "Drama",
+  "genreHumor": "Humor",
+  "langEs": "Spanish",
+  "langEn": "English",
+  "langFr": "French",
+  "langDe": "German",
+  "langIt": "Italian",
+  "langPt": "Portuguese",
+  "langCa": "Catalan",
+  "langGl": "Galician",
+  "langEu": "Basque",
+  "langJa": "Japanese",
+  "langKo": "Korean",
+  "langZh": "Chinese",
+  "langRu": "Russian",
+  "langPl": "Polish",
+  "langNl": "Dutch",
+  "langLv": "Latvian",
+  "langLa": "Latin",
+  "langOther": "Other",
+  "speedCalm": "Calm",
+  "speedRelaxed": "Relaxed",
+  "speedSteady": "Steady",
+  "speedBrisk": "Brisk",
+  "speedSwift": "Swift",
+  "woodPerShelf": "Per shelf",
+  "woodWalnut": "Dark walnut",
+  "woodOak": "Warm oak",
+  "woodPine": "Natural pine",
+  "woodCedar": "Cedar",
+  "woodEbony": "Ebony",
+  "woodBirch": "Light birch",
+  "unknownAuthor": "Unknown author",
+  "goalMetricBooks": "Books",
+  "goalMetricPages": "Pages",
+  "goalMetricMinutes": "Time (minutes)",
+  "goalFilterBoth": "Reading and listening",
+  "goalFilterReadingOnly": "Reading only",
+  "goalFilterListeningOnly": "Listening only",
+  "goalPeriodDaily": "Every day",
+  "goalPeriodWeekly": "Every week",
+  "goalPeriodMonthly": "Every month",
+  "goalPeriodYearly": "This year",
+  "goalPeriodCustom": "Custom",
+  "shelfViewCover": "Cover",
+  "shelfViewSpine3d": "3D spine",
+  "shelfViewSpineFlat": "Flat spine",
+  "shelfViewMixed": "Mix covers and spines",
+  "shelfLayoutShelf": "Shelf",
+  "shelfLayoutList": "List",
+  "shelfSpacingTight": "Tight",
+  "shelfSpacingSmall": "Small",
+  "shelfSpacingMedium": "Medium",
+  "shelfSpacingLarge": "Large",
+  "sortManual": "Manual",
+  "sortTitle": "Title",
+  "sortAuthorLast": "Author",
+  "sortAuthorFirst": "Author (first name)",
+  "sortDateAdded": "Date added",
+  "sortDateStarted": "Start date",
+  "sortDateFinished": "Finish date",
+  "sortLastRead": "Last read date",
+  "sortRating": "Rating",
+  "sortPublishedDate": "Publication date",
+  "sortTags": "Tags",
+  "sortPages": "Pages",
+  "sortGenres": "Genres",
+  "filterDateNone": "None",
+  "filterDateAdded": "Book added",
+  "filterDateStarted": "Started",
+  "filterDateFinished": "Finished",
+  "formatHardcover": "Hardcover",
+  "formatPaperback": "Paperback",
+  "formatEbook": "Ebook",
+  "formatAudiobook": "Audiobook",
+  "formatMixed": "Mixed",
+  "formatOther": "Other",
+  "quoteKindQuote": "Quote",
+  "quoteKindNote": "Note",
+  "purchaseKindPurchase": "Purchase",
+  "purchaseKindLoan": "Loan",
+  "purchaseKindGift": "Gift",
+  "decoCatPlants": "Plants",
+  "decoCatFood": "Food",
+  "decoCatClocks": "Clocks",
+  "decoCatCandles": "Candles",
+  "decoCatVehicles": "Vehicles",
+  "decoCatBuildings": "Buildings",
+  "decoCatDecoration": "Decoration",
+  "decoCatFrames": "Frames",
+  "decoCatSports": "Sports",
+  "decoCatParties": "Parties",
+  "decoCatOther": "Other",
+  "decoCatLandmarks": "Landmarks",
+  "decoCatScience": "Science & exploration",
+  "decoCatArt": "Art & culture",
+  "decoCatCuriosities": "Curiosities",
+  "decoCatHome": "Home & nature",
+  "decoCatGames": "Games & toys",
+  "decoPlantMonstera": "Monstera",
+  "decoPlantCactus": "Cactus",
+  "decoPlantBonsai": "Bonsai",
+  "decoPlantSucculent": "Succulent",
+  "decoFoodCoffee": "Coffee mug",
+  "decoFoodTea": "Teapot",
+  "decoFoodCroissant": "Croissant",
+  "decoFoodCookie": "Cookies",
+  "decoClockVintage": "Vintage clock",
+  "decoClockHourglass": "Hourglass",
+  "decoClockHourglassWood": "Wooden hourglass",
+  "decoClockPocket": "Pocket watch",
+  "decoCandleWarm": "Scented candle",
+  "decoCandleLamp": "Table lamp",
+  "decoCandleLantern": "Lantern",
+  "decoVehicleTrain": "Model train",
+  "decoVehicleRocket": "Rocket",
+  "decoVehicleSteamTrain": "Steam locomotive",
+  "decoBuildingCastle": "Tower / Castle",
+  "decoBuildingLibrary": "Classical temple",
+  "decoDecorGlobe": "Globe",
+  "decoDecorGlasses": "Reading glasses",
+  "decoDecorCat": "Reading cat",
+  "decoDecorBookends": "Bookends",
+  "decoFramePhoto": "Classical frame",
+  "decoFrameArt": "Picture frame",
+  "decoFramePolaroid": "Polaroid",
+  "decoSportChess": "Chess / Trophy",
+  "decoSportCompass": "Compass",
+  "decoPartyStar": "Festive star",
+  "decoPartyGift": "Gift",
+  "decoOtherFeather": "Quill",
+  "decoOtherMusic": "Gramophone / Music",
+  "decoOtherVinyl": "Vinyl record",
+  "decoLandmarkEiffel": "Eiffel Tower",
+  "decoLandmarkPisa": "Tower of Pisa",
+  "decoLandmarkBigBen": "Big Ben",
+  "decoLandmarkColosseum": "Colosseum",
+  "decoLandmarkPagoda": "Pagoda",
+  "decoLandmarkLiberty": "Statue of Liberty",
+  "decoLandmarkPyramid": "Pyramid",
+  "decoLandmarkMoai": "Moai",
+  "decoLandmarkArc": "Arc de Triomphe",
+  "decoLandmarkTajMahal": "Taj Mahal",
+  "decoScienceGlobe": "Antique globe",
+  "decoScienceArmillary": "Armillary sphere",
+  "decoScienceTelescope": "Telescope",
+  "decoScienceMicroscope": "Microscope",
+  "decoScienceCompass": "Pocket compass",
+  "decoScienceBarometer": "Barometer",
+  "decoScienceOrrery": "Orrery",
+  "decoNavCompassRose": "Compass rose",
+  "decoSpaceAstronaut": "Astronaut",
+  "decoSpaceSaturn": "Saturn",
+  "decoCultureTypewriter": "Typewriter",
+  "decoCultureMask": "Venetian mask",
+  "decoCultureClapperboard": "Clapperboard",
+  "decoCultureCamera": "Antique camera",
+  "decoCultureGuitar": "Guitar",
+  "decoCultureFountainPen": "Fountain pen and ink",
+  "decoCultureMusicBox": "Music box",
+  "decoCurioSkull": "Skull",
+  "decoCurioShipBottle": "Ship in a bottle",
+  "decoCurioSandBottle": "Sand bottle",
+  "decoCurioIcosahedron": "Icosahedron",
+  "decoCurioChest": "Treasure chest",
+  "decoCurioBell": "Brass bell",
+  "decoCurioFossil": "Ammonite fossil",
+  "decoCurioLayeredJar": "Layered jar",
+  "decoNatureBonsai": "Bonsai",
+  "decoDecorVase": "Vase",
+  "decoDecorOrigamiCrane": "Origami crane",
+  "decoDecorLantern": "Country lantern",
+  "decoDecorRoseDome": "Rose under a dome",
+  "decoDecorLighthouse": "Lighthouse",
+  "decoToyFigure": "Collectible figure",
+  "decoGameBlock": "Turf block",
+  "decoGameHandheld": "Handheld console",
+  "decoGameCube": "Color cube",
+  "decoGameChessKnight": "Chess knight",
+  "decoToyDinosaur": "Dinosaur",
+  "sortRelevance": "Relevance",
+  "sortNewest": "Newest",
+  "sortOldest": "Oldest",
+  "sortTopRated": "Top rated",
+  "pagesBucketLt200": "< 200 p.",
+  "pagesBucket200": "200–399 p.",
+  "pagesBucket400": "400–599 p.",
+  "pagesBucket600": "600+ p.",
+  "syncStateDisconnected": "Disconnected",
+  "syncStateConnecting": "Connecting...",
+  "syncStateIdle": "Synced",
+  "syncStateSyncing": "Syncing...",
+  "syncStateOfflinePending": "Pending offline",
+  "syncStateError": "Sync error",
+  "milestoneBooksReadTitle": "Books read",
+  "milestoneBooksReadDesc": "Finish books from your library to level up.",
+  "milestoneBooksReadUnit": "books",
+  "milestonePagesReadTitle": "Pages read",
+  "milestonePagesReadDesc": "Accumulate pages in sessions and finished reads.",
+  "milestonePagesReadUnit": "pages",
+  "milestoneSessionsTitle": "Reading sessions",
+  "milestoneSessionsDesc": "Log timed or manual sessions.",
+  "milestoneSessionsUnit": "sessions",
+  "milestoneReadingHoursTitle": "Reading hours",
+  "milestoneReadingHoursDesc": "Total time spent reading.",
+  "milestoneReadingHoursUnit": "hours",
+  "milestoneListeningHoursTitle": "Listening hours",
+  "milestoneListeningHoursDesc": "Total time listening to audiobooks.",
+  "milestoneListeningHoursUnit": "hours",
+  "milestoneQuotesTitle": "Saved quotes",
+  "milestoneQuotesDesc": "Keep memorable phrases and passages.",
+  "milestoneQuotesUnit": "quotes",
+  "milestoneReviewsTitle": "Reviews and ratings",
+  "milestoneReviewsDesc": "Rate and review the books you finish.",
+  "milestoneReviewsUnit": "reviews",
+  "milestoneStreakTitle": "Reading streak",
+  "milestoneStreakDesc": "Consecutive days with reading activity.",
+  "milestoneStreakUnit": "days",
+  "milestoneEpicBooksTitle": "Epic books",
+  "milestoneEpicBooksDesc": "Finish books of 500 pages or more.",
+  "milestoneEpicBooksUnit": "books"
+}

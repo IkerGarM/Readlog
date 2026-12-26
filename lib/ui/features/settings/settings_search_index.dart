@@ -3,6 +3,7 @@ import 'package:flutter/material.dart';
 
 import '../../../data/repositories/readlog_repository.dart';
 import '../../../domain/models/goal_and_profile.dart';
+import '../../../l10n/catalog_labels.dart';
 import '../../../l10n/context_localizations.dart';
 import '../../core/theme/readlog_theme.dart';
 
@@ -15,6 +16,7 @@ abstract final class SettingsRoutes {
   static const bookSources = '/settings/book-sources';
   static const theme = '/settings/theme';
   static const background = '/settings/background';
+  static const language = '/settings/language';
   static const shelf = '/settings/shelf';
   static const readingSpeed = '/settings/reading-speed';
   static const calendar = '/settings/calendar';
@@ -90,9 +92,10 @@ class SettingsEntry {
 
 /// Resumen de una línea para el subtítulo de la fila del índice, por ejemplo
 /// «Portada · Estante · M».
-String shelfDisplaySummary(AppSettings settings) =>
-    '${settings.viewMode.label} · ${settings.layoutMode.label} · '
-    '${settings.bookHeight.label}';
+String shelfDisplaySummary(BuildContext context, AppSettings settings) =>
+    '${settings.viewMode.localizedLabel(context)} · '
+    '${settings.layoutMode.localizedLabel(context)} · '
+    '${settings.bookHeight.localizedLabel(context)}';
 
 /// Minúsculas y sin tildes, para que "estanteria" encuentre "Estantería".
 String normalizeSearchText(String input) {
@@ -182,7 +185,7 @@ List<SettingsEntry> buildSettingsEntries(
       section: SettingsSection.appearance,
       icon: Icons.collections_bookmark_outlined,
       title: shelfTitle,
-      subtitle: shelfDisplaySummary(settings),
+      subtitle: shelfDisplaySummary(context, settings),
       keywords: l10n.settingsKeywordsShelf,
       route: SettingsRoutes.shelf,
     ),
@@ -191,8 +194,8 @@ List<SettingsEntry> buildSettingsEntries(
       section: SettingsSection.appearance,
       icon: Icons.language_outlined,
       title: l10n.language,
-      subtitle: l10n.settingsLanguageSubtitle,
-      route: SettingsRoutes.soon('language'),
+      subtitle: settings.localeCode == 'en' ? 'English' : 'Español',
+      route: SettingsRoutes.language,
     ),
     SettingsEntry(
       id: 'profile-design',

@@ -5,6 +5,7 @@ import 'package:flutter/material.dart';
 
 import '../../../data/repositories/readlog_repository.dart';
 import '../../../data/services/google_drive_sync_service.dart';
+import '../../../l10n/catalog_labels.dart';
 import '../../../l10n/context_localizations.dart';
 import 'settings_common.dart';
 
@@ -89,7 +90,7 @@ class SyncSettingsScreen extends StatelessWidget {
               children: [
                 ListTile(
                   leading: const Icon(Icons.cloud_outlined),
-                  title: Text(repository.syncState.label),
+                  title: Text(repository.syncState.localizedLabel(context)),
                   subtitle: Text(
                     repository.syncError ??
                         (repository.driveAccount == null

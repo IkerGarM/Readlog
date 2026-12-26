@@ -39,6 +39,7 @@ void main() {
           GlobalCupertinoLocalizations.delegate,
         ],
         supportedLocales: AppLocalizations.supportedLocales,
+  locale: const Locale('es'),
         home: RemindersSettingsScreen(
           repository: repository,
           reminderScheduler: reminderScheduler,

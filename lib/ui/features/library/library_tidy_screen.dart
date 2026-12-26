@@ -5,6 +5,7 @@ import '../../../data/repositories/readlog_repository.dart';
 import '../../../domain/models/book.dart';
 import '../../../domain/models/reading_activity.dart';
 import '../../../domain/use_cases/library_deduplicator.dart';
+import '../../../l10n/catalog_labels.dart';
 import '../../../l10n/context_localizations.dart';
 import '../settings/settings_search_index.dart';
 
@@ -373,7 +374,9 @@ class _LibraryTidyScreenState extends State<LibraryTidyScreen> {
                   _skipped.add(key);
                 }
               }),
-              title: Text('$kindLabel: ${s.canonicalValue}'),
+              title: Text(
+                '$kindLabel: ${isAuthor ? s.canonicalValue : catalogGenreLabel(context, s.canonicalValue)}',
+              ),
               subtitle: Text(l10n.tidyAffectedBooks(s.affectedBookIds.length)),
             ),
             Wrap(
@@ -388,7 +391,7 @@ class _LibraryTidyScreenState extends State<LibraryTidyScreen> {
                       onSelected: (_) => setState(() => _chosen[key] = variant),
                     )
                   else
-                    Chip(label: Text(variant)),
+                    Chip(label: Text(catalogGenreLabel(context, variant))),
               ],
             ),
           ],

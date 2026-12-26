@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 
 import '../../../core/constants/catalogs.dart';
 import '../../../domain/models/goal_and_profile.dart';
+import '../../../l10n/catalog_labels.dart';
 import '../../../l10n/context_localizations.dart';
 
 /// Selectores compartidos para madera, iluminación y fondo de pared de estantería.
@@ -53,7 +54,7 @@ class ShelfStyleControls extends StatelessWidget {
                         radius: 8,
                         backgroundColor: Color(preset.colorHex),
                       ),
-                label: Text(preset.label),
+                label: Text(shelfWoodPresetLabel(context, preset.id)),
                 selected: settings.shelfWoodStyle == preset.id,
                 onSelected: (_) =>
                     onChanged(settings.copyWith(shelfWoodStyle: preset.id)),

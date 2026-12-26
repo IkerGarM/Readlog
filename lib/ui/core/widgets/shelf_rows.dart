@@ -4,6 +4,7 @@ import 'package:flutter/material.dart';
 
 import '../../../core/constants/catalogs.dart';
 import '../../../domain/models/shelf.dart';
+import '../../../l10n/catalog_labels.dart';
 import '../../../l10n/context_localizations.dart';
 import 'book_cover_widget.dart';
 import 'shelf_layout.dart';
@@ -282,7 +283,7 @@ class _DecorationItem extends StatelessWidget {
     // El Tooltip va por fuera: así la pulsación larga del arrastre (más
     // interna) gana al Tooltip en pantallas táctiles.
     return Tooltip(
-      message: l10n.decorationEditTooltip(item?.label ?? l10n.decoration),
+      message: l10n.decorationEditTooltip(item == null ? l10n.decoration : decorationItemLabel(context, item)),
       child: editMode
           ? LongPressDraggable<ShelfDecoration>(
               data: decoration,

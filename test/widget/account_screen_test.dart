@@ -113,6 +113,7 @@ Widget _app(GoRouter router) => MaterialApp.router(
     GlobalCupertinoLocalizations.delegate,
   ],
   supportedLocales: AppLocalizations.supportedLocales,
+  locale: const Locale('es'),
 );
 
 void main() {

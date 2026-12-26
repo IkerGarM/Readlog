@@ -16,6 +16,7 @@ import '../../../data/services/ebook_service.dart';
 import '../../../data/services/gutenberg_service.dart';
 import '../../../domain/models/book.dart';
 import '../../../domain/use_cases/isbn_utils.dart';
+import '../../../l10n/catalog_labels.dart';
 import '../../../l10n/context_localizations.dart';
 
 Future<void> showAddBookOptionsSheet(
@@ -709,7 +710,7 @@ class _OnlineBookSearchScreenState extends State<OnlineBookSearchScreen> {
                               for (final s in OnlineSearchSort.values)
                                 DropdownMenuItem(
                                   value: s,
-                                  child: Text(context.l10n.sortOrder(s.label)),
+                                  child: Text(context.l10n.sortOrder(s.localizedLabel(context))),
                                 ),
                             ],
                             onChanged: (v) {
@@ -724,9 +725,7 @@ class _OnlineBookSearchScreenState extends State<OnlineBookSearchScreen> {
                             label: Text(
                               _languageFilter == null
                                   ? context.l10n.searchLanguage
-                                  : ReadlogCatalogs.languageLabel(
-                                      _languageFilter,
-                                    ),
+                                  : catalogLanguageLabel(context, _languageFilter),
                             ),
                             selected: _languageFilter != null,
                             onSelected: (_) => _openFiltersSheet(context),
@@ -746,7 +745,7 @@ class _OnlineBookSearchScreenState extends State<OnlineBookSearchScreen> {
                           ),
                           const SizedBox(width: 8),
                           FilterChip(
-                            label: Text(_genreFilter ?? context.l10n.genre),
+                            label: Text(_genreFilter == null ? context.l10n.genre : catalogGenreLabel(context, _genreFilter!)),
                             selected: _genreFilter != null,
                             onSelected: (_) => _openFiltersSheet(context),
                           ),
@@ -873,7 +872,7 @@ class _OnlineBookSearchScreenState extends State<OnlineBookSearchScreen> {
                 decoration: InputDecoration(labelText: ctx.l10n.bookType),
                 items: [
                   for (final f in BookFormat.values)
-                    DropdownMenuItem(value: f, child: Text(f.label)),
+                    DropdownMenuItem(value: f, child: Text(f.localizedLabel(context))),
                 ],
                 onChanged: (v) {
                   if (v != null) setModalState(() => format = v);
@@ -951,7 +950,10 @@ class _OnlineBookSearchScreenState extends State<OnlineBookSearchScreen> {
                       child: Text(ctx.l10n.allFormats),
                     ),
                     for (final e in ReadlogCatalogs.languages.entries)
-                      DropdownMenuItem(value: e.key, child: Text(e.value)),
+                      DropdownMenuItem(
+                        value: e.key,
+                        child: Text(catalogLanguageLabel(ctx, e.key)),
+                      ),
                   ],
                   onChanged: (v) => setModalState(() => lang = v),
                 ),
@@ -979,7 +981,10 @@ class _OnlineBookSearchScreenState extends State<OnlineBookSearchScreen> {
                       child: Text(ctx.l10n.allFormats),
                     ),
                     for (final g in widget.repository.genresCatalog)
-                      DropdownMenuItem(value: g, child: Text(g)),
+                      DropdownMenuItem(
+                        value: g,
+                        child: Text(catalogGenreLabel(ctx, g)),
+                      ),
                   ],
                   onChanged: (v) => setModalState(() => genre = v),
                 ),
@@ -1147,7 +1152,7 @@ class _OnlineResultCard extends StatelessWidget {
                         '${result.publishedYear}',
                       if (result.pageCount != null) '${result.pageCount} pág.',
                       if (result.languageCode != null)
-                        ReadlogCatalogs.languageLabel(result.languageCode),
+                        catalogLanguageLabel(context, result.languageCode),
                       if (result.seriesName != null) result.seriesName!,
                     ].join(' · '),
                     style: Theme.of(context).textTheme.bodySmall,
@@ -1376,7 +1381,7 @@ class _ManualBookFormScreenState extends State<ManualBookFormScreen> {
                     ),
                     items: [
                       for (final f in BookFormat.values)
-                        DropdownMenuItem(value: f, child: Text(f.label)),
+                        DropdownMenuItem(value: f, child: Text(f.localizedLabel(context))),
                     ],
                     onChanged: (v) {
                       if (v != null) setState(() => _format = v);
@@ -1470,7 +1475,7 @@ class _ManualBookFormScreenState extends State<ManualBookFormScreen> {
               children: [
                 for (final g in repo.genresCatalog.take(18))
                   FilterChip(
-                    label: Text(g),
+                    label: Text(catalogGenreLabel(context, g)),
                     selected: _selectedGenres.contains(g),
                     onSelected: (sel) => setState(() {
                       sel ? _selectedGenres.add(g) : _selectedGenres.remove(g);
@@ -1524,7 +1529,10 @@ class _ManualBookFormScreenState extends State<ManualBookFormScreen> {
                         child: Text(context.l10n.unspecified),
                       ),
                       for (final e in ReadlogCatalogs.languages.entries)
-                        DropdownMenuItem(value: e.key, child: Text(e.value)),
+                        DropdownMenuItem(
+                          value: e.key,
+                          child: Text(catalogLanguageLabel(context, e.key)),
+                        ),
                     ],
                     onChanged: (v) => setState(() => _languageCode = v),
                   ),

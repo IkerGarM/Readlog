@@ -32,6 +32,7 @@ void main() {
           GlobalCupertinoLocalizations.delegate,
         ],
         supportedLocales: AppLocalizations.supportedLocales,
+  locale: const Locale('es'),
         home: ProfileScreen(repository: repository),
       ),
     );

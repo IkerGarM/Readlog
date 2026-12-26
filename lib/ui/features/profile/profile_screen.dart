@@ -14,6 +14,7 @@ import '../../../domain/models/goal_and_profile.dart';
 import '../../../domain/models/shelf.dart';
 import '../../../domain/use_cases/calendar_layout.dart';
 import '../../../domain/use_cases/profile_layout.dart';
+import '../../../l10n/catalog_labels.dart';
 import '../../../l10n/context_localizations.dart';
 import '../../../domain/use_cases/stats_calculator.dart';
 import '../../core/widgets/book_cover_widget.dart';
@@ -997,7 +998,7 @@ class _GoalRingSummary extends StatelessWidget {
                   context.l10n.goalCurrentProgress(
                     current,
                     goal.targetAmount,
-                    goal.metric.label.toLowerCase(),
+                    goal.metric.localizedLabel(context).toLowerCase(),
                   ),
                 ),
                 if (daysUntilStart > 0)

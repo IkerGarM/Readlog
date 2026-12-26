@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 
 import '../../../domain/models/goal_and_profile.dart';
+import '../../../l10n/catalog_labels.dart';
 import '../../../l10n/context_localizations.dart';
 import 'shelf_style_controls.dart';
 
@@ -36,7 +37,7 @@ class ShelfDisplayControls extends StatelessWidget {
             for (final m in ShelfViewMode.values)
               ChoiceChip(
                 key: ValueKey('shelf-view-${m.code}'),
-                label: Text(m.label),
+                label: Text(m.localizedLabel(context)),
                 selected: s.viewMode == m,
                 onSelected: (_) => onChanged(s.copyWith(viewMode: m)),
               ),
@@ -51,7 +52,7 @@ class ShelfDisplayControls extends StatelessWidget {
             for (final l in ShelfLayoutMode.values)
               ChoiceChip(
                 key: ValueKey('shelf-layout-${l.code}'),
-                label: Text(l.label),
+                label: Text(l.localizedLabel(context)),
                 selected: s.layoutMode == l,
                 onSelected: (_) => onChanged(s.copyWith(layoutMode: l)),
               ),
@@ -69,7 +70,7 @@ class ShelfDisplayControls extends StatelessWidget {
             for (final h in BookHeightSize.values)
               ChoiceChip(
                 key: ValueKey('shelf-height-${h.code}'),
-                label: Text(h.label),
+                label: Text(h.localizedLabel(context)),
                 selected: s.bookHeight == h,
                 onSelected: (_) => onChanged(s.copyWith(bookHeight: h)),
               ),
@@ -84,7 +85,7 @@ class ShelfDisplayControls extends StatelessWidget {
             for (final sp in ShelfSpacing.values)
               ChoiceChip(
                 key: ValueKey('shelf-spacing-${sp.code}'),
-                label: Text(sp.label),
+                label: Text(sp.localizedLabel(context)),
                 selected: s.shelfSpacing == sp,
                 onSelected: (_) => onChanged(s.copyWith(shelfSpacing: sp)),
               ),

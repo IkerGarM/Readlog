@@ -3183,4 +3183,757 @@ class AppLocalizationsEs extends AppLocalizations {
   @override
   String get noBookSourcesEnabled =>
       'No hay fuentes activas. Actívalas en Configuración → Fuentes de libros.';
+
+  @override
+  String get genreFiction => 'Ficción';
+
+  @override
+  String get genreNonfiction => 'No ficción';
+
+  @override
+  String get genreFantasy => 'Fantasía';
+
+  @override
+  String get genreSciFi => 'Ciencia ficción';
+
+  @override
+  String get genreMysterySuspense => 'Misterio y suspense';
+
+  @override
+  String get genreRomance => 'Romance';
+
+  @override
+  String get genreHorror => 'Terror';
+
+  @override
+  String get genreHistoricalFiction => 'Novela histórica';
+
+  @override
+  String get genreClassics => 'Clásicos';
+
+  @override
+  String get genrePoetry => 'Poesía';
+
+  @override
+  String get genreEssay => 'Ensayo';
+
+  @override
+  String get genreBiographyMemoir => 'Biografía y memorias';
+
+  @override
+  String get genreHistory => 'Historia';
+
+  @override
+  String get genrePhilosophy => 'Filosofía';
+
+  @override
+  String get genrePsychology => 'Psicología';
+
+  @override
+  String get genreScience => 'Ciencia y divulgación';
+
+  @override
+  String get genreTechnology => 'Tecnología';
+
+  @override
+  String get genreSelfHelp => 'Desarrollo personal';
+
+  @override
+  String get genreBusinessEconomics => 'Negocios y economía';
+
+  @override
+  String get genreComics => 'Cómic y novela gráfica';
+
+  @override
+  String get genreManga => 'Manga';
+
+  @override
+  String get genreYoungAdult => 'Juvenil (YA)';
+
+  @override
+  String get genreChildren => 'Infantil';
+
+  @override
+  String get genreAdventure => 'Aventura';
+
+  @override
+  String get genreArtDesign => 'Arte y diseño';
+
+  @override
+  String get genreTravel => 'Viajes';
+
+  @override
+  String get genreCooking => 'Cocina';
+
+  @override
+  String get genreReligion => 'Religión y espiritualidad';
+
+  @override
+  String get genreDrama => 'Teatro';
+
+  @override
+  String get genreHumor => 'Humor';
+
+  @override
+  String get langEs => 'Español';
+
+  @override
+  String get langEn => 'Inglés';
+
+  @override
+  String get langFr => 'Francés';
+
+  @override
+  String get langDe => 'Alemán';
+
+  @override
+  String get langIt => 'Italiano';
+
+  @override
+  String get langPt => 'Portugués';
+
+  @override
+  String get langCa => 'Catalán';
+
+  @override
+  String get langGl => 'Gallego';
+
+  @override
+  String get langEu => 'Euskera';
+
+  @override
+  String get langJa => 'Japonés';
+
+  @override
+  String get langKo => 'Coreano';
+
+  @override
+  String get langZh => 'Chino';
+
+  @override
+  String get langRu => 'Ruso';
+
+  @override
+  String get langPl => 'Polaco';
+
+  @override
+  String get langNl => 'Neerlandés';
+
+  @override
+  String get langLv => 'Letón';
+
+  @override
+  String get langLa => 'Latín';
+
+  @override
+  String get langOther => 'Otro';
+
+  @override
+  String get speedCalm => 'Tranquilo';
+
+  @override
+  String get speedRelaxed => 'Relajado';
+
+  @override
+  String get speedSteady => 'Constante';
+
+  @override
+  String get speedBrisk => 'Ágil';
+
+  @override
+  String get speedSwift => 'Veloz';
+
+  @override
+  String get woodPerShelf => 'Por estante';
+
+  @override
+  String get woodWalnut => 'Nogal oscuro';
+
+  @override
+  String get woodOak => 'Roble cálido';
+
+  @override
+  String get woodPine => 'Pino natural';
+
+  @override
+  String get woodCedar => 'Cedro';
+
+  @override
+  String get woodEbony => 'Ébano';
+
+  @override
+  String get woodBirch => 'Abedul claro';
+
+  @override
+  String get unknownAuthor => 'Autor desconocido';
+
+  @override
+  String get goalMetricBooks => 'Libros';
+
+  @override
+  String get goalMetricPages => 'Páginas';
+
+  @override
+  String get goalMetricMinutes => 'Tiempo (minutos)';
+
+  @override
+  String get goalFilterBoth => 'Lectura y escucha';
+
+  @override
+  String get goalFilterReadingOnly => 'Solo lectura';
+
+  @override
+  String get goalFilterListeningOnly => 'Solo escucha';
+
+  @override
+  String get goalPeriodDaily => 'Cada día';
+
+  @override
+  String get goalPeriodWeekly => 'Cada semana';
+
+  @override
+  String get goalPeriodMonthly => 'Cada mes';
+
+  @override
+  String get goalPeriodYearly => 'Este año';
+
+  @override
+  String get goalPeriodCustom => 'Personalizado';
+
+  @override
+  String get shelfViewCover => 'Portada';
+
+  @override
+  String get shelfViewSpine3d => 'Lomo 3D';
+
+  @override
+  String get shelfViewSpineFlat => 'Lomo plano';
+
+  @override
+  String get shelfViewMixed => 'Mezclar portadas y lomos';
+
+  @override
+  String get shelfLayoutShelf => 'Estante';
+
+  @override
+  String get shelfLayoutList => 'Lista';
+
+  @override
+  String get shelfSpacingTight => 'Ajustado';
+
+  @override
+  String get shelfSpacingSmall => 'Pequeño';
+
+  @override
+  String get shelfSpacingMedium => 'Mediano';
+
+  @override
+  String get shelfSpacingLarge => 'Grande';
+
+  @override
+  String get sortManual => 'Manual';
+
+  @override
+  String get sortTitle => 'Título';
+
+  @override
+  String get sortAuthorLast => 'Autor';
+
+  @override
+  String get sortAuthorFirst => 'Autor (nombre)';
+
+  @override
+  String get sortDateAdded => 'Fecha agregada';
+
+  @override
+  String get sortDateStarted => 'Fecha de inicio';
+
+  @override
+  String get sortDateFinished => 'Fecha de finalización';
+
+  @override
+  String get sortLastRead => 'Última fecha de lectura';
+
+  @override
+  String get sortRating => 'Calificación';
+
+  @override
+  String get sortPublishedDate => 'Fecha de publicación';
+
+  @override
+  String get sortTags => 'Etiquetas';
+
+  @override
+  String get sortPages => 'Páginas';
+
+  @override
+  String get sortGenres => 'Géneros';
+
+  @override
+  String get filterDateNone => 'Ninguna';
+
+  @override
+  String get filterDateAdded => 'Libro agregado';
+
+  @override
+  String get filterDateStarted => 'Inicio';
+
+  @override
+  String get filterDateFinished => 'Finalización';
+
+  @override
+  String get formatHardcover => 'Tapa dura';
+
+  @override
+  String get formatPaperback => 'Tapa blanda';
+
+  @override
+  String get formatEbook => 'Libro electrónico';
+
+  @override
+  String get formatAudiobook => 'Audiolibro';
+
+  @override
+  String get formatMixed => 'Mixto';
+
+  @override
+  String get formatOther => 'Otro';
+
+  @override
+  String get quoteKindQuote => 'Cita';
+
+  @override
+  String get quoteKindNote => 'Nota';
+
+  @override
+  String get purchaseKindPurchase => 'Compra';
+
+  @override
+  String get purchaseKindLoan => 'Préstamo';
+
+  @override
+  String get purchaseKindGift => 'Regalo';
+
+  @override
+  String get decoCatPlants => 'Plantas';
+
+  @override
+  String get decoCatFood => 'Comida';
+
+  @override
+  String get decoCatClocks => 'Relojes';
+
+  @override
+  String get decoCatCandles => 'Velas';
+
+  @override
+  String get decoCatVehicles => 'Vehículos';
+
+  @override
+  String get decoCatBuildings => 'Edificios';
+
+  @override
+  String get decoCatDecoration => 'Decoración';
+
+  @override
+  String get decoCatFrames => 'Marcos';
+
+  @override
+  String get decoCatSports => 'Deportes';
+
+  @override
+  String get decoCatParties => 'Fiestas';
+
+  @override
+  String get decoCatOther => 'Otros';
+
+  @override
+  String get decoCatLandmarks => 'Monumentos';
+
+  @override
+  String get decoCatScience => 'Ciencia y exploración';
+
+  @override
+  String get decoCatArt => 'Arte y cultura';
+
+  @override
+  String get decoCatCuriosities => 'Curiosidades';
+
+  @override
+  String get decoCatHome => 'Hogar y naturaleza';
+
+  @override
+  String get decoCatGames => 'Juegos y juguetes';
+
+  @override
+  String get decoPlantMonstera => 'Monstera';
+
+  @override
+  String get decoPlantCactus => 'Cactus';
+
+  @override
+  String get decoPlantBonsai => 'Bonsái';
+
+  @override
+  String get decoPlantSucculent => 'Suculenta';
+
+  @override
+  String get decoFoodCoffee => 'Taza de café';
+
+  @override
+  String get decoFoodTea => 'Tetera';
+
+  @override
+  String get decoFoodCroissant => 'Croissant';
+
+  @override
+  String get decoFoodCookie => 'Galletas';
+
+  @override
+  String get decoClockVintage => 'Reloj vintage';
+
+  @override
+  String get decoClockHourglass => 'Reloj de arena';
+
+  @override
+  String get decoClockHourglassWood => 'Reloj de arena de madera';
+
+  @override
+  String get decoClockPocket => 'Reloj de bolsillo';
+
+  @override
+  String get decoCandleWarm => 'Vela aromática';
+
+  @override
+  String get decoCandleLamp => 'Lámpara de mesa';
+
+  @override
+  String get decoCandleLantern => 'Farolillo';
+
+  @override
+  String get decoVehicleTrain => 'Tren miniatura';
+
+  @override
+  String get decoVehicleRocket => 'Cohete';
+
+  @override
+  String get decoVehicleSteamTrain => 'Locomotora de vapor';
+
+  @override
+  String get decoBuildingCastle => 'Torre / Castillo';
+
+  @override
+  String get decoBuildingLibrary => 'Templo clásico';
+
+  @override
+  String get decoDecorGlobe => 'Globo terráqueo';
+
+  @override
+  String get decoDecorGlasses => 'Gafas de lectura';
+
+  @override
+  String get decoDecorCat => 'Gato lector';
+
+  @override
+  String get decoDecorBookends => 'Sujetalibros';
+
+  @override
+  String get decoFramePhoto => 'Marco clásico';
+
+  @override
+  String get decoFrameArt => 'Cuadro';
+
+  @override
+  String get decoFramePolaroid => 'Polaroid';
+
+  @override
+  String get decoSportChess => 'Ajedrez / Trofeo';
+
+  @override
+  String get decoSportCompass => 'Brújula';
+
+  @override
+  String get decoPartyStar => 'Estrella festiva';
+
+  @override
+  String get decoPartyGift => 'Regalo';
+
+  @override
+  String get decoOtherFeather => 'Pluma';
+
+  @override
+  String get decoOtherMusic => 'Gramófono / Música';
+
+  @override
+  String get decoOtherVinyl => 'Disco de vinilo';
+
+  @override
+  String get decoLandmarkEiffel => 'Torre Eiffel';
+
+  @override
+  String get decoLandmarkPisa => 'Torre de Pisa';
+
+  @override
+  String get decoLandmarkBigBen => 'Big Ben';
+
+  @override
+  String get decoLandmarkColosseum => 'Coliseo';
+
+  @override
+  String get decoLandmarkPagoda => 'Pagoda';
+
+  @override
+  String get decoLandmarkLiberty => 'Estatua de la Libertad';
+
+  @override
+  String get decoLandmarkPyramid => 'Pirámide';
+
+  @override
+  String get decoLandmarkMoai => 'Moái';
+
+  @override
+  String get decoLandmarkArc => 'Arco del Triunfo';
+
+  @override
+  String get decoLandmarkTajMahal => 'Taj Mahal';
+
+  @override
+  String get decoScienceGlobe => 'Globo antiguo';
+
+  @override
+  String get decoScienceArmillary => 'Esfera armilar';
+
+  @override
+  String get decoScienceTelescope => 'Telescopio';
+
+  @override
+  String get decoScienceMicroscope => 'Microscopio';
+
+  @override
+  String get decoScienceCompass => 'Brújula de bolsillo';
+
+  @override
+  String get decoScienceBarometer => 'Barómetro';
+
+  @override
+  String get decoScienceOrrery => 'Sistema solar';
+
+  @override
+  String get decoNavCompassRose => 'Rosa de los vientos';
+
+  @override
+  String get decoSpaceAstronaut => 'Astronauta';
+
+  @override
+  String get decoSpaceSaturn => 'Saturno';
+
+  @override
+  String get decoCultureTypewriter => 'Máquina de escribir';
+
+  @override
+  String get decoCultureMask => 'Máscara veneciana';
+
+  @override
+  String get decoCultureClapperboard => 'Claqueta';
+
+  @override
+  String get decoCultureCamera => 'Cámara antigua';
+
+  @override
+  String get decoCultureGuitar => 'Guitarra';
+
+  @override
+  String get decoCultureFountainPen => 'Pluma y tintero';
+
+  @override
+  String get decoCultureMusicBox => 'Caja de música';
+
+  @override
+  String get decoCurioSkull => 'Calavera';
+
+  @override
+  String get decoCurioShipBottle => 'Barco en botella';
+
+  @override
+  String get decoCurioSandBottle => 'Botella de arena';
+
+  @override
+  String get decoCurioIcosahedron => 'Icosaedro';
+
+  @override
+  String get decoCurioChest => 'Cofre del tesoro';
+
+  @override
+  String get decoCurioBell => 'Campana de latón';
+
+  @override
+  String get decoCurioFossil => 'Fósil de ammonites';
+
+  @override
+  String get decoCurioLayeredJar => 'Frasco de capas';
+
+  @override
+  String get decoNatureBonsai => 'Bonsái';
+
+  @override
+  String get decoDecorVase => 'Jarrón';
+
+  @override
+  String get decoDecorOrigamiCrane => 'Grulla de papel';
+
+  @override
+  String get decoDecorLantern => 'Farol de campo';
+
+  @override
+  String get decoDecorRoseDome => 'Rosa bajo campana';
+
+  @override
+  String get decoDecorLighthouse => 'Faro';
+
+  @override
+  String get decoToyFigure => 'Figura coleccionable';
+
+  @override
+  String get decoGameBlock => 'Bloque de césped';
+
+  @override
+  String get decoGameHandheld => 'Consola portátil';
+
+  @override
+  String get decoGameCube => 'Cubo de colores';
+
+  @override
+  String get decoGameChessKnight => 'Caballo de ajedrez';
+
+  @override
+  String get decoToyDinosaur => 'Dinosaurio';
+
+  @override
+  String get sortRelevance => 'Relevancia';
+
+  @override
+  String get sortNewest => 'Más nuevos';
+
+  @override
+  String get sortOldest => 'Más antiguos';
+
+  @override
+  String get sortTopRated => 'Mejor calificados';
+
+  @override
+  String get pagesBucketLt200 => '< 200 pág.';
+
+  @override
+  String get pagesBucket200 => '200–399 pág.';
+
+  @override
+  String get pagesBucket400 => '400–599 pág.';
+
+  @override
+  String get pagesBucket600 => '600+ pág.';
+
+  @override
+  String get syncStateDisconnected => 'Desconectado';
+
+  @override
+  String get syncStateConnecting => 'Conectando...';
+
+  @override
+  String get syncStateIdle => 'Sincronizado';
+
+  @override
+  String get syncStateSyncing => 'Sincronizando...';
+
+  @override
+  String get syncStateOfflinePending => 'Pendiente sin conexión';
+
+  @override
+  String get syncStateError => 'Error de sincronización';
+
+  @override
+  String get milestoneBooksReadTitle => 'Libros leídos';
+
+  @override
+  String get milestoneBooksReadDesc =>
+      'Completa libros de tu biblioteca para subir de nivel.';
+
+  @override
+  String get milestoneBooksReadUnit => 'libros';
+
+  @override
+  String get milestonePagesReadTitle => 'Páginas leídas';
+
+  @override
+  String get milestonePagesReadDesc =>
+      'Acumula páginas en sesiones y lecturas completadas.';
+
+  @override
+  String get milestonePagesReadUnit => 'páginas';
+
+  @override
+  String get milestoneSessionsTitle => 'Sesiones de lectura';
+
+  @override
+  String get milestoneSessionsDesc =>
+      'Registra sesiones cronometradas o manuales.';
+
+  @override
+  String get milestoneSessionsUnit => 'sesiones';
+
+  @override
+  String get milestoneReadingHoursTitle => 'Horas de lectura';
+
+  @override
+  String get milestoneReadingHoursDesc => 'Tiempo total dedicado a leer.';
+
+  @override
+  String get milestoneReadingHoursUnit => 'horas';
+
+  @override
+  String get milestoneListeningHoursTitle => 'Horas de escucha';
+
+  @override
+  String get milestoneListeningHoursDesc =>
+      'Tiempo total escuchando audiolibros.';
+
+  @override
+  String get milestoneListeningHoursUnit => 'horas';
+
+  @override
+  String get milestoneQuotesTitle => 'Citas guardadas';
+
+  @override
+  String get milestoneQuotesDesc => 'Conserva frases y fragmentos memorables.';
+
+  @override
+  String get milestoneQuotesUnit => 'citas';
+
+  @override
+  String get milestoneReviewsTitle => 'Reseñas y valoraciones';
+
+  @override
+  String get milestoneReviewsDesc =>
+      'Califica y reseña los libros que terminas.';
+
+  @override
+  String get milestoneReviewsUnit => 'reseñas';
+
+  @override
+  String get milestoneStreakTitle => 'Racha de lectura';
+
+  @override
+  String get milestoneStreakDesc =>
+      'Días consecutivos con actividad de lectura.';
+
+  @override
+  String get milestoneStreakUnit => 'días';
+
+  @override
+  String get milestoneEpicBooksTitle => 'Libros épicos';
+
+  @override
+  String get milestoneEpicBooksDesc => 'Termina libros de 500 páginas o más.';
+
+  @override
+  String get milestoneEpicBooksUnit => 'libros';
 }

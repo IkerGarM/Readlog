@@ -93,7 +93,6 @@ void main() {
     await tester.pumpAndSettle();
 
     for (final id in [
-      'language',
       'summaries',
       'tips',
       'previous-updates',
@@ -395,6 +394,7 @@ const _delegates = [
 Widget _settingsApp(ReadlogRepository repository) => MaterialApp.router(
   localizationsDelegates: _delegates,
   supportedLocales: AppLocalizations.supportedLocales,
+  locale: const Locale('es'),
   routerConfig: GoRouter(
     initialLocation: '/settings',
     routes: settingsRoutes(
@@ -407,6 +407,7 @@ Widget _settingsApp(ReadlogRepository repository) => MaterialApp.router(
 Widget _screenApp(Widget home) => MaterialApp(
   localizationsDelegates: _delegates,
   supportedLocales: AppLocalizations.supportedLocales,
+  locale: const Locale('es'),
   home: home,
 );
 

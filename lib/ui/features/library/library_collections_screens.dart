@@ -6,6 +6,7 @@ import 'package:uuid/uuid.dart';
 import '../../../data/repositories/readlog_repository.dart';
 import '../../../domain/models/book.dart';
 import '../../../domain/models/reading_activity.dart';
+import '../../../l10n/catalog_labels.dart';
 import '../../../l10n/context_localizations.dart';
 import '../../core/widgets/book_cover_widget.dart';
 
@@ -452,7 +453,7 @@ class _QuotesAndNotesScreenState extends State<QuotesAndNotesScreen> {
                                     )
                                   else if (q.pageNumber != null)
                                     context.l10n.pageNumber(q.pageNumber!),
-                                  q.kind.label,
+                                  q.kind.localizedLabel(context),
                                 ].join(' · '),
                               ),
                               trailing: IconButton(
@@ -675,7 +676,7 @@ class _PurchaseRecordsScreenState extends State<PurchaseRecordsScreen> {
                               title: Text(book?.title ?? context.l10n.book),
                               subtitle: Text(
                                 [
-                                  r.kind.label,
+                                  r.kind.localizedLabel(context),
                                   if (r.storeOrPerson != null &&
                                       r.storeOrPerson!.isNotEmpty)
                                     r.storeOrPerson!,

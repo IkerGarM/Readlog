@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 
 import '../../../core/constants/catalogs.dart';
 import '../../../data/repositories/readlog_repository.dart';
+import '../../../l10n/catalog_labels.dart';
 import '../../../l10n/context_localizations.dart';
 import 'settings_common.dart';
 
@@ -52,7 +53,7 @@ class _ReadingSpeedSettingsScreenState
                                 'reading-speed-${preset.pagesPerHour}',
                               ),
                               selected: speed == preset.pagesPerHour,
-                              title: Text(preset.label),
+                              title: Text(readingSpeedPresetLabel(context, preset.pagesPerHour)),
                               subtitle: Text(
                                 context.l10n.pagesPerHour(
                                   '${preset.pagesPerHour}',

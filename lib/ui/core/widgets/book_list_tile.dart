@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 
 import '../../../domain/models/book.dart';
+import '../../../l10n/catalog_labels.dart';
 import '../../../l10n/context_localizations.dart';
 import 'book_cover_widget.dart';
 
@@ -52,7 +53,7 @@ class BookListTile extends StatelessWidget {
                   Chip(
                     visualDensity: VisualDensity.compact,
                     materialTapTargetSize: MaterialTapTargetSize.shrinkWrap,
-                    label: Text(context.l10n.bookListGenre(genre)),
+                    label: Text(context.l10n.bookListGenre(catalogGenreLabel(context, genre))),
                   ),
                 if (book.pageCount != null)
                   Chip(

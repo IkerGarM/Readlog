@@ -1386,13 +1386,31 @@
   "coverColorsExtractHint": "Usa el color dominante de cada portada nueva",
   "coverColorsAllDone": "Todos tus libros ya tienen colores",
   "coverColorsGenerate": "{count, plural, =1{Generar colores (1 libro)} other{Generar colores ({count} libros)}}",
-  "@coverColorsGenerate": {"placeholders": {"count": {"type": "int"}}},
+  "@coverColorsGenerate": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "coverColorsGenerated": "{count, plural, =0{No se pudo leer ninguna portada} =1{Color generado para 1 libro} other{Colores generados para {count} libros}}",
-  "@coverColorsGenerated": {"placeholders": {"count": {"type": "int"}}},
+  "@coverColorsGenerated": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "coverColorsRingTitle": "Tu biblioteca en color",
   "coverColorsRingHint": "Cada porción es un libro, según sus páginas. Toca o desliza por el anillo para explorar",
   "coverColorsPages": "{count, plural, =1{1 página} other{{count} páginas}}",
-  "@coverColorsPages": {"placeholders": {"count": {"type": "int"}}},
+  "@coverColorsPages": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "coverColorsOpenBook": "Ver libro",
   "coverColorsToneWarm": "Tu tono predominante es cálido",
   "coverColorsToneCold": "Tu tono predominante es frío",
@@ -1408,10 +1426,22 @@
   "colorGroupDark": "Oscuros",
   "colorGroupGray": "Grises",
   "coverColorsTonePages": "{count, plural, =1{promedio de 1 página} other{promedio de {count} páginas}}",
-  "@coverColorsTonePages": {"placeholders": {"count": {"type": "int"}}},
+  "@coverColorsTonePages": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "coverColorsEmpty": "Añade libros para ver el anillo",
   "coverColorsTotal": "{count, plural, =1{1 libro} other{{count} libros}}",
-  "@coverColorsTotal": {"placeholders": {"count": {"type": "int"}}},
+  "@coverColorsTotal": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "settingsSeriesSubtitle": "Ver todas las series",
   "settingsSortLibrary": "Ordenar biblioteca",
   "settingsSortLibrarySubtitle": "Alfabético, fecha, etc.",
@@ -1490,15 +1520,23 @@
   "pastMonthDetail": "{sessions} sesiones · {books} libros terminados",
   "@pastMonthDetail": {
     "placeholders": {
-      "sessions": {"type": "String"},
-      "books": {"type": "String"}
+      "sessions": {
+        "type": "String"
+      },
+      "books": {
+        "type": "String"
+      }
     }
   },
   "readingSpeedSubtitle": "{pages} páginas/h · {minutes} min/página",
   "@readingSpeedSubtitle": {
     "placeholders": {
-      "pages": {"type": "String"},
-      "minutes": {"type": "String"}
+      "pages": {
+        "type": "String"
+      },
+      "minutes": {
+        "type": "String"
+      }
     }
   },
   "manageLibraryData": "Gestionar estantes y catálogos",
@@ -1751,17 +1789,68 @@
   "widgetWeekdays": "L M X J V S D",
   "widgetMonths": "Enero Febrero Marzo Abril Mayo Junio Julio Agosto Septiembre Octubre Noviembre Diciembre",
   "widgetProgressValue": "{percent} % · página {current} de {total}",
-  "@widgetProgressValue": {"placeholders": {"percent": {"type": "int"}, "current": {"type": "int"}, "total": {"type": "int"}}},
+  "@widgetProgressValue": {
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      },
+      "current": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
   "widgetGoalBooks": "{done} de {target} libros",
-  "@widgetGoalBooks": {"placeholders": {"done": {"type": "int"}, "target": {"type": "int"}}},
+  "@widgetGoalBooks": {
+    "placeholders": {
+      "done": {
+        "type": "int"
+      },
+      "target": {
+        "type": "int"
+      }
+    }
+  },
   "widgetGoalPages": "{done} de {target} páginas",
-  "@widgetGoalPages": {"placeholders": {"done": {"type": "int"}, "target": {"type": "int"}}},
+  "@widgetGoalPages": {
+    "placeholders": {
+      "done": {
+        "type": "int"
+      },
+      "target": {
+        "type": "int"
+      }
+    }
+  },
   "widgetGoalMinutes": "{done} de {target} minutos",
-  "@widgetGoalMinutes": {"placeholders": {"done": {"type": "int"}, "target": {"type": "int"}}},
+  "@widgetGoalMinutes": {
+    "placeholders": {
+      "done": {
+        "type": "int"
+      },
+      "target": {
+        "type": "int"
+      }
+    }
+  },
   "widgetStreakDays": "{days, plural, =1{1 día} other{{days} días}}",
-  "@widgetStreakDays": {"placeholders": {"days": {"type": "int"}}},
+  "@widgetStreakDays": {
+    "placeholders": {
+      "days": {
+        "type": "int"
+      }
+    }
+  },
   "catalogBookCount": "{count, plural, =0{0 libros} =1{1 libro} other{{count} libros}}",
-  "@catalogBookCount": {"placeholders": {"count": {"type": "int"}}},
+  "@catalogBookCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "shelfSortTooltip": "Ordenar estantes",
   "shelfSortManual": "Orden manual",
   "shelfSortAlphaAsc": "Alfabético (A–Z)",
@@ -1773,10 +1862,22 @@
   "newShelfTitle": "Nuevo estante",
   "editAction": "Editar",
   "catalogSelectedCount": "{count, plural, =1{1 seleccionado} other{{count} seleccionados}}",
-  "@catalogSelectedCount": {"placeholders": {"count": {"type": "int"}}},
+  "@catalogSelectedCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "catalogSelectAll": "Seleccionar todo",
   "catalogDeleteSelectedConfirm": "{count, plural, =1{¿Eliminar el elemento seleccionado? Se quitará de los libros que lo usen.} other{¿Eliminar los {count} elementos seleccionados? Se quitarán de los libros que los usen.}}",
-  "@catalogDeleteSelectedConfirm": {"placeholders": {"count": {"type": "int"}}},
+  "@catalogDeleteSelectedConfirm": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "emptyTagsTitle": "Aún no tienes etiquetas",
   "emptyTagsSubtitle": "Crea etiquetas para organizar tus libros por tema, estado de ánimo o colección.",
   "addTagButton": "Añadir etiqueta",
@@ -1786,10 +1887,25 @@
   "shelfSystemBadge": "Del sistema",
   "shelfOnlyWithBooks": "Solo con libros",
   "shelfReadingProgress": "Progreso promedio: {percent} %",
-  "@shelfReadingProgress": {"placeholders": {"percent": {"type": "int"}}},
+  "@shelfReadingProgress": {
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
   "catalogDuplicateTitle": "Posible duplicado",
   "catalogDuplicateBody": "Ya existe «{existing}», que es similar a «{candidate}» (diferencia de tildes o mayúsculas). ¿Quieres añadirlo de todos modos?",
-  "@catalogDuplicateBody": {"placeholders": {"existing": {"type": "String"}, "candidate": {"type": "String"}}},
+  "@catalogDuplicateBody": {
+    "placeholders": {
+      "existing": {
+        "type": "String"
+      },
+      "candidate": {
+        "type": "String"
+      }
+    }
+  },
   "catalogAddAnyway": "Añadir de todos modos",
   "freeLibrariesTitle": "Bibliotecas libres",
   "freeLibrariesOptionTitle": "Bibliotecas de libros gratis",
@@ -1812,19 +1928,279 @@
   "googleCseCx": "CX del motor de búsqueda",
   "siteSearchNeedsGoogle": "Esta fuente no tiene API. Para buscar «{query}» se abrirá Google con site:{domain}.",
   "@siteSearchNeedsGoogle": {
-    "placeholders": {"query": {"type": "String"}, "domain": {"type": "String"}}
+    "placeholders": {
+      "query": {
+        "type": "String"
+      },
+      "domain": {
+        "type": "String"
+      }
+    }
   },
   "openInBrowser": "Abrir en el navegador",
   "sourceSearchError": "No se pudo buscar. Inténtalo de nuevo.",
   "sourceNoResults": "Sin resultados en esta fuente.",
   "sourceAddedToReading": "\"{title}\" añadido a Por leer.",
   "@sourceAddedToReading": {
-    "placeholders": {"title": {"type": "String"}}
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
   },
   "sourceImportError": "No se pudo añadir el libro. Inténtalo de nuevo.",
   "download": "Descargar",
   "read": "Leer",
   "importing": "Añadiendo…",
   "freeBadge": "Gratis",
-  "noBookSourcesEnabled": "No hay fuentes activas. Actívalas en Configuración → Fuentes de libros."
+  "noBookSourcesEnabled": "No hay fuentes activas. Actívalas en Configuración → Fuentes de libros.",
+  "genreFiction": "Ficción",
+  "genreNonfiction": "No ficción",
+  "genreFantasy": "Fantasía",
+  "genreSciFi": "Ciencia ficción",
+  "genreMysterySuspense": "Misterio y suspense",
+  "genreRomance": "Romance",
+  "genreHorror": "Terror",
+  "genreHistoricalFiction": "Novela histórica",
+  "genreClassics": "Clásicos",
+  "genrePoetry": "Poesía",
+  "genreEssay": "Ensayo",
+  "genreBiographyMemoir": "Biografía y memorias",
+  "genreHistory": "Historia",
+  "genrePhilosophy": "Filosofía",
+  "genrePsychology": "Psicología",
+  "genreScience": "Ciencia y divulgación",
+  "genreTechnology": "Tecnología",
+  "genreSelfHelp": "Desarrollo personal",
+  "genreBusinessEconomics": "Negocios y economía",
+  "genreComics": "Cómic y novela gráfica",
+  "genreManga": "Manga",
+  "genreYoungAdult": "Juvenil (YA)",
+  "genreChildren": "Infantil",
+  "genreAdventure": "Aventura",
+  "genreArtDesign": "Arte y diseño",
+  "genreTravel": "Viajes",
+  "genreCooking": "Cocina",
+  "genreReligion": "Religión y espiritualidad",
+  "genreDrama": "Teatro",
+  "genreHumor": "Humor",
+  "langEs": "Español",
+  "langEn": "Inglés",
+  "langFr": "Francés",
+  "langDe": "Alemán",
+  "langIt": "Italiano",
+  "langPt": "Portugués",
+  "langCa": "Catalán",
+  "langGl": "Gallego",
+  "langEu": "Euskera",
+  "langJa": "Japonés",
+  "langKo": "Coreano",
+  "langZh": "Chino",
+  "langRu": "Ruso",
+  "langPl": "Polaco",
+  "langNl": "Neerlandés",
+  "langLv": "Letón",
+  "langLa": "Latín",
+  "langOther": "Otro",
+  "speedCalm": "Tranquilo",
+  "speedRelaxed": "Relajado",
+  "speedSteady": "Constante",
+  "speedBrisk": "Ágil",
+  "speedSwift": "Veloz",
+  "woodPerShelf": "Por estante",
+  "woodWalnut": "Nogal oscuro",
+  "woodOak": "Roble cálido",
+  "woodPine": "Pino natural",
+  "woodCedar": "Cedro",
+  "woodEbony": "Ébano",
+  "woodBirch": "Abedul claro",
+  "unknownAuthor": "Autor desconocido",
+  "goalMetricBooks": "Libros",
+  "goalMetricPages": "Páginas",
+  "goalMetricMinutes": "Tiempo (minutos)",
+  "goalFilterBoth": "Lectura y escucha",
+  "goalFilterReadingOnly": "Solo lectura",
+  "goalFilterListeningOnly": "Solo escucha",
+  "goalPeriodDaily": "Cada día",
+  "goalPeriodWeekly": "Cada semana",
+  "goalPeriodMonthly": "Cada mes",
+  "goalPeriodYearly": "Este año",
+  "goalPeriodCustom": "Personalizado",
+  "shelfViewCover": "Portada",
+  "shelfViewSpine3d": "Lomo 3D",
+  "shelfViewSpineFlat": "Lomo plano",
+  "shelfViewMixed": "Mezclar portadas y lomos",
+  "shelfLayoutShelf": "Estante",
+  "shelfLayoutList": "Lista",
+  "shelfSpacingTight": "Ajustado",
+  "shelfSpacingSmall": "Pequeño",
+  "shelfSpacingMedium": "Mediano",
+  "shelfSpacingLarge": "Grande",
+  "sortManual": "Manual",
+  "sortTitle": "Título",
+  "sortAuthorLast": "Autor",
+  "sortAuthorFirst": "Autor (nombre)",
+  "sortDateAdded": "Fecha agregada",
+  "sortDateStarted": "Fecha de inicio",
+  "sortDateFinished": "Fecha de finalización",
+  "sortLastRead": "Última fecha de lectura",
+  "sortRating": "Calificación",
+  "sortPublishedDate": "Fecha de publicación",
+  "sortTags": "Etiquetas",
+  "sortPages": "Páginas",
+  "sortGenres": "Géneros",
+  "filterDateNone": "Ninguna",
+  "filterDateAdded": "Libro agregado",
+  "filterDateStarted": "Inicio",
+  "filterDateFinished": "Finalización",
+  "formatHardcover": "Tapa dura",
+  "formatPaperback": "Tapa blanda",
+  "formatEbook": "Libro electrónico",
+  "formatAudiobook": "Audiolibro",
+  "formatMixed": "Mixto",
+  "formatOther": "Otro",
+  "quoteKindQuote": "Cita",
+  "quoteKindNote": "Nota",
+  "purchaseKindPurchase": "Compra",
+  "purchaseKindLoan": "Préstamo",
+  "purchaseKindGift": "Regalo",
+  "decoCatPlants": "Plantas",
+  "decoCatFood": "Comida",
+  "decoCatClocks": "Relojes",
+  "decoCatCandles": "Velas",
+  "decoCatVehicles": "Vehículos",
+  "decoCatBuildings": "Edificios",
+  "decoCatDecoration": "Decoración",
+  "decoCatFrames": "Marcos",
+  "decoCatSports": "Deportes",
+  "decoCatParties": "Fiestas",
+  "decoCatOther": "Otros",
+  "decoCatLandmarks": "Monumentos",
+  "decoCatScience": "Ciencia y exploración",
+  "decoCatArt": "Arte y cultura",
+  "decoCatCuriosities": "Curiosidades",
+  "decoCatHome": "Hogar y naturaleza",
+  "decoCatGames": "Juegos y juguetes",
+  "decoPlantMonstera": "Monstera",
+  "decoPlantCactus": "Cactus",
+  "decoPlantBonsai": "Bonsái",
+  "decoPlantSucculent": "Suculenta",
+  "decoFoodCoffee": "Taza de café",
+  "decoFoodTea": "Tetera",
+  "decoFoodCroissant": "Croissant",
+  "decoFoodCookie": "Galletas",
+  "decoClockVintage": "Reloj vintage",
+  "decoClockHourglass": "Reloj de arena",
+  "decoClockHourglassWood": "Reloj de arena de madera",
+  "decoClockPocket": "Reloj de bolsillo",
+  "decoCandleWarm": "Vela aromática",
+  "decoCandleLamp": "Lámpara de mesa",
+  "decoCandleLantern": "Farolillo",
+  "decoVehicleTrain": "Tren miniatura",
+  "decoVehicleRocket": "Cohete",
+  "decoVehicleSteamTrain": "Locomotora de vapor",
+  "decoBuildingCastle": "Torre / Castillo",
+  "decoBuildingLibrary": "Templo clásico",
+  "decoDecorGlobe": "Globo terráqueo",
+  "decoDecorGlasses": "Gafas de lectura",
+  "decoDecorCat": "Gato lector",
+  "decoDecorBookends": "Sujetalibros",
+  "decoFramePhoto": "Marco clásico",
+  "decoFrameArt": "Cuadro",
+  "decoFramePolaroid": "Polaroid",
+  "decoSportChess": "Ajedrez / Trofeo",
+  "decoSportCompass": "Brújula",
+  "decoPartyStar": "Estrella festiva",
+  "decoPartyGift": "Regalo",
+  "decoOtherFeather": "Pluma",
+  "decoOtherMusic": "Gramófono / Música",
+  "decoOtherVinyl": "Disco de vinilo",
+  "decoLandmarkEiffel": "Torre Eiffel",
+  "decoLandmarkPisa": "Torre de Pisa",
+  "decoLandmarkBigBen": "Big Ben",
+  "decoLandmarkColosseum": "Coliseo",
+  "decoLandmarkPagoda": "Pagoda",
+  "decoLandmarkLiberty": "Estatua de la Libertad",
+  "decoLandmarkPyramid": "Pirámide",
+  "decoLandmarkMoai": "Moái",
+  "decoLandmarkArc": "Arco del Triunfo",
+  "decoLandmarkTajMahal": "Taj Mahal",
+  "decoScienceGlobe": "Globo antiguo",
+  "decoScienceArmillary": "Esfera armilar",
+  "decoScienceTelescope": "Telescopio",
+  "decoScienceMicroscope": "Microscopio",
+  "decoScienceCompass": "Brújula de bolsillo",
+  "decoScienceBarometer": "Barómetro",
+  "decoScienceOrrery": "Sistema solar",
+  "decoNavCompassRose": "Rosa de los vientos",
+  "decoSpaceAstronaut": "Astronauta",
+  "decoSpaceSaturn": "Saturno",
+  "decoCultureTypewriter": "Máquina de escribir",
+  "decoCultureMask": "Máscara veneciana",
+  "decoCultureClapperboard": "Claqueta",
+  "decoCultureCamera": "Cámara antigua",
+  "decoCultureGuitar": "Guitarra",
+  "decoCultureFountainPen": "Pluma y tintero",
+  "decoCultureMusicBox": "Caja de música",
+  "decoCurioSkull": "Calavera",
+  "decoCurioShipBottle": "Barco en botella",
+  "decoCurioSandBottle": "Botella de arena",
+  "decoCurioIcosahedron": "Icosaedro",
+  "decoCurioChest": "Cofre del tesoro",
+  "decoCurioBell": "Campana de latón",
+  "decoCurioFossil": "Fósil de ammonites",
+  "decoCurioLayeredJar": "Frasco de capas",
+  "decoNatureBonsai": "Bonsái",
+  "decoDecorVase": "Jarrón",
+  "decoDecorOrigamiCrane": "Grulla de papel",
+  "decoDecorLantern": "Farol de campo",
+  "decoDecorRoseDome": "Rosa bajo campana",
+  "decoDecorLighthouse": "Faro",
+  "decoToyFigure": "Figura coleccionable",
+  "decoGameBlock": "Bloque de césped",
+  "decoGameHandheld": "Consola portátil",
+  "decoGameCube": "Cubo de colores",
+  "decoGameChessKnight": "Caballo de ajedrez",
+  "decoToyDinosaur": "Dinosaurio",
+  "sortRelevance": "Relevancia",
+  "sortNewest": "Más nuevos",
+  "sortOldest": "Más antiguos",
+  "sortTopRated": "Mejor calificados",
+  "pagesBucketLt200": "< 200 pág.",
+  "pagesBucket200": "200–399 pág.",
+  "pagesBucket400": "400–599 pág.",
+  "pagesBucket600": "600+ pág.",
+  "syncStateDisconnected": "Desconectado",
+  "syncStateConnecting": "Conectando...",
+  "syncStateIdle": "Sincronizado",
+  "syncStateSyncing": "Sincronizando...",
+  "syncStateOfflinePending": "Pendiente sin conexión",
+  "syncStateError": "Error de sincronización",
+  "milestoneBooksReadTitle": "Libros leídos",
+  "milestoneBooksReadDesc": "Completa libros de tu biblioteca para subir de nivel.",
+  "milestoneBooksReadUnit": "libros",
+  "milestonePagesReadTitle": "Páginas leídas",
+  "milestonePagesReadDesc": "Acumula páginas en sesiones y lecturas completadas.",
+  "milestonePagesReadUnit": "páginas",
+  "milestoneSessionsTitle": "Sesiones de lectura",
+  "milestoneSessionsDesc": "Registra sesiones cronometradas o manuales.",
+  "milestoneSessionsUnit": "sesiones",
+  "milestoneReadingHoursTitle": "Horas de lectura",
+  "milestoneReadingHoursDesc": "Tiempo total dedicado a leer.",
+  "milestoneReadingHoursUnit": "horas",
+  "milestoneListeningHoursTitle": "Horas de escucha",
+  "milestoneListeningHoursDesc": "Tiempo total escuchando audiolibros.",
+  "milestoneListeningHoursUnit": "horas",
+  "milestoneQuotesTitle": "Citas guardadas",
+  "milestoneQuotesDesc": "Conserva frases y fragmentos memorables.",
+  "milestoneQuotesUnit": "citas",
+  "milestoneReviewsTitle": "Reseñas y valoraciones",
+  "milestoneReviewsDesc": "Califica y reseña los libros que terminas.",
+  "milestoneReviewsUnit": "reseñas",
+  "milestoneStreakTitle": "Racha de lectura",
+  "milestoneStreakDesc": "Días consecutivos con actividad de lectura.",
+  "milestoneStreakUnit": "días",
+  "milestoneEpicBooksTitle": "Libros épicos",
+  "milestoneEpicBooksDesc": "Termina libros de 500 páginas o más.",
+  "milestoneEpicBooksUnit": "libros"
 }

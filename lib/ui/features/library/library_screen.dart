@@ -13,6 +13,7 @@ import '../../core/widgets/book_cover_widget.dart';
 import '../../core/widgets/book_list_tile.dart';
 import '../../core/widgets/shelf_display_controls.dart';
 import '../../core/widgets/shelf_rows.dart';
+import '../../../l10n/catalog_labels.dart';
 import '../../../l10n/context_localizations.dart';
 import '../add_book/add_book_screens.dart';
 import 'library_catalog_manager.dart';
@@ -278,7 +279,7 @@ class _LibraryScreenState extends State<LibraryScreen> {
                             : Icons.image_outlined,
                         size: 17,
                       ),
-                      label: Text(settings.viewMode.label),
+                      label: Text(settings.viewMode.localizedLabel(context)),
                       selected: settings.viewMode != ShelfViewMode.cover,
                       onSelected: (_) {
                         final next = switch (settings.viewMode) {
@@ -298,7 +299,7 @@ class _LibraryScreenState extends State<LibraryScreen> {
                             : Icons.shelves,
                         size: 17,
                       ),
-                      label: Text(settings.layoutMode.label),
+                      label: Text(settings.layoutMode.localizedLabel(context)),
                       selected: settings.layoutMode == ShelfLayoutMode.list,
                       onSelected: (isList) {
                         repo.updateSettings(
@@ -535,7 +536,7 @@ class _LibraryScreenState extends State<LibraryScreen> {
         children: [
           ListTile(title: Text(ctx.l10n.changeFormat)),
           for (final f in BookFormat.values)
-            ListTile(title: Text(f.label), onTap: () => Navigator.pop(ctx, f)),
+            ListTile(title: Text(f.localizedLabel(ctx)), onTap: () => Navigator.pop(ctx, f)),
         ],
       ),
     );
@@ -602,7 +603,7 @@ class _LibraryScreenState extends State<LibraryScreen> {
                     for (final g in widget.repository.genresCatalog)
                       ListTile(
                         dense: true,
-                        title: Text(g),
+                        title: Text(catalogGenreLabel(ctx, g)),
                         onTap: () => Navigator.pop(ctx, g),
                       ),
                   ],
@@ -756,7 +757,7 @@ class _LibraryScreenState extends State<LibraryScreen> {
                     for (final opt in BookSortOption.values)
                       RadioListTile<BookSortOption>(
                         value: opt,
-                        title: Text(opt.label),
+                        title: Text(opt.localizedLabel(ctx)),
                       ),
                   ],
                 ),
@@ -980,7 +981,7 @@ class _LibraryScreenState extends State<LibraryScreen> {
               Padding(
                 padding: const EdgeInsets.symmetric(vertical: 6),
                 child: Text(
-                  cat.key,
+                  decorationCategoryLabel(ctx, cat.key),
                   style: const TextStyle(fontWeight: FontWeight.bold),
                 ),
               ),
@@ -991,7 +992,7 @@ class _LibraryScreenState extends State<LibraryScreen> {
                   for (final item in cat.value)
                     ActionChip(
                       avatar: DecorationGlyph(item: item, size: 28),
-                      label: Text(item.label),
+                      label: Text(decorationItemLabel(ctx, item)),
                       onPressed: () async {
                         await widget.repository.upsertDecoration(
                           ShelfDecoration(
@@ -1128,7 +1129,7 @@ class _LibraryScreenState extends State<LibraryScreen> {
                       children: [
                         for (final opt in BookSortOption.values)
                           ChoiceChip(
-                            label: Text(opt.label),
+                            label: Text(opt.localizedLabel(context)),
                             selected: tempSort == opt,
                             onSelected: (_) =>
                                 setModalState(() => tempSort = opt),
@@ -1171,7 +1172,7 @@ class _LibraryScreenState extends State<LibraryScreen> {
                       children: [
                         for (final f in BookFormat.values)
                           FilterChip(
-                            label: Text(f.label),
+                            label: Text(f.localizedLabel(context)),
                             selected: tempFilter.formats.contains(f.code),
                             onSelected: (sel) {
                               final next = {...tempFilter.formats};
@@ -1223,7 +1224,7 @@ class _LibraryScreenState extends State<LibraryScreen> {
                       children: [
                         for (final g in repo.genresCatalog.take(16))
                           FilterChip(
-                            label: Text(g),
+                            label: Text(catalogGenreLabel(context, g)),
                             selected: tempFilter.genres.contains(g),
                             onSelected: (sel) {
                               final next = {...tempFilter.genres};
@@ -1248,7 +1249,7 @@ class _LibraryScreenState extends State<LibraryScreen> {
                       children: [
                         for (final df in FilterDateField.values)
                           ChoiceChip(
-                            label: Text(df.label),
+                            label: Text(df.localizedLabel(context)),
                             selected: tempFilter.dateField == df,
                             onSelected: (_) => setModalState(
                               () => tempFilter = tempFilter.copyWith(

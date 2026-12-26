@@ -5,6 +5,7 @@ import 'package:uuid/uuid.dart';
 import '../../../core/constants/catalogs.dart';
 import '../../../data/repositories/readlog_repository.dart';
 import '../../../domain/models/goal_and_profile.dart';
+import '../../../l10n/catalog_labels.dart';
 import '../../../l10n/context_localizations.dart';
 import '../../../domain/use_cases/stats_calculator.dart';
 
@@ -62,8 +63,8 @@ class GoalsScreen extends StatelessWidget {
                                     g.title?.isNotEmpty == true
                                         ? g.title!
                                         : context.l10n.goalTitleFallback(
-                                            g.metric.label,
-                                            g.periodType.label,
+                                            g.metric.localizedLabel(context),
+                                            g.periodType.localizedLabel(context),
                                           ),
                                     style: const TextStyle(
                                       fontWeight: FontWeight.bold,
@@ -86,7 +87,7 @@ class GoalsScreen extends StatelessWidget {
                               context.l10n.goalDateRange(
                                 DateFormat('dd/MM/yyyy').format(g.startDate),
                                 DateFormat('dd/MM/yyyy').format(g.endDate),
-                                g.activityFilter.label,
+                                g.activityFilter.localizedLabel(context),
                               ),
                               style: Theme.of(context).textTheme.bodySmall,
                             ),
@@ -102,7 +103,7 @@ class GoalsScreen extends StatelessWidget {
                               context.l10n.goalProgress(
                                 current,
                                 g.targetAmount,
-                                g.metric.label.toLowerCase(),
+                                g.metric.localizedLabel(context).toLowerCase(),
                                 (frac * 100).round(),
                               ),
                               style: const TextStyle(
@@ -228,7 +229,7 @@ class _GoalEditorSheetState extends State<_GoalEditorSheet> {
           SegmentedButton<GoalMetric>(
             segments: [
               for (final m in GoalMetric.values)
-                ButtonSegment(value: m, label: Text(m.label)),
+                ButtonSegment(value: m, label: Text(m.localizedLabel(context))),
             ],
             selected: {metric},
             onSelectionChanged: (s) => setModalState(() => metric = s.first),
@@ -239,7 +240,7 @@ class _GoalEditorSheetState extends State<_GoalEditorSheet> {
             children: [
               for (final f in GoalActivityFilter.values)
                 ChoiceChip(
-                  label: Text(f.label),
+                  label: Text(f.localizedLabel(context)),
                   selected: activity == f,
                   onSelected: (_) => setModalState(() => activity = f),
                 ),
@@ -253,7 +254,7 @@ class _GoalEditorSheetState extends State<_GoalEditorSheet> {
             children: [
               for (final p in GoalPeriodType.values)
                 ChoiceChip(
-                  label: Text(p.label),
+                  label: Text(p.localizedLabel(context)),
                   selected: period == p,
                   onSelected: (_) => setModalState(() => period = p),
                 ),
@@ -329,7 +330,7 @@ class _GoalEditorSheetState extends State<_GoalEditorSheet> {
           ),
           const SizedBox(height: 6),
           Text(
-            ctx.l10n.estimatedPace(pacePerMonth, metric.label.toLowerCase()),
+            ctx.l10n.estimatedPace(pacePerMonth, metric.localizedLabel(ctx).toLowerCase()),
             style: Theme.of(ctx).textTheme.bodySmall,
           ),
           const SizedBox(height: 10),

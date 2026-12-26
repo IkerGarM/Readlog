@@ -5,6 +5,7 @@ import 'package:flutter/widgets.dart';
 import 'package:material_ui/material_ui.dart' show GlobalMaterialLocalizations;
 import 'package:intl/intl.dart' as intl;
 
+import 'app_localizations_en.dart';
 import 'app_localizations_es.dart';
 
 // ignore_for_file: type=lint
@@ -89,7 +90,10 @@ abstract class AppLocalizations {
       ];
 
   /// A list of this localizations delegate's supported locales.
-  static const List<Locale> supportedLocales = <Locale>[Locale('es')];
+  static const List<Locale> supportedLocales = <Locale>[
+    Locale('en'),
+    Locale('es'),
+  ];
 
   /// No description provided for @addBook.
   ///
@@ -5574,6 +5578,1500 @@ abstract class AppLocalizations {
   /// In es, this message translates to:
   /// **'No hay fuentes activas. Actívalas en Configuración → Fuentes de libros.'**
   String get noBookSourcesEnabled;
+
+  /// No description provided for @genreFiction.
+  ///
+  /// In es, this message translates to:
+  /// **'Ficción'**
+  String get genreFiction;
+
+  /// No description provided for @genreNonfiction.
+  ///
+  /// In es, this message translates to:
+  /// **'No ficción'**
+  String get genreNonfiction;
+
+  /// No description provided for @genreFantasy.
+  ///
+  /// In es, this message translates to:
+  /// **'Fantasía'**
+  String get genreFantasy;
+
+  /// No description provided for @genreSciFi.
+  ///
+  /// In es, this message translates to:
+  /// **'Ciencia ficción'**
+  String get genreSciFi;
+
+  /// No description provided for @genreMysterySuspense.
+  ///
+  /// In es, this message translates to:
+  /// **'Misterio y suspense'**
+  String get genreMysterySuspense;
+
+  /// No description provided for @genreRomance.
+  ///
+  /// In es, this message translates to:
+  /// **'Romance'**
+  String get genreRomance;
+
+  /// No description provided for @genreHorror.
+  ///
+  /// In es, this message translates to:
+  /// **'Terror'**
+  String get genreHorror;
+
+  /// No description provided for @genreHistoricalFiction.
+  ///
+  /// In es, this message translates to:
+  /// **'Novela histórica'**
+  String get genreHistoricalFiction;
+
+  /// No description provided for @genreClassics.
+  ///
+  /// In es, this message translates to:
+  /// **'Clásicos'**
+  String get genreClassics;
+
+  /// No description provided for @genrePoetry.
+  ///
+  /// In es, this message translates to:
+  /// **'Poesía'**
+  String get genrePoetry;
+
+  /// No description provided for @genreEssay.
+  ///
+  /// In es, this message translates to:
+  /// **'Ensayo'**
+  String get genreEssay;
+
+  /// No description provided for @genreBiographyMemoir.
+  ///
+  /// In es, this message translates to:
+  /// **'Biografía y memorias'**
+  String get genreBiographyMemoir;
+
+  /// No description provided for @genreHistory.
+  ///
+  /// In es, this message translates to:
+  /// **'Historia'**
+  String get genreHistory;
+
+  /// No description provided for @genrePhilosophy.
+  ///
+  /// In es, this message translates to:
+  /// **'Filosofía'**
+  String get genrePhilosophy;
+
+  /// No description provided for @genrePsychology.
+  ///
+  /// In es, this message translates to:
+  /// **'Psicología'**
+  String get genrePsychology;
+
+  /// No description provided for @genreScience.
+  ///
+  /// In es, this message translates to:
+  /// **'Ciencia y divulgación'**
+  String get genreScience;
+
+  /// No description provided for @genreTechnology.
+  ///
+  /// In es, this message translates to:
+  /// **'Tecnología'**
+  String get genreTechnology;
+
+  /// No description provided for @genreSelfHelp.
+  ///
+  /// In es, this message translates to:
+  /// **'Desarrollo personal'**
+  String get genreSelfHelp;
+
+  /// No description provided for @genreBusinessEconomics.
+  ///
+  /// In es, this message translates to:
+  /// **'Negocios y economía'**
+  String get genreBusinessEconomics;
+
+  /// No description provided for @genreComics.
+  ///
+  /// In es, this message translates to:
+  /// **'Cómic y novela gráfica'**
+  String get genreComics;
+
+  /// No description provided for @genreManga.
+  ///
+  /// In es, this message translates to:
+  /// **'Manga'**
+  String get genreManga;
+
+  /// No description provided for @genreYoungAdult.
+  ///
+  /// In es, this message translates to:
+  /// **'Juvenil (YA)'**
+  String get genreYoungAdult;
+
+  /// No description provided for @genreChildren.
+  ///
+  /// In es, this message translates to:
+  /// **'Infantil'**
+  String get genreChildren;
+
+  /// No description provided for @genreAdventure.
+  ///
+  /// In es, this message translates to:
+  /// **'Aventura'**
+  String get genreAdventure;
+
+  /// No description provided for @genreArtDesign.
+  ///
+  /// In es, this message translates to:
+  /// **'Arte y diseño'**
+  String get genreArtDesign;
+
+  /// No description provided for @genreTravel.
+  ///
+  /// In es, this message translates to:
+  /// **'Viajes'**
+  String get genreTravel;
+
+  /// No description provided for @genreCooking.
+  ///
+  /// In es, this message translates to:
+  /// **'Cocina'**
+  String get genreCooking;
+
+  /// No description provided for @genreReligion.
+  ///
+  /// In es, this message translates to:
+  /// **'Religión y espiritualidad'**
+  String get genreReligion;
+
+  /// No description provided for @genreDrama.
+  ///
+  /// In es, this message translates to:
+  /// **'Teatro'**
+  String get genreDrama;
+
+  /// No description provided for @genreHumor.
+  ///
+  /// In es, this message translates to:
+  /// **'Humor'**
+  String get genreHumor;
+
+  /// No description provided for @langEs.
+  ///
+  /// In es, this message translates to:
+  /// **'Español'**
+  String get langEs;
+
+  /// No description provided for @langEn.
+  ///
+  /// In es, this message translates to:
+  /// **'Inglés'**
+  String get langEn;
+
+  /// No description provided for @langFr.
+  ///
+  /// In es, this message translates to:
+  /// **'Francés'**
+  String get langFr;
+
+  /// No description provided for @langDe.
+  ///
+  /// In es, this message translates to:
+  /// **'Alemán'**
+  String get langDe;
+
+  /// No description provided for @langIt.
+  ///
+  /// In es, this message translates to:
+  /// **'Italiano'**
+  String get langIt;
+
+  /// No description provided for @langPt.
+  ///
+  /// In es, this message translates to:
+  /// **'Portugués'**
+  String get langPt;
+
+  /// No description provided for @langCa.
+  ///
+  /// In es, this message translates to:
+  /// **'Catalán'**
+  String get langCa;
+
+  /// No description provided for @langGl.
+  ///
+  /// In es, this message translates to:
+  /// **'Gallego'**
+  String get langGl;
+
+  /// No description provided for @langEu.
+  ///
+  /// In es, this message translates to:
+  /// **'Euskera'**
+  String get langEu;
+
+  /// No description provided for @langJa.
+  ///
+  /// In es, this message translates to:
+  /// **'Japonés'**
+  String get langJa;
+
+  /// No description provided for @langKo.
+  ///
+  /// In es, this message translates to:
+  /// **'Coreano'**
+  String get langKo;
+
+  /// No description provided for @langZh.
+  ///
+  /// In es, this message translates to:
+  /// **'Chino'**
+  String get langZh;
+
+  /// No description provided for @langRu.
+  ///
+  /// In es, this message translates to:
+  /// **'Ruso'**
+  String get langRu;
+
+  /// No description provided for @langPl.
+  ///
+  /// In es, this message translates to:
+  /// **'Polaco'**
+  String get langPl;
+
+  /// No description provided for @langNl.
+  ///
+  /// In es, this message translates to:
+  /// **'Neerlandés'**
+  String get langNl;
+
+  /// No description provided for @langLv.
+  ///
+  /// In es, this message translates to:
+  /// **'Letón'**
+  String get langLv;
+
+  /// No description provided for @langLa.
+  ///
+  /// In es, this message translates to:
+  /// **'Latín'**
+  String get langLa;
+
+  /// No description provided for @langOther.
+  ///
+  /// In es, this message translates to:
+  /// **'Otro'**
+  String get langOther;
+
+  /// No description provided for @speedCalm.
+  ///
+  /// In es, this message translates to:
+  /// **'Tranquilo'**
+  String get speedCalm;
+
+  /// No description provided for @speedRelaxed.
+  ///
+  /// In es, this message translates to:
+  /// **'Relajado'**
+  String get speedRelaxed;
+
+  /// No description provided for @speedSteady.
+  ///
+  /// In es, this message translates to:
+  /// **'Constante'**
+  String get speedSteady;
+
+  /// No description provided for @speedBrisk.
+  ///
+  /// In es, this message translates to:
+  /// **'Ágil'**
+  String get speedBrisk;
+
+  /// No description provided for @speedSwift.
+  ///
+  /// In es, this message translates to:
+  /// **'Veloz'**
+  String get speedSwift;
+
+  /// No description provided for @woodPerShelf.
+  ///
+  /// In es, this message translates to:
+  /// **'Por estante'**
+  String get woodPerShelf;
+
+  /// No description provided for @woodWalnut.
+  ///
+  /// In es, this message translates to:
+  /// **'Nogal oscuro'**
+  String get woodWalnut;
+
+  /// No description provided for @woodOak.
+  ///
+  /// In es, this message translates to:
+  /// **'Roble cálido'**
+  String get woodOak;
+
+  /// No description provided for @woodPine.
+  ///
+  /// In es, this message translates to:
+  /// **'Pino natural'**
+  String get woodPine;
+
+  /// No description provided for @woodCedar.
+  ///
+  /// In es, this message translates to:
+  /// **'Cedro'**
+  String get woodCedar;
+
+  /// No description provided for @woodEbony.
+  ///
+  /// In es, this message translates to:
+  /// **'Ébano'**
+  String get woodEbony;
+
+  /// No description provided for @woodBirch.
+  ///
+  /// In es, this message translates to:
+  /// **'Abedul claro'**
+  String get woodBirch;
+
+  /// No description provided for @unknownAuthor.
+  ///
+  /// In es, this message translates to:
+  /// **'Autor desconocido'**
+  String get unknownAuthor;
+
+  /// No description provided for @goalMetricBooks.
+  ///
+  /// In es, this message translates to:
+  /// **'Libros'**
+  String get goalMetricBooks;
+
+  /// No description provided for @goalMetricPages.
+  ///
+  /// In es, this message translates to:
+  /// **'Páginas'**
+  String get goalMetricPages;
+
+  /// No description provided for @goalMetricMinutes.
+  ///
+  /// In es, this message translates to:
+  /// **'Tiempo (minutos)'**
+  String get goalMetricMinutes;
+
+  /// No description provided for @goalFilterBoth.
+  ///
+  /// In es, this message translates to:
+  /// **'Lectura y escucha'**
+  String get goalFilterBoth;
+
+  /// No description provided for @goalFilterReadingOnly.
+  ///
+  /// In es, this message translates to:
+  /// **'Solo lectura'**
+  String get goalFilterReadingOnly;
+
+  /// No description provided for @goalFilterListeningOnly.
+  ///
+  /// In es, this message translates to:
+  /// **'Solo escucha'**
+  String get goalFilterListeningOnly;
+
+  /// No description provided for @goalPeriodDaily.
+  ///
+  /// In es, this message translates to:
+  /// **'Cada día'**
+  String get goalPeriodDaily;
+
+  /// No description provided for @goalPeriodWeekly.
+  ///
+  /// In es, this message translates to:
+  /// **'Cada semana'**
+  String get goalPeriodWeekly;
+
+  /// No description provided for @goalPeriodMonthly.
+  ///
+  /// In es, this message translates to:
+  /// **'Cada mes'**
+  String get goalPeriodMonthly;
+
+  /// No description provided for @goalPeriodYearly.
+  ///
+  /// In es, this message translates to:
+  /// **'Este año'**
+  String get goalPeriodYearly;
+
+  /// No description provided for @goalPeriodCustom.
+  ///
+  /// In es, this message translates to:
+  /// **'Personalizado'**
+  String get goalPeriodCustom;
+
+  /// No description provided for @shelfViewCover.
+  ///
+  /// In es, this message translates to:
+  /// **'Portada'**
+  String get shelfViewCover;
+
+  /// No description provided for @shelfViewSpine3d.
+  ///
+  /// In es, this message translates to:
+  /// **'Lomo 3D'**
+  String get shelfViewSpine3d;
+
+  /// No description provided for @shelfViewSpineFlat.
+  ///
+  /// In es, this message translates to:
+  /// **'Lomo plano'**
+  String get shelfViewSpineFlat;
+
+  /// No description provided for @shelfViewMixed.
+  ///
+  /// In es, this message translates to:
+  /// **'Mezclar portadas y lomos'**
+  String get shelfViewMixed;
+
+  /// No description provided for @shelfLayoutShelf.
+  ///
+  /// In es, this message translates to:
+  /// **'Estante'**
+  String get shelfLayoutShelf;
+
+  /// No description provided for @shelfLayoutList.
+  ///
+  /// In es, this message translates to:
+  /// **'Lista'**
+  String get shelfLayoutList;
+
+  /// No description provided for @shelfSpacingTight.
+  ///
+  /// In es, this message translates to:
+  /// **'Ajustado'**
+  String get shelfSpacingTight;
+
+  /// No description provided for @shelfSpacingSmall.
+  ///
+  /// In es, this message translates to:
+  /// **'Pequeño'**
+  String get shelfSpacingSmall;
+
+  /// No description provided for @shelfSpacingMedium.
+  ///
+  /// In es, this message translates to:
+  /// **'Mediano'**
+  String get shelfSpacingMedium;
+
+  /// No description provided for @shelfSpacingLarge.
+  ///
+  /// In es, this message translates to:
+  /// **'Grande'**
+  String get shelfSpacingLarge;
+
+  /// No description provided for @sortManual.
+  ///
+  /// In es, this message translates to:
+  /// **'Manual'**
+  String get sortManual;
+
+  /// No description provided for @sortTitle.
+  ///
+  /// In es, this message translates to:
+  /// **'Título'**
+  String get sortTitle;
+
+  /// No description provided for @sortAuthorLast.
+  ///
+  /// In es, this message translates to:
+  /// **'Autor'**
+  String get sortAuthorLast;
+
+  /// No description provided for @sortAuthorFirst.
+  ///
+  /// In es, this message translates to:
+  /// **'Autor (nombre)'**
+  String get sortAuthorFirst;
+
+  /// No description provided for @sortDateAdded.
+  ///
+  /// In es, this message translates to:
+  /// **'Fecha agregada'**
+  String get sortDateAdded;
+
+  /// No description provided for @sortDateStarted.
+  ///
+  /// In es, this message translates to:
+  /// **'Fecha de inicio'**
+  String get sortDateStarted;
+
+  /// No description provided for @sortDateFinished.
+  ///
+  /// In es, this message translates to:
+  /// **'Fecha de finalización'**
+  String get sortDateFinished;
+
+  /// No description provided for @sortLastRead.
+  ///
+  /// In es, this message translates to:
+  /// **'Última fecha de lectura'**
+  String get sortLastRead;
+
+  /// No description provided for @sortRating.
+  ///
+  /// In es, this message translates to:
+  /// **'Calificación'**
+  String get sortRating;
+
+  /// No description provided for @sortPublishedDate.
+  ///
+  /// In es, this message translates to:
+  /// **'Fecha de publicación'**
+  String get sortPublishedDate;
+
+  /// No description provided for @sortTags.
+  ///
+  /// In es, this message translates to:
+  /// **'Etiquetas'**
+  String get sortTags;
+
+  /// No description provided for @sortPages.
+  ///
+  /// In es, this message translates to:
+  /// **'Páginas'**
+  String get sortPages;
+
+  /// No description provided for @sortGenres.
+  ///
+  /// In es, this message translates to:
+  /// **'Géneros'**
+  String get sortGenres;
+
+  /// No description provided for @filterDateNone.
+  ///
+  /// In es, this message translates to:
+  /// **'Ninguna'**
+  String get filterDateNone;
+
+  /// No description provided for @filterDateAdded.
+  ///
+  /// In es, this message translates to:
+  /// **'Libro agregado'**
+  String get filterDateAdded;
+
+  /// No description provided for @filterDateStarted.
+  ///
+  /// In es, this message translates to:
+  /// **'Inicio'**
+  String get filterDateStarted;
+
+  /// No description provided for @filterDateFinished.
+  ///
+  /// In es, this message translates to:
+  /// **'Finalización'**
+  String get filterDateFinished;
+
+  /// No description provided for @formatHardcover.
+  ///
+  /// In es, this message translates to:
+  /// **'Tapa dura'**
+  String get formatHardcover;
+
+  /// No description provided for @formatPaperback.
+  ///
+  /// In es, this message translates to:
+  /// **'Tapa blanda'**
+  String get formatPaperback;
+
+  /// No description provided for @formatEbook.
+  ///
+  /// In es, this message translates to:
+  /// **'Libro electrónico'**
+  String get formatEbook;
+
+  /// No description provided for @formatAudiobook.
+  ///
+  /// In es, this message translates to:
+  /// **'Audiolibro'**
+  String get formatAudiobook;
+
+  /// No description provided for @formatMixed.
+  ///
+  /// In es, this message translates to:
+  /// **'Mixto'**
+  String get formatMixed;
+
+  /// No description provided for @formatOther.
+  ///
+  /// In es, this message translates to:
+  /// **'Otro'**
+  String get formatOther;
+
+  /// No description provided for @quoteKindQuote.
+  ///
+  /// In es, this message translates to:
+  /// **'Cita'**
+  String get quoteKindQuote;
+
+  /// No description provided for @quoteKindNote.
+  ///
+  /// In es, this message translates to:
+  /// **'Nota'**
+  String get quoteKindNote;
+
+  /// No description provided for @purchaseKindPurchase.
+  ///
+  /// In es, this message translates to:
+  /// **'Compra'**
+  String get purchaseKindPurchase;
+
+  /// No description provided for @purchaseKindLoan.
+  ///
+  /// In es, this message translates to:
+  /// **'Préstamo'**
+  String get purchaseKindLoan;
+
+  /// No description provided for @purchaseKindGift.
+  ///
+  /// In es, this message translates to:
+  /// **'Regalo'**
+  String get purchaseKindGift;
+
+  /// No description provided for @decoCatPlants.
+  ///
+  /// In es, this message translates to:
+  /// **'Plantas'**
+  String get decoCatPlants;
+
+  /// No description provided for @decoCatFood.
+  ///
+  /// In es, this message translates to:
+  /// **'Comida'**
+  String get decoCatFood;
+
+  /// No description provided for @decoCatClocks.
+  ///
+  /// In es, this message translates to:
+  /// **'Relojes'**
+  String get decoCatClocks;
+
+  /// No description provided for @decoCatCandles.
+  ///
+  /// In es, this message translates to:
+  /// **'Velas'**
+  String get decoCatCandles;
+
+  /// No description provided for @decoCatVehicles.
+  ///
+  /// In es, this message translates to:
+  /// **'Vehículos'**
+  String get decoCatVehicles;
+
+  /// No description provided for @decoCatBuildings.
+  ///
+  /// In es, this message translates to:
+  /// **'Edificios'**
+  String get decoCatBuildings;
+
+  /// No description provided for @decoCatDecoration.
+  ///
+  /// In es, this message translates to:
+  /// **'Decoración'**
+  String get decoCatDecoration;
+
+  /// No description provided for @decoCatFrames.
+  ///
+  /// In es, this message translates to:
+  /// **'Marcos'**
+  String get decoCatFrames;
+
+  /// No description provided for @decoCatSports.
+  ///
+  /// In es, this message translates to:
+  /// **'Deportes'**
+  String get decoCatSports;
+
+  /// No description provided for @decoCatParties.
+  ///
+  /// In es, this message translates to:
+  /// **'Fiestas'**
+  String get decoCatParties;
+
+  /// No description provided for @decoCatOther.
+  ///
+  /// In es, this message translates to:
+  /// **'Otros'**
+  String get decoCatOther;
+
+  /// No description provided for @decoCatLandmarks.
+  ///
+  /// In es, this message translates to:
+  /// **'Monumentos'**
+  String get decoCatLandmarks;
+
+  /// No description provided for @decoCatScience.
+  ///
+  /// In es, this message translates to:
+  /// **'Ciencia y exploración'**
+  String get decoCatScience;
+
+  /// No description provided for @decoCatArt.
+  ///
+  /// In es, this message translates to:
+  /// **'Arte y cultura'**
+  String get decoCatArt;
+
+  /// No description provided for @decoCatCuriosities.
+  ///
+  /// In es, this message translates to:
+  /// **'Curiosidades'**
+  String get decoCatCuriosities;
+
+  /// No description provided for @decoCatHome.
+  ///
+  /// In es, this message translates to:
+  /// **'Hogar y naturaleza'**
+  String get decoCatHome;
+
+  /// No description provided for @decoCatGames.
+  ///
+  /// In es, this message translates to:
+  /// **'Juegos y juguetes'**
+  String get decoCatGames;
+
+  /// No description provided for @decoPlantMonstera.
+  ///
+  /// In es, this message translates to:
+  /// **'Monstera'**
+  String get decoPlantMonstera;
+
+  /// No description provided for @decoPlantCactus.
+  ///
+  /// In es, this message translates to:
+  /// **'Cactus'**
+  String get decoPlantCactus;
+
+  /// No description provided for @decoPlantBonsai.
+  ///
+  /// In es, this message translates to:
+  /// **'Bonsái'**
+  String get decoPlantBonsai;
+
+  /// No description provided for @decoPlantSucculent.
+  ///
+  /// In es, this message translates to:
+  /// **'Suculenta'**
+  String get decoPlantSucculent;
+
+  /// No description provided for @decoFoodCoffee.
+  ///
+  /// In es, this message translates to:
+  /// **'Taza de café'**
+  String get decoFoodCoffee;
+
+  /// No description provided for @decoFoodTea.
+  ///
+  /// In es, this message translates to:
+  /// **'Tetera'**
+  String get decoFoodTea;
+
+  /// No description provided for @decoFoodCroissant.
+  ///
+  /// In es, this message translates to:
+  /// **'Croissant'**
+  String get decoFoodCroissant;
+
+  /// No description provided for @decoFoodCookie.
+  ///
+  /// In es, this message translates to:
+  /// **'Galletas'**
+  String get decoFoodCookie;
+
+  /// No description provided for @decoClockVintage.
+  ///
+  /// In es, this message translates to:
+  /// **'Reloj vintage'**
+  String get decoClockVintage;
+
+  /// No description provided for @decoClockHourglass.
+  ///
+  /// In es, this message translates to:
+  /// **'Reloj de arena'**
+  String get decoClockHourglass;
+
+  /// No description provided for @decoClockHourglassWood.
+  ///
+  /// In es, this message translates to:
+  /// **'Reloj de arena de madera'**
+  String get decoClockHourglassWood;
+
+  /// No description provided for @decoClockPocket.
+  ///
+  /// In es, this message translates to:
+  /// **'Reloj de bolsillo'**
+  String get decoClockPocket;
+
+  /// No description provided for @decoCandleWarm.
+  ///
+  /// In es, this message translates to:
+  /// **'Vela aromática'**
+  String get decoCandleWarm;
+
+  /// No description provided for @decoCandleLamp.
+  ///
+  /// In es, this message translates to:
+  /// **'Lámpara de mesa'**
+  String get decoCandleLamp;
+
+  /// No description provided for @decoCandleLantern.
+  ///
+  /// In es, this message translates to:
+  /// **'Farolillo'**
+  String get decoCandleLantern;
+
+  /// No description provided for @decoVehicleTrain.
+  ///
+  /// In es, this message translates to:
+  /// **'Tren miniatura'**
+  String get decoVehicleTrain;
+
+  /// No description provided for @decoVehicleRocket.
+  ///
+  /// In es, this message translates to:
+  /// **'Cohete'**
+  String get decoVehicleRocket;
+
+  /// No description provided for @decoVehicleSteamTrain.
+  ///
+  /// In es, this message translates to:
+  /// **'Locomotora de vapor'**
+  String get decoVehicleSteamTrain;
+
+  /// No description provided for @decoBuildingCastle.
+  ///
+  /// In es, this message translates to:
+  /// **'Torre / Castillo'**
+  String get decoBuildingCastle;
+
+  /// No description provided for @decoBuildingLibrary.
+  ///
+  /// In es, this message translates to:
+  /// **'Templo clásico'**
+  String get decoBuildingLibrary;
+
+  /// No description provided for @decoDecorGlobe.
+  ///
+  /// In es, this message translates to:
+  /// **'Globo terráqueo'**
+  String get decoDecorGlobe;
+
+  /// No description provided for @decoDecorGlasses.
+  ///
+  /// In es, this message translates to:
+  /// **'Gafas de lectura'**
+  String get decoDecorGlasses;
+
+  /// No description provided for @decoDecorCat.
+  ///
+  /// In es, this message translates to:
+  /// **'Gato lector'**
+  String get decoDecorCat;
+
+  /// No description provided for @decoDecorBookends.
+  ///
+  /// In es, this message translates to:
+  /// **'Sujetalibros'**
+  String get decoDecorBookends;
+
+  /// No description provided for @decoFramePhoto.
+  ///
+  /// In es, this message translates to:
+  /// **'Marco clásico'**
+  String get decoFramePhoto;
+
+  /// No description provided for @decoFrameArt.
+  ///
+  /// In es, this message translates to:
+  /// **'Cuadro'**
+  String get decoFrameArt;
+
+  /// No description provided for @decoFramePolaroid.
+  ///
+  /// In es, this message translates to:
+  /// **'Polaroid'**
+  String get decoFramePolaroid;
+
+  /// No description provided for @decoSportChess.
+  ///
+  /// In es, this message translates to:
+  /// **'Ajedrez / Trofeo'**
+  String get decoSportChess;
+
+  /// No description provided for @decoSportCompass.
+  ///
+  /// In es, this message translates to:
+  /// **'Brújula'**
+  String get decoSportCompass;
+
+  /// No description provided for @decoPartyStar.
+  ///
+  /// In es, this message translates to:
+  /// **'Estrella festiva'**
+  String get decoPartyStar;
+
+  /// No description provided for @decoPartyGift.
+  ///
+  /// In es, this message translates to:
+  /// **'Regalo'**
+  String get decoPartyGift;
+
+  /// No description provided for @decoOtherFeather.
+  ///
+  /// In es, this message translates to:
+  /// **'Pluma'**
+  String get decoOtherFeather;
+
+  /// No description provided for @decoOtherMusic.
+  ///
+  /// In es, this message translates to:
+  /// **'Gramófono / Música'**
+  String get decoOtherMusic;
+
+  /// No description provided for @decoOtherVinyl.
+  ///
+  /// In es, this message translates to:
+  /// **'Disco de vinilo'**
+  String get decoOtherVinyl;
+
+  /// No description provided for @decoLandmarkEiffel.
+  ///
+  /// In es, this message translates to:
+  /// **'Torre Eiffel'**
+  String get decoLandmarkEiffel;
+
+  /// No description provided for @decoLandmarkPisa.
+  ///
+  /// In es, this message translates to:
+  /// **'Torre de Pisa'**
+  String get decoLandmarkPisa;
+
+  /// No description provided for @decoLandmarkBigBen.
+  ///
+  /// In es, this message translates to:
+  /// **'Big Ben'**
+  String get decoLandmarkBigBen;
+
+  /// No description provided for @decoLandmarkColosseum.
+  ///
+  /// In es, this message translates to:
+  /// **'Coliseo'**
+  String get decoLandmarkColosseum;
+
+  /// No description provided for @decoLandmarkPagoda.
+  ///
+  /// In es, this message translates to:
+  /// **'Pagoda'**
+  String get decoLandmarkPagoda;
+
+  /// No description provided for @decoLandmarkLiberty.
+  ///
+  /// In es, this message translates to:
+  /// **'Estatua de la Libertad'**
+  String get decoLandmarkLiberty;
+
+  /// No description provided for @decoLandmarkPyramid.
+  ///
+  /// In es, this message translates to:
+  /// **'Pirámide'**
+  String get decoLandmarkPyramid;
+
+  /// No description provided for @decoLandmarkMoai.
+  ///
+  /// In es, this message translates to:
+  /// **'Moái'**
+  String get decoLandmarkMoai;
+
+  /// No description provided for @decoLandmarkArc.
+  ///
+  /// In es, this message translates to:
+  /// **'Arco del Triunfo'**
+  String get decoLandmarkArc;
+
+  /// No description provided for @decoLandmarkTajMahal.
+  ///
+  /// In es, this message translates to:
+  /// **'Taj Mahal'**
+  String get decoLandmarkTajMahal;
+
+  /// No description provided for @decoScienceGlobe.
+  ///
+  /// In es, this message translates to:
+  /// **'Globo antiguo'**
+  String get decoScienceGlobe;
+
+  /// No description provided for @decoScienceArmillary.
+  ///
+  /// In es, this message translates to:
+  /// **'Esfera armilar'**
+  String get decoScienceArmillary;
+
+  /// No description provided for @decoScienceTelescope.
+  ///
+  /// In es, this message translates to:
+  /// **'Telescopio'**
+  String get decoScienceTelescope;
+
+  /// No description provided for @decoScienceMicroscope.
+  ///
+  /// In es, this message translates to:
+  /// **'Microscopio'**
+  String get decoScienceMicroscope;
+
+  /// No description provided for @decoScienceCompass.
+  ///
+  /// In es, this message translates to:
+  /// **'Brújula de bolsillo'**
+  String get decoScienceCompass;
+
+  /// No description provided for @decoScienceBarometer.
+  ///
+  /// In es, this message translates to:
+  /// **'Barómetro'**
+  String get decoScienceBarometer;
+
+  /// No description provided for @decoScienceOrrery.
+  ///
+  /// In es, this message translates to:
+  /// **'Sistema solar'**
+  String get decoScienceOrrery;
+
+  /// No description provided for @decoNavCompassRose.
+  ///
+  /// In es, this message translates to:
+  /// **'Rosa de los vientos'**
+  String get decoNavCompassRose;
+
+  /// No description provided for @decoSpaceAstronaut.
+  ///
+  /// In es, this message translates to:
+  /// **'Astronauta'**
+  String get decoSpaceAstronaut;
+
+  /// No description provided for @decoSpaceSaturn.
+  ///
+  /// In es, this message translates to:
+  /// **'Saturno'**
+  String get decoSpaceSaturn;
+
+  /// No description provided for @decoCultureTypewriter.
+  ///
+  /// In es, this message translates to:
+  /// **'Máquina de escribir'**
+  String get decoCultureTypewriter;
+
+  /// No description provided for @decoCultureMask.
+  ///
+  /// In es, this message translates to:
+  /// **'Máscara veneciana'**
+  String get decoCultureMask;
+
+  /// No description provided for @decoCultureClapperboard.
+  ///
+  /// In es, this message translates to:
+  /// **'Claqueta'**
+  String get decoCultureClapperboard;
+
+  /// No description provided for @decoCultureCamera.
+  ///
+  /// In es, this message translates to:
+  /// **'Cámara antigua'**
+  String get decoCultureCamera;
+
+  /// No description provided for @decoCultureGuitar.
+  ///
+  /// In es, this message translates to:
+  /// **'Guitarra'**
+  String get decoCultureGuitar;
+
+  /// No description provided for @decoCultureFountainPen.
+  ///
+  /// In es, this message translates to:
+  /// **'Pluma y tintero'**
+  String get decoCultureFountainPen;
+
+  /// No description provided for @decoCultureMusicBox.
+  ///
+  /// In es, this message translates to:
+  /// **'Caja de música'**
+  String get decoCultureMusicBox;
+
+  /// No description provided for @decoCurioSkull.
+  ///
+  /// In es, this message translates to:
+  /// **'Calavera'**
+  String get decoCurioSkull;
+
+  /// No description provided for @decoCurioShipBottle.
+  ///
+  /// In es, this message translates to:
+  /// **'Barco en botella'**
+  String get decoCurioShipBottle;
+
+  /// No description provided for @decoCurioSandBottle.
+  ///
+  /// In es, this message translates to:
+  /// **'Botella de arena'**
+  String get decoCurioSandBottle;
+
+  /// No description provided for @decoCurioIcosahedron.
+  ///
+  /// In es, this message translates to:
+  /// **'Icosaedro'**
+  String get decoCurioIcosahedron;
+
+  /// No description provided for @decoCurioChest.
+  ///
+  /// In es, this message translates to:
+  /// **'Cofre del tesoro'**
+  String get decoCurioChest;
+
+  /// No description provided for @decoCurioBell.
+  ///
+  /// In es, this message translates to:
+  /// **'Campana de latón'**
+  String get decoCurioBell;
+
+  /// No description provided for @decoCurioFossil.
+  ///
+  /// In es, this message translates to:
+  /// **'Fósil de ammonites'**
+  String get decoCurioFossil;
+
+  /// No description provided for @decoCurioLayeredJar.
+  ///
+  /// In es, this message translates to:
+  /// **'Frasco de capas'**
+  String get decoCurioLayeredJar;
+
+  /// No description provided for @decoNatureBonsai.
+  ///
+  /// In es, this message translates to:
+  /// **'Bonsái'**
+  String get decoNatureBonsai;
+
+  /// No description provided for @decoDecorVase.
+  ///
+  /// In es, this message translates to:
+  /// **'Jarrón'**
+  String get decoDecorVase;
+
+  /// No description provided for @decoDecorOrigamiCrane.
+  ///
+  /// In es, this message translates to:
+  /// **'Grulla de papel'**
+  String get decoDecorOrigamiCrane;
+
+  /// No description provided for @decoDecorLantern.
+  ///
+  /// In es, this message translates to:
+  /// **'Farol de campo'**
+  String get decoDecorLantern;
+
+  /// No description provided for @decoDecorRoseDome.
+  ///
+  /// In es, this message translates to:
+  /// **'Rosa bajo campana'**
+  String get decoDecorRoseDome;
+
+  /// No description provided for @decoDecorLighthouse.
+  ///
+  /// In es, this message translates to:
+  /// **'Faro'**
+  String get decoDecorLighthouse;
+
+  /// No description provided for @decoToyFigure.
+  ///
+  /// In es, this message translates to:
+  /// **'Figura coleccionable'**
+  String get decoToyFigure;
+
+  /// No description provided for @decoGameBlock.
+  ///
+  /// In es, this message translates to:
+  /// **'Bloque de césped'**
+  String get decoGameBlock;
+
+  /// No description provided for @decoGameHandheld.
+  ///
+  /// In es, this message translates to:
+  /// **'Consola portátil'**
+  String get decoGameHandheld;
+
+  /// No description provided for @decoGameCube.
+  ///
+  /// In es, this message translates to:
+  /// **'Cubo de colores'**
+  String get decoGameCube;
+
+  /// No description provided for @decoGameChessKnight.
+  ///
+  /// In es, this message translates to:
+  /// **'Caballo de ajedrez'**
+  String get decoGameChessKnight;
+
+  /// No description provided for @decoToyDinosaur.
+  ///
+  /// In es, this message translates to:
+  /// **'Dinosaurio'**
+  String get decoToyDinosaur;
+
+  /// No description provided for @sortRelevance.
+  ///
+  /// In es, this message translates to:
+  /// **'Relevancia'**
+  String get sortRelevance;
+
+  /// No description provided for @sortNewest.
+  ///
+  /// In es, this message translates to:
+  /// **'Más nuevos'**
+  String get sortNewest;
+
+  /// No description provided for @sortOldest.
+  ///
+  /// In es, this message translates to:
+  /// **'Más antiguos'**
+  String get sortOldest;
+
+  /// No description provided for @sortTopRated.
+  ///
+  /// In es, this message translates to:
+  /// **'Mejor calificados'**
+  String get sortTopRated;
+
+  /// No description provided for @pagesBucketLt200.
+  ///
+  /// In es, this message translates to:
+  /// **'< 200 pág.'**
+  String get pagesBucketLt200;
+
+  /// No description provided for @pagesBucket200.
+  ///
+  /// In es, this message translates to:
+  /// **'200–399 pág.'**
+  String get pagesBucket200;
+
+  /// No description provided for @pagesBucket400.
+  ///
+  /// In es, this message translates to:
+  /// **'400–599 pág.'**
+  String get pagesBucket400;
+
+  /// No description provided for @pagesBucket600.
+  ///
+  /// In es, this message translates to:
+  /// **'600+ pág.'**
+  String get pagesBucket600;
+
+  /// No description provided for @syncStateDisconnected.
+  ///
+  /// In es, this message translates to:
+  /// **'Desconectado'**
+  String get syncStateDisconnected;
+
+  /// No description provided for @syncStateConnecting.
+  ///
+  /// In es, this message translates to:
+  /// **'Conectando...'**
+  String get syncStateConnecting;
+
+  /// No description provided for @syncStateIdle.
+  ///
+  /// In es, this message translates to:
+  /// **'Sincronizado'**
+  String get syncStateIdle;
+
+  /// No description provided for @syncStateSyncing.
+  ///
+  /// In es, this message translates to:
+  /// **'Sincronizando...'**
+  String get syncStateSyncing;
+
+  /// No description provided for @syncStateOfflinePending.
+  ///
+  /// In es, this message translates to:
+  /// **'Pendiente sin conexión'**
+  String get syncStateOfflinePending;
+
+  /// No description provided for @syncStateError.
+  ///
+  /// In es, this message translates to:
+  /// **'Error de sincronización'**
+  String get syncStateError;
+
+  /// No description provided for @milestoneBooksReadTitle.
+  ///
+  /// In es, this message translates to:
+  /// **'Libros leídos'**
+  String get milestoneBooksReadTitle;
+
+  /// No description provided for @milestoneBooksReadDesc.
+  ///
+  /// In es, this message translates to:
+  /// **'Completa libros de tu biblioteca para subir de nivel.'**
+  String get milestoneBooksReadDesc;
+
+  /// No description provided for @milestoneBooksReadUnit.
+  ///
+  /// In es, this message translates to:
+  /// **'libros'**
+  String get milestoneBooksReadUnit;
+
+  /// No description provided for @milestonePagesReadTitle.
+  ///
+  /// In es, this message translates to:
+  /// **'Páginas leídas'**
+  String get milestonePagesReadTitle;
+
+  /// No description provided for @milestonePagesReadDesc.
+  ///
+  /// In es, this message translates to:
+  /// **'Acumula páginas en sesiones y lecturas completadas.'**
+  String get milestonePagesReadDesc;
+
+  /// No description provided for @milestonePagesReadUnit.
+  ///
+  /// In es, this message translates to:
+  /// **'páginas'**
+  String get milestonePagesReadUnit;
+
+  /// No description provided for @milestoneSessionsTitle.
+  ///
+  /// In es, this message translates to:
+  /// **'Sesiones de lectura'**
+  String get milestoneSessionsTitle;
+
+  /// No description provided for @milestoneSessionsDesc.
+  ///
+  /// In es, this message translates to:
+  /// **'Registra sesiones cronometradas o manuales.'**
+  String get milestoneSessionsDesc;
+
+  /// No description provided for @milestoneSessionsUnit.
+  ///
+  /// In es, this message translates to:
+  /// **'sesiones'**
+  String get milestoneSessionsUnit;
+
+  /// No description provided for @milestoneReadingHoursTitle.
+  ///
+  /// In es, this message translates to:
+  /// **'Horas de lectura'**
+  String get milestoneReadingHoursTitle;
+
+  /// No description provided for @milestoneReadingHoursDesc.
+  ///
+  /// In es, this message translates to:
+  /// **'Tiempo total dedicado a leer.'**
+  String get milestoneReadingHoursDesc;
+
+  /// No description provided for @milestoneReadingHoursUnit.
+  ///
+  /// In es, this message translates to:
+  /// **'horas'**
+  String get milestoneReadingHoursUnit;
+
+  /// No description provided for @milestoneListeningHoursTitle.
+  ///
+  /// In es, this message translates to:
+  /// **'Horas de escucha'**
+  String get milestoneListeningHoursTitle;
+
+  /// No description provided for @milestoneListeningHoursDesc.
+  ///
+  /// In es, this message translates to:
+  /// **'Tiempo total escuchando audiolibros.'**
+  String get milestoneListeningHoursDesc;
+
+  /// No description provided for @milestoneListeningHoursUnit.
+  ///
+  /// In es, this message translates to:
+  /// **'horas'**
+  String get milestoneListeningHoursUnit;
+
+  /// No description provided for @milestoneQuotesTitle.
+  ///
+  /// In es, this message translates to:
+  /// **'Citas guardadas'**
+  String get milestoneQuotesTitle;
+
+  /// No description provided for @milestoneQuotesDesc.
+  ///
+  /// In es, this message translates to:
+  /// **'Conserva frases y fragmentos memorables.'**
+  String get milestoneQuotesDesc;
+
+  /// No description provided for @milestoneQuotesUnit.
+  ///
+  /// In es, this message translates to:
+  /// **'citas'**
+  String get milestoneQuotesUnit;
+
+  /// No description provided for @milestoneReviewsTitle.
+  ///
+  /// In es, this message translates to:
+  /// **'Reseñas y valoraciones'**
+  String get milestoneReviewsTitle;
+
+  /// No description provided for @milestoneReviewsDesc.
+  ///
+  /// In es, this message translates to:
+  /// **'Califica y reseña los libros que terminas.'**
+  String get milestoneReviewsDesc;
+
+  /// No description provided for @milestoneReviewsUnit.
+  ///
+  /// In es, this message translates to:
+  /// **'reseñas'**
+  String get milestoneReviewsUnit;
+
+  /// No description provided for @milestoneStreakTitle.
+  ///
+  /// In es, this message translates to:
+  /// **'Racha de lectura'**
+  String get milestoneStreakTitle;
+
+  /// No description provided for @milestoneStreakDesc.
+  ///
+  /// In es, this message translates to:
+  /// **'Días consecutivos con actividad de lectura.'**
+  String get milestoneStreakDesc;
+
+  /// No description provided for @milestoneStreakUnit.
+  ///
+  /// In es, this message translates to:
+  /// **'días'**
+  String get milestoneStreakUnit;
+
+  /// No description provided for @milestoneEpicBooksTitle.
+  ///
+  /// In es, this message translates to:
+  /// **'Libros épicos'**
+  String get milestoneEpicBooksTitle;
+
+  /// No description provided for @milestoneEpicBooksDesc.
+  ///
+  /// In es, this message translates to:
+  /// **'Termina libros de 500 páginas o más.'**
+  String get milestoneEpicBooksDesc;
+
+  /// No description provided for @milestoneEpicBooksUnit.
+  ///
+  /// In es, this message translates to:
+  /// **'libros'**
+  String get milestoneEpicBooksUnit;
 }
 
 class _AppLocalizationsDelegate
@@ -5587,7 +7085,7 @@ class _AppLocalizationsDelegate
 
   @override
   bool isSupported(Locale locale) =>
-      <String>['es'].contains(locale.languageCode);
+      <String>['en', 'es'].contains(locale.languageCode);
 
   @override
   bool shouldReload(_AppLocalizationsDelegate old) => false;
@@ -5596,6 +7094,8 @@ class _AppLocalizationsDelegate
 AppLocalizations lookupAppLocalizations(Locale locale) {
   // Lookup logic when only language code is specified.
   switch (locale.languageCode) {
+    case 'en':
+      return AppLocalizationsEn();
     case 'es':
       return AppLocalizationsEs();
   }

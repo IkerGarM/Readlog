@@ -8,6 +8,7 @@ import 'package:go_router/go_router.dart';
 import '../../../data/repositories/readlog_repository.dart';
 import '../../../data/services/google_drive_sync_service.dart';
 import '../../../domain/models/goal_and_profile.dart';
+import '../../../l10n/catalog_labels.dart';
 import '../../../l10n/generated/app_localizations.dart';
 
 /// Pantalla de Cuenta (J2).
@@ -361,7 +362,7 @@ class _AccountScreenState extends State<AccountScreen> {
               children: [
                 ListTile(
                   leading: const Icon(Icons.cloud_outlined),
-                  title: Text(repository.syncState.label),
+                  title: Text(repository.syncState.localizedLabel(context)),
                   subtitle: Text(
                     repository.syncError ??
                         (driveAccount == null

@@ -13,6 +13,7 @@ import 'cover_colors_screen.dart';
 import 'home_widgets_settings_screen.dart';
 import 'import_export_settings_screen.dart';
 import 'kobo_sync_screen.dart';
+import 'language_settings_screen.dart';
 import 'notifications_screen.dart';
 import 'profile_design_screen.dart';
 import 'reading_speed_settings_screen.dart';
@@ -64,6 +65,10 @@ List<GoRoute> settingsRoutes({
       GoRoute(
         path: 'shelf',
         builder: (_, _) => ShelfSettingsScreen(repository: repository),
+      ),
+      GoRoute(
+        path: 'language',
+        builder: (_, _) => LanguageSettingsScreen(repository: repository),
       ),
       GoRoute(
         path: 'calendar',

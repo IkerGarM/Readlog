@@ -184,6 +184,7 @@ void main() {
           GlobalCupertinoLocalizations.delegate,
         ],
         supportedLocales: AppLocalizations.supportedLocales,
+  locale: const Locale('es'),
         home: BookDetailScreen(
           repository: repository,
           bookId: 'review-chapters-book',

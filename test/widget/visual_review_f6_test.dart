@@ -21,6 +21,7 @@ Widget _wrapApp(Widget home, AppSettings settings) => MaterialApp(
     GlobalCupertinoLocalizations.delegate,
   ],
   supportedLocales: AppLocalizations.supportedLocales,
+  locale: const Locale('es'),
   home: home,
 );
 
