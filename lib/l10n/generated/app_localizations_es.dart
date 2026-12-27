@@ -855,6 +855,81 @@ class AppLocalizationsEs extends AppLocalizations {
   String get ebookNextChapter => 'Capítulo siguiente';
 
   @override
+  String ebookReadingTime(int minutes) {
+    return 'Tiempo de lectura: $minutes min';
+  }
+
+  @override
+  String ebookTimeLeft(int minutes) {
+    return 'Tiempo restante: $minutes min';
+  }
+
+  @override
+  String ebookProgressPercent(String percent) {
+    return 'Progreso: $percent%';
+  }
+
+  @override
+  String get ebookPreviousPage => 'Página anterior';
+
+  @override
+  String get ebookNextPage => 'Página siguiente';
+
+  @override
+  String get ebookActionNote => 'Tomar nota';
+
+  @override
+  String get ebookActionHighlight => 'Resaltar';
+
+  @override
+  String get ebookActionTranslate => 'Traducir';
+
+  @override
+  String get ebookActionCopy => 'Copiar';
+
+  @override
+  String get ebookActionSearchBook => 'Buscar en el libro';
+
+  @override
+  String get ebookActionDictionary => 'Diccionario';
+
+  @override
+  String get ebookActionWeb => 'Buscar en internet';
+
+  @override
+  String get ebookActionNarrate => 'Narrar texto';
+
+  @override
+  String get ebookActionReadFrom => 'Leer desde aquí';
+
+  @override
+  String get ebookActionAskAi => 'Preguntar a la IA';
+
+  @override
+  String get ebookPopupCustomize => 'Personalizar menú emergente';
+
+  @override
+  String ebookPopupLimitHint(int max) {
+    return 'Puedes habilitar hasta $max opciones';
+  }
+
+  @override
+  String get ebookPopupDragHint => 'Arrastrar para ordenar';
+
+  @override
+  String get ebookCopied => 'Texto copiado.';
+
+  @override
+  String get ebookComingSoon => 'Esta función estará disponible pronto.';
+
+  @override
+  String get ebookHighlightFailed =>
+      'No se pudo resaltar esta selección (cruza varios párrafos).';
+
+  @override
+  String get ebookSearchNoResults => 'Sin resultados';
+
+  @override
   String get ebookAddEbook => 'Agregar Ebook';
 
   @override

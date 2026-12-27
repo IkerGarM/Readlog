@@ -409,6 +409,17 @@ class AppSettings {
   /// Máximo de temas propios que se pueden guardar.
   static const int maxCustomThemes = 3;
 
+  /// Acciones de la barra flotante del lector activas por defecto.
+  static const List<String> defaultEbookPopupActions = [
+    'note',
+    'highlight',
+    'translate',
+    'copy',
+    'search_book',
+    'dictionary',
+    'web',
+  ];
+
   static const List<int> defaultCustomColors = [
     0xFF0E1117,
     0xFF171C26,
@@ -451,6 +462,8 @@ class AppSettings {
     this.ebookFontScale = 1.0,
     this.ebookLineHeight = 1.5,
     this.ebookTheme = 'sepia',
+    this.ebookPopupActions = defaultEbookPopupActions,
+    this.ebookHighlightsJson = '',
     this.customThemes = const [],
     this.backgroundPhotoPath = '',
     this.bookSources = BookSource.defaultList,
@@ -497,6 +510,13 @@ class AppSettings {
 
   /// `light`, `sepia` u `dark`.
   final String ebookTheme;
+
+  /// Acciones activas (en orden) de la barra flotante al seleccionar texto
+  /// en el lector de ebooks.
+  final List<String> ebookPopupActions;
+
+  /// Resaltados del lector de ebooks (JSON por libro).
+  final String ebookHighlightsJson;
 
   /// Hasta [maxCustomThemes] temas propios. `themePreset` los referencia por id.
   final List<CustomTheme> customThemes;
@@ -557,6 +577,8 @@ class AppSettings {
     double? ebookFontScale,
     double? ebookLineHeight,
     String? ebookTheme,
+    List<String>? ebookPopupActions,
+    String? ebookHighlightsJson,
     List<CustomTheme>? customThemes,
     String? backgroundPhotoPath,
     List<BookSource>? bookSources,
@@ -604,6 +626,8 @@ class AppSettings {
       ebookFontScale: ebookFontScale ?? this.ebookFontScale,
       ebookLineHeight: ebookLineHeight ?? this.ebookLineHeight,
       ebookTheme: ebookTheme ?? this.ebookTheme,
+      ebookPopupActions: ebookPopupActions ?? this.ebookPopupActions,
+      ebookHighlightsJson: ebookHighlightsJson ?? this.ebookHighlightsJson,
       customThemes: customThemes ?? this.customThemes,
       backgroundPhotoPath: backgroundPhotoPath ?? this.backgroundPhotoPath,
       bookSources: bookSources ?? this.bookSources,
@@ -647,6 +671,8 @@ class AppSettings {
     'ebookFontScale': ebookFontScale,
     'ebookLineHeight': ebookLineHeight,
     'ebookTheme': ebookTheme,
+    'ebookPopupActions': ebookPopupActions,
+    'ebookHighlightsJson': ebookHighlightsJson,
     'customThemes': [for (final theme in customThemes) theme.toJson()],
     'backgroundPhotoPath': backgroundPhotoPath,
     'bookSources': [for (final source in bookSources) source.toJson()],
@@ -751,6 +777,12 @@ class AppSettings {
     ebookFontScale: (json['ebookFontScale'] as num?)?.toDouble() ?? 1.0,
     ebookLineHeight: (json['ebookLineHeight'] as num?)?.toDouble() ?? 1.5,
     ebookTheme: json['ebookTheme'] as String? ?? 'sepia',
+    ebookPopupActions:
+        (json['ebookPopupActions'] as List<dynamic>?)
+            ?.map((e) => e.toString())
+            .toList() ??
+        AppSettings.defaultEbookPopupActions,
+    ebookHighlightsJson: json['ebookHighlightsJson'] as String? ?? '',
     backgroundPhotoPath: json['backgroundPhotoPath'] as String? ?? '',
     bookSources: _bookSourcesFromJson(json),
     googleCseApiKey: json['googleCseApiKey'] as String? ?? '',

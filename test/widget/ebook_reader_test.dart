@@ -128,6 +128,39 @@ void main() {
     );
   });
 
+  testWidgets('shows a two-page spread in landscape', (tester) async {
+    tester.view.physicalSize = const Size(1200, 600);
+    tester.view.devicePixelRatio = 1;
+    addTearDown(tester.view.resetPhysicalSize);
+    addTearDown(tester.view.resetDevicePixelRatio);
+
+    await tester.runAsync(() async {
+      await tester.pumpWidget(
+        _wrap(
+          EbookReaderScreen(
+            repository: repository,
+            bookId: 'ebook-1',
+            ebookService: ebooks,
+          ),
+        ),
+      );
+      for (var i = 0; i < 50; i++) {
+        await tester.pump();
+        await Future<void>.delayed(const Duration(milliseconds: 20));
+        if (find.text('Capítulo uno').evaluate().isNotEmpty) break;
+      }
+    });
+    await tester.pump();
+
+    // El pliego muestra dos páginas del mismo capítulo (la segunda queda
+    // vacía porque el capítulo de prueba cabe en una sola página).
+    expect(find.byType(VerticalDivider), findsOneWidget);
+    expect(
+      find.text('Texto del primer capítulo', findRichText: true),
+      findsOneWidget,
+    );
+  });
+
   testWidgets('shows error when book has no EPUB', (tester) async {
     final now = DateTime.now().toUtc();
     await repository.upsertBook(

@@ -538,6 +538,56 @@
   },
   "ebookPreviousChapter": "Capítulo anterior",
   "ebookNextChapter": "Capítulo siguiente",
+  "ebookReadingTime": "Tiempo de lectura: {minutes} min",
+  "@ebookReadingTime": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "ebookTimeLeft": "Tiempo restante: {minutes} min",
+  "@ebookTimeLeft": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "ebookProgressPercent": "Progreso: {percent}%",
+  "@ebookProgressPercent": {
+    "placeholders": {
+      "percent": {
+        "type": "String"
+      }
+    }
+  },
+  "ebookPreviousPage": "Página anterior",
+  "ebookNextPage": "Página siguiente",
+  "ebookActionNote": "Tomar nota",
+  "ebookActionHighlight": "Resaltar",
+  "ebookActionTranslate": "Traducir",
+  "ebookActionCopy": "Copiar",
+  "ebookActionSearchBook": "Buscar en el libro",
+  "ebookActionDictionary": "Diccionario",
+  "ebookActionWeb": "Buscar en internet",
+  "ebookActionNarrate": "Narrar texto",
+  "ebookActionReadFrom": "Leer desde aquí",
+  "ebookActionAskAi": "Preguntar a la IA",
+  "ebookPopupCustomize": "Personalizar menú emergente",
+  "ebookPopupLimitHint": "Puedes habilitar hasta {max} opciones",
+  "@ebookPopupLimitHint": {
+    "placeholders": {
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "ebookPopupDragHint": "Arrastrar para ordenar",
+  "ebookCopied": "Texto copiado.",
+  "ebookComingSoon": "Esta función estará disponible pronto.",
+  "ebookHighlightFailed": "No se pudo resaltar esta selección (cruza varios párrafos).",
+  "ebookSearchNoResults": "Sin resultados",
   "ebookAddEbook": "Agregar Ebook",
   "ebookAddEpubFile": "Elegir archivo EPUB",
   "ebookSearchGutenbergForBook": "Buscar en Gutenberg",

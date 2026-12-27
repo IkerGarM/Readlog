@@ -851,6 +851,81 @@ class AppLocalizationsEn extends AppLocalizations {
   String get ebookNextChapter => 'Next chapter';
 
   @override
+  String ebookReadingTime(int minutes) {
+    return 'Reading time: $minutes min';
+  }
+
+  @override
+  String ebookTimeLeft(int minutes) {
+    return 'Time left: $minutes min';
+  }
+
+  @override
+  String ebookProgressPercent(String percent) {
+    return 'Progress: $percent%';
+  }
+
+  @override
+  String get ebookPreviousPage => 'Previous page';
+
+  @override
+  String get ebookNextPage => 'Next page';
+
+  @override
+  String get ebookActionNote => 'Take note';
+
+  @override
+  String get ebookActionHighlight => 'Highlight';
+
+  @override
+  String get ebookActionTranslate => 'Translate';
+
+  @override
+  String get ebookActionCopy => 'Copy';
+
+  @override
+  String get ebookActionSearchBook => 'Search in book';
+
+  @override
+  String get ebookActionDictionary => 'Dictionary';
+
+  @override
+  String get ebookActionWeb => 'Search the web';
+
+  @override
+  String get ebookActionNarrate => 'Narrate text';
+
+  @override
+  String get ebookActionReadFrom => 'Read from here';
+
+  @override
+  String get ebookActionAskAi => 'Ask AI';
+
+  @override
+  String get ebookPopupCustomize => 'Customize pop-up menu';
+
+  @override
+  String ebookPopupLimitHint(int max) {
+    return 'You can enable up to $max options';
+  }
+
+  @override
+  String get ebookPopupDragHint => 'Drag to reorder';
+
+  @override
+  String get ebookCopied => 'Text copied.';
+
+  @override
+  String get ebookComingSoon => 'This feature is coming soon.';
+
+  @override
+  String get ebookHighlightFailed =>
+      'Could not highlight this selection (it spans several paragraphs).';
+
+  @override
+  String get ebookSearchNoResults => 'No results';
+
+  @override
   String get ebookAddEbook => 'Add ebook';
 
   @override

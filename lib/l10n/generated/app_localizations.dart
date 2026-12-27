@@ -1619,6 +1619,138 @@ abstract class AppLocalizations {
   /// **'Capítulo siguiente'**
   String get ebookNextChapter;
 
+  /// No description provided for @ebookReadingTime.
+  ///
+  /// In es, this message translates to:
+  /// **'Tiempo de lectura: {minutes} min'**
+  String ebookReadingTime(int minutes);
+
+  /// No description provided for @ebookTimeLeft.
+  ///
+  /// In es, this message translates to:
+  /// **'Tiempo restante: {minutes} min'**
+  String ebookTimeLeft(int minutes);
+
+  /// No description provided for @ebookProgressPercent.
+  ///
+  /// In es, this message translates to:
+  /// **'Progreso: {percent}%'**
+  String ebookProgressPercent(String percent);
+
+  /// No description provided for @ebookPreviousPage.
+  ///
+  /// In es, this message translates to:
+  /// **'Página anterior'**
+  String get ebookPreviousPage;
+
+  /// No description provided for @ebookNextPage.
+  ///
+  /// In es, this message translates to:
+  /// **'Página siguiente'**
+  String get ebookNextPage;
+
+  /// No description provided for @ebookActionNote.
+  ///
+  /// In es, this message translates to:
+  /// **'Tomar nota'**
+  String get ebookActionNote;
+
+  /// No description provided for @ebookActionHighlight.
+  ///
+  /// In es, this message translates to:
+  /// **'Resaltar'**
+  String get ebookActionHighlight;
+
+  /// No description provided for @ebookActionTranslate.
+  ///
+  /// In es, this message translates to:
+  /// **'Traducir'**
+  String get ebookActionTranslate;
+
+  /// No description provided for @ebookActionCopy.
+  ///
+  /// In es, this message translates to:
+  /// **'Copiar'**
+  String get ebookActionCopy;
+
+  /// No description provided for @ebookActionSearchBook.
+  ///
+  /// In es, this message translates to:
+  /// **'Buscar en el libro'**
+  String get ebookActionSearchBook;
+
+  /// No description provided for @ebookActionDictionary.
+  ///
+  /// In es, this message translates to:
+  /// **'Diccionario'**
+  String get ebookActionDictionary;
+
+  /// No description provided for @ebookActionWeb.
+  ///
+  /// In es, this message translates to:
+  /// **'Buscar en internet'**
+  String get ebookActionWeb;
+
+  /// No description provided for @ebookActionNarrate.
+  ///
+  /// In es, this message translates to:
+  /// **'Narrar texto'**
+  String get ebookActionNarrate;
+
+  /// No description provided for @ebookActionReadFrom.
+  ///
+  /// In es, this message translates to:
+  /// **'Leer desde aquí'**
+  String get ebookActionReadFrom;
+
+  /// No description provided for @ebookActionAskAi.
+  ///
+  /// In es, this message translates to:
+  /// **'Preguntar a la IA'**
+  String get ebookActionAskAi;
+
+  /// No description provided for @ebookPopupCustomize.
+  ///
+  /// In es, this message translates to:
+  /// **'Personalizar menú emergente'**
+  String get ebookPopupCustomize;
+
+  /// No description provided for @ebookPopupLimitHint.
+  ///
+  /// In es, this message translates to:
+  /// **'Puedes habilitar hasta {max} opciones'**
+  String ebookPopupLimitHint(int max);
+
+  /// No description provided for @ebookPopupDragHint.
+  ///
+  /// In es, this message translates to:
+  /// **'Arrastrar para ordenar'**
+  String get ebookPopupDragHint;
+
+  /// No description provided for @ebookCopied.
+  ///
+  /// In es, this message translates to:
+  /// **'Texto copiado.'**
+  String get ebookCopied;
+
+  /// No description provided for @ebookComingSoon.
+  ///
+  /// In es, this message translates to:
+  /// **'Esta función estará disponible pronto.'**
+  String get ebookComingSoon;
+
+  /// No description provided for @ebookHighlightFailed.
+  ///
+  /// In es, this message translates to:
+  /// **'No se pudo resaltar esta selección (cruza varios párrafos).'**
+  String get ebookHighlightFailed;
+
+  /// No description provided for @ebookSearchNoResults.
+  ///
+  /// In es, this message translates to:
+  /// **'Sin resultados'**
+  String get ebookSearchNoResults;
+
   /// No description provided for @ebookAddEbook.
   ///
   /// In es, this message translates to:

@@ -171,12 +171,6 @@ class _BookDetailScreenState extends State<BookDetailScreen> {
                       await _pickCustomSpine(book, takePhoto: true);
                     }
                     if (v == 'cover_photo') await _pickCustomCover(book);
-                    if (v == 'read_ebook') {
-                      context.push('/book/${book.id}/read');
-                    }
-                    if (v == 'read_pdf') {
-                      context.push('/book/${book.id}/read-pdf');
-                    }
                     if (v == 'add_ebook') await _showAddEbookSheet(book);
                     if (v == 'remove_ebook') await _removeEbook(book);
                     if (v == 'remove_pdf') await _removePdf(book);
@@ -207,27 +201,17 @@ class _BookDetailScreenState extends State<BookDetailScreen> {
                         value: 'spine_camera',
                         child: Text(menuContext.l10n.takeSpinePhoto),
                       ),
-                    if (book.ebookPath != null) ...[
-                      PopupMenuItem(
-                        value: 'read_ebook',
-                        child: Text(menuContext.l10n.gutenbergRead),
-                      ),
+                    if (book.ebookPath != null)
                       PopupMenuItem(
                         value: 'remove_ebook',
                         child: Text(menuContext.l10n.ebookRemoveEbook),
                       ),
-                    ],
-                    if (book.pdfPath != null) ...[
-                      PopupMenuItem(
-                        value: 'read_pdf',
-                        child: Text(menuContext.l10n.ebookReadPdf),
-                      ),
+                    if (book.pdfPath != null)
                       PopupMenuItem(
                         value: 'remove_pdf',
                         child: Text(menuContext.l10n.ebookRemovePdf),
                       ),
-                    ],
-                    if (book.ebookPath == null || book.pdfPath == null)
+                    if (book.ebookPath == null)
                       PopupMenuItem(
                         value: 'add_ebook',
                         child: Text(menuContext.l10n.ebookAddDocument),
@@ -386,6 +370,40 @@ class _BookDetailScreenState extends State<BookDetailScreen> {
                                         ),
                                     ],
                                   ),
+                                  if (book.ebookPath != null ||
+                                      book.pdfPath != null) ...[
+                                    const SizedBox(height: 10),
+                                    Wrap(
+                                      spacing: 8,
+                                      runSpacing: 8,
+                                      children: [
+                                        if (book.ebookPath != null)
+                                          FilledButton.icon(
+                                            onPressed: () => context.push(
+                                              '/book/${book.id}/read',
+                                            ),
+                                            icon: const Icon(
+                                              Icons.menu_book_rounded,
+                                            ),
+                                            label: Text(
+                                              context.l10n.gutenbergRead,
+                                            ),
+                                          ),
+                                        if (book.pdfPath != null)
+                                          FilledButton.tonalIcon(
+                                            onPressed: () => context.push(
+                                              '/book/${book.id}/read-pdf',
+                                            ),
+                                            icon: const Icon(
+                                              Icons.picture_as_pdf_outlined,
+                                            ),
+                                            label: Text(
+                                              context.l10n.ebookReadPdf,
+                                            ),
+                                          ),
+                                      ],
+                                    ),
+                                  ],
                                 ],
                               ),
                             ),

@@ -538,6 +538,56 @@
   },
   "ebookPreviousChapter": "Previous chapter",
   "ebookNextChapter": "Next chapter",
+  "ebookReadingTime": "Reading time: {minutes} min",
+  "@ebookReadingTime": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "ebookTimeLeft": "Time left: {minutes} min",
+  "@ebookTimeLeft": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "ebookProgressPercent": "Progress: {percent}%",
+  "@ebookProgressPercent": {
+    "placeholders": {
+      "percent": {
+        "type": "String"
+      }
+    }
+  },
+  "ebookPreviousPage": "Previous page",
+  "ebookNextPage": "Next page",
+  "ebookActionNote": "Take note",
+  "ebookActionHighlight": "Highlight",
+  "ebookActionTranslate": "Translate",
+  "ebookActionCopy": "Copy",
+  "ebookActionSearchBook": "Search in book",
+  "ebookActionDictionary": "Dictionary",
+  "ebookActionWeb": "Search the web",
+  "ebookActionNarrate": "Narrate text",
+  "ebookActionReadFrom": "Read from here",
+  "ebookActionAskAi": "Ask AI",
+  "ebookPopupCustomize": "Customize pop-up menu",
+  "ebookPopupLimitHint": "You can enable up to {max} options",
+  "@ebookPopupLimitHint": {
+    "placeholders": {
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "ebookPopupDragHint": "Drag to reorder",
+  "ebookCopied": "Text copied.",
+  "ebookComingSoon": "This feature is coming soon.",
+  "ebookHighlightFailed": "Could not highlight this selection (it spans several paragraphs).",
+  "ebookSearchNoResults": "No results",
   "ebookAddEbook": "Add ebook",
   "ebookAddEpubFile": "Choose EPUB file",
   "ebookSearchGutenbergForBook": "Search free libraries",
