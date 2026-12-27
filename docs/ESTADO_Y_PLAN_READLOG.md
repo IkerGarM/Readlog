@@ -1,6 +1,6 @@
 # Readlog: estado, decisiones y plan restante
 
-Fecha de corte: 23 dic 2026. Este documento es la única fuente de estado y plan. Sustituye a `PLAN_PENDIENTE.md`, `BLOQUEOS.md`, `VALIDACION_MANUAL.md` e `IMPLEMENTATION_STATUS.md`, que se eliminan. `PROGRESO.md` se conserva como historial por tarea: es el único lugar con comandos, causas y resultados detallados, y lo actualiza automáticamente el agente de IA que trabaja por CLI al registrar cada tarea (regla 9). La comparación con la app de referencia está en `REFERENCIA_APP.md`.
+Fecha de corte: 26 dic 2026. Este documento es la única fuente de estado y plan. Sustituye a `PLAN_PENDIENTE.md`, `BLOQUEOS.md`, `VALIDACION_MANUAL.md` e `IMPLEMENTATION_STATUS.md`, que se eliminan. `PROGRESO.md` se conserva como historial por tarea: es el único lugar con comandos, causas y resultados detallados, y lo actualiza automáticamente el agente de IA que trabaja por CLI al registrar cada tarea (regla 9). La comparación con la app de referencia está en `REFERENCIA.md`.
 
 **"Validado"** significa probado en dispositivo: celular y, cuando la función aplica, Windows. Lo que solo tiene pruebas automáticas figura como "implementado, pendiente de validación".
 
@@ -26,7 +26,7 @@ Estados: `[ ]` pendiente, `[x]` hecho y verificado, `[!]` hecho en lo posible, f
 |---|---|---|
 | 0. Entorno y scaffolding | **Completada** | Flutter con Android, iOS, Windows y Web. APK debug y release compilan; `flutter build windows` funciona (ATL instalado). |
 | 1. MVP Core | **Parcial** | Persistencia local, navegación, biblioteca, alta de libros, ficha de lectura, FTS5 y estadísticas están conectados. Falta: el flujo de escáner USB y cámara de PC en Windows no está validado; faltan pruebas de algunos flujos de UI completos. Nota: el analizador de Flutter reporta ~135 avisos informativos y deprecaciones (migración a `material_ui`); no son una función faltante, no bloquean los builds y no tienen tarea. |
-| 2. Drive, perfil, metas e importación | **Parcial** | Sincronización, perfil, metas, calendario, importación y exportación funcionan. Falta: Kobo no se probó con un `KoboReader.sqlite` real y no está verificado que el importador lea las valoraciones; tampoco se verificó toda la compatibilidad de versiones del importador Kobo (progreso y marcadores/anotaciones). También: verificar la sincronización entre dos dispositivos reales. |
+| 2. Drive, perfil, metas e importación | **Parcial** | Sincronización, perfil, metas, calendario, importación y exportación funcionan. Falta: tampoco se verificó toda la compatibilidad de versiones del importador Kobo (progreso y marcadores/anotaciones). También: verificar la sincronización entre dos dispositivos reales. |
 | 3. Biblioteca avanzada, estadísticas y apariencia | **Completa** | Repisa de madera, decoraciones, modo edición, ajustes de madera/luz/pared (F1–F6 validados) y D2 (7 widgets Android) validados en celular. |
 | J. Configuración completa | **En curso** | Índice con buscador y subpantallas validado en celular y Windows (J1, 23 dic). «Estantería y visualización» (J6), «Estantes, géneros y etiquetas» (J11) e «Importar y exportar» (J12) validadas en dispositivo (25 dic). |
 
@@ -35,7 +35,7 @@ Estados: `[ ]` pendiente, `[x]` hecho y verificado, `[!]` hecho en lo posible, f
 Último registro completo:
 
 - `flutter analyze --no-fatal-infos`: sin errores ni warnings; ~135 infos y deprecaciones.
-- `flutter test`: 255 pruebas pasan (`All tests passed!`, 25 dic). Registros anteriores: 93 al cerrar E2, 103 en J14, 149 en J11, 193 tras corregir `settings_test.dart`, 196 en J6, 203 en J12 y L1, 226 en L2, 232 en L3, 238 en L4 y 250 en L5 (luego 255 tras corregir un test de migración v3 que simulaba el esquema sin `pdf_path`).
+- `flutter test`: 262 pruebas pasan (`All tests passed!`, 26 dic). Registros anteriores: 93 al cerrar E2, 103 en J14, 149 en J11, 193 tras corregir `settings_test.dart`, 196 en J6, 203 en J12 y L1, 226 en L2, 232 en L3, 238 en L4 y 250 en L5 (luego 255 tras corregir un test de migración v3 que simulaba el esquema sin `pdf_path`).
 - `flutter build apk --debug`, `flutter build apk --release` y `flutter build windows`: compilan. Iker confirmó el 20 dic que compilan después de J1–J15. Último tamaño medido del APK release: 106,3 MB (19 dic).
 - Comando de formato: `dart format --output=none --set-exit-if-changed lib test`.
 - Los parches del 17 dic se aplicaron sin compilar; después se ejecutó análisis y pruebas en el equipo de Iker (Windows).
@@ -86,7 +86,7 @@ Estados: `[ ]` pendiente, `[x]` hecho y verificado, `[!]` hecho en lo posible, f
   - Backend: `GutenbergService` (búsqueda y descarga EPUB; desde el 25 dic usa el feed OPDS oficial de `gutenberg.org` porque Gutendex estaba caído), `EbookService` (`.epub` en almacenamiento privado, capítulos aplanados y metadatos con `epub_pro`), `EbookImportService` (`importFromGutenberg`, `attachFromGutenberg`, `attachEpub`, `importEpub`, `importPdf`, `attachPdf`, `detachPdf`) y `EbookReaderPrefs` por libro; ajustes globales del lector en `AppSettings`.
   - Esquema v5: `books` gana `ebook_path`, `ebook_chapter_index`, `ebook_position_cfi` y `ebook_reader_prefs_json` con migración `from < 5`.
   - UI: «Libros gratuitos (Gutenberg)» en el botón + (resultados que no se cierran, «Descargar»→«Leer», libro en «Por leer», marca los ya existentes); «Agregar Ebook»/«Quitar ebook» en la ficha; lector en `/reader/:bookId` con `HtmlWidget` (`flutter_widget_from_html_core`, sin WebView), posición `{"scroll": fracción}`, lista de capítulos, ajustes globales+por libro y sesiones con `chaptersRead`.
-  - Pruebas: unitarias de Gutendex/EbookService/importación/progreso y widget del lector con parser falso. 226 pruebas en verde.
+  - Pruebas: unitarias de GutenbergService (OPDS)/EbookService/importación/progreso y widget del lector con parser falso. 226 pruebas en verde.
   - APK release android-arm64: 64.481.403 bytes (+1,64 MB sobre la medición de L1; `flutter_widget_from_html_core`, `html`, `csslib` y `epub_pro`/`archive`).
 
 - **L3 Marcadores y citas desde el lector** (24 dic; pendiente de validación en dispositivo):
@@ -123,7 +123,6 @@ Estados: `[ ]` pendiente, `[x]` hecho y verificado, `[!]` hecho en lo posible, f
 | 6 | **J15 Ayuda e información** | Consejos (guías cortas con botón "Ir a"), Actualizaciones anteriores (`assets/changelog.md` por versión), Sugerencias (abre las incidencias del repositorio con `url_launcher`), Términos y Política de privacidad (`assets/legal/terms.md` y `privacy.md`, con el contenido ya publicado). La política debe describir los datos locales, la copia en `appDataFolder` de Drive y las consultas a Google Books y Open Library. "Repetir introducción" la activa H1. | Cada fila abre su contenido, hay prueba de widget y los textos de `assets/legal/` coinciden con los ya publicados. | Los textos legales publicados (Iker los aporta) |
 | 7 | **J16 Cierre de Configuración** | Buscador con todas las filas y subpantallas, prueba de ruta por fila, barrido de desbordes a 360, 768 y 1280 px con tema claro y oscuro (ampliar `visual_review_f6_test.dart`), sin claves ARB huérfanas ni textos en un idioma distinto al elegido. Actualizar este documento. | `flutter analyze --no-fatal-infos` y `flutter test` pasan; si falta revisión humana, `[!]` con entrada en sección 6. | Después de J5–J15 |
 | 8 | **H1 Onboarding** | Solo la primera vez, se puede omitir y repetir desde Configuración. Siete pasos: bienvenida; nombre; ritmo y duración de sesión; hora del recordatorio con permiso; meta anual de libros; "qué estás leyendo ahora"; estilo de estantería. Guarda en perfil, metas y recordatorios existentes. | Aparece solo la primera vez, los datos persisten y hay pruebas de widget. | Después de J5–J16 e I1; antes de L1–L3 |
-
 | — | C13 Kobo real | Probar valoración, progreso y anotaciones con `KoboReader.sqlite`. | Importación verificada. | Archivo real |
 | — | C14 Lector USB | Probar en Windows con un lector tipo teclado; desconectarlo y verificar entrada manual. | ISBN escaneado busca el libro. | Lector físico |
 
@@ -157,7 +156,7 @@ Readlog es local-first: sin servidor propio ni pagos. Si algún día hay servido
 
 ## 9. Decisiones técnicas vigentes
 
-- **Base de datos:** Drift/SQLite, `schemaVersion` 4 (v2 IDs fijos, v3 FTS5, v4 reseñas y capítulos). Todo cambio de tablas sube la versión con migración y prueba.
+- **Base de datos:** Drift/SQLite, `schemaVersion` 7 (v2 IDs fijos, v3 FTS5, v4 reseñas y capítulos, v5 campos de ebook, v6 marcadores y capítulo en citas, v7 `pdf_path`). Todo cambio de tablas sube la versión con migración y prueba.
 - **Búsqueda:** `books_fts` con tokenizador `unicode61 remove_diacritics 2` sobre título, autores e ISBN; triggers mantienen el índice.
 - **Sincronización:** cada dispositivo escribe solo `readlog_changes_<deviceId>` en `appDataFolder` de Drive y lee los de los demás; merge por `updatedAt` UTC con desempate por `deviceId`; borrados como tombstones; la cola solo se vacía tras subir con éxito. Las imágenes propias (portadas y lomos elegidos a mano o restaurados) también viajan como archivos `readlog_cover_<bookId>.<ext>` y `readlog_spine_<bookId>.<ext>`; la portada tiene prioridad sobre la de `coverUrl` en los demás dispositivos y las cacheadas de red no se suben.
 - **Backup ZIP:** CSV legibles más snapshot JSON completo e imágenes locales; la importación fusiona por ID y la copia importada prevalece.
@@ -177,14 +176,14 @@ Readlog es local-first: sin servidor propio ni pagos. Si algún día hay servido
 
 1. **Reinstalar al cambiar de firma.** Debug y release no coinciden (`INSTALL_FAILED_UPDATE_INCOMPATIBLE`): hay que desinstalar y se pierden los datos locales; restaurar desde Drive o una copia.
 2. **Sincronización real sin verificar.** Solo hay pruebas con Drive simulado.
-3. **Regla de idioma.** Ningún texto visible puede estar en un idioma distinto al elegido, pero el catálogo de Configuración y la app de referencia aún tienen textos en inglés. Revisar en J16.
+3. **Regla de idioma.** J5 traduce la interfaz y los catálogos a español e inglés; los valores guardados no cambian. Queda verificar en J16 que no haya textos en un idioma distinto al elegido.
 4. **Definición de terminado.** No puede cumplirse hasta terminar H1, L1–L3 y las validaciones humanas.
 5. **Archivos generados de localización.** Se editaron a mano en parches; regla 12.
 6. **Parches sobre archivos locales.** Regla 13.
 7. **Tamaño del APK.** Pasó de 91,1 MB a 106,3 MB por los 27 fondos PNG (confirmado por Iker). Comprimir o cargar bajo demanda.
 8. **Fallos de la app de referencia que Readlog podría repetir.** Géneros duplicados (cubierto por C12), textos en un idioma distinto al elegido y cifras distintas en "libro más largo" según la pestaña.
 9. **Cambio de idioma en caliente.** J5 necesita `localeCode` y todos los textos en ARB; los géneros guardados no se renombran.
-10. **Lector de ebooks.** Alcance decidido en L1. Las dependencias pueden aumentar el APK y Gutendex es un servicio de terceros sin límites documentados.
+10. **Lector de ebooks.** Alcance decidido en L1. Las dependencias pueden aumentar el APK y desde el 25 dic la búsqueda de Gutenberg usa el feed OPDS oficial de `gutenberg.org` en lugar de Gutendex, que estaba caído.
 11. **Textos legales.** Ya están publicados; los de `assets/legal/` (J15) deben coincidir con ellos.
 
 ## 11. Validación manual (guía breve)
@@ -194,7 +193,7 @@ Readlog es local-first: sin servidor propio ni pagos. Si algún día hay servido
 3. **Notificaciones:** activar recordatorios, elegir días y hora y comprobar que llegan; probar botón de batería y resumen mensual.
 4. **Widgets (D2):** añadir cada widget y verificar datos y enlaces.
 5. **Lector USB (C14):** conectar, escanear ISBN, desconectar y probar entrada manual.
-6. **Importaciones reales:** CSV de Goodreads, StoryGraph y Bookmory y `KoboReader.sqlite`, con copia de seguridad previa.
+6. **Importaciones reales:** CSV de Goodreads, StoryGraph y Bookmory, con copia de seguridad previa.
 7. **Windows:** compila y abre; verificar navegación con ratón.
 8. **Estantería (F1–F6):** validada; repetir tras los cambios de J6.
 9. **Cuenta (J2):** editar foto, nombre, usuario y biografía; cerrar sesión de Drive; eliminar datos en los tres escenarios de la sección 4.

@@ -1,6 +1,6 @@
 # Progreso: PLAN_PENDIENTE.md
 
-Rama de trabajo: `feature/plan-pendiente`
+Rama de trabajo: `main`. Cada tarea se entrega como un `.patch` desde `origin/main` y se registra con commit propio.
 
 > **Historial por tarea.** Lo actualiza automáticamente el agente de IA que trabaja por CLI al terminar cada tarea (regla 9 de `ESTADO_Y_PLAN_READLOG.md`). Es el único lugar con comandos, causas y resultados detallados. El estado y el plan vigentes viven en `ESTADO_Y_PLAN_READLOG.md`; si algo aquí lo contradice, prevalece ese documento. `PLAN_PENDIENTE.md`, `BLOQUEOS.md`, `VALIDACION_MANUAL.md` e `IMPLEMENTATION_STATUS.md` fueron eliminados; las menciones a ellos son históricas.
 
@@ -9,7 +9,7 @@ Rama de trabajo: `feature/plan-pendiente`
 ### A1 — Línea base
 
 - **Estado:** [x] Hecho y verificado.
-- **Rama:** `feature/plan-pendiente`.
+- **Rama:** `main`.
 - **Comandos:** `flutter analyze --no-fatal-infos`; `flutter test --reporter compact`; `flutter build apk --debug`; `flutter build windows`; `dart format lib test`; después del formato, `flutter analyze --no-fatal-infos` y `flutter test --reporter compact`.
 - **Resultado inicial:** análisis sin errores/warnings y 30 issues informativos; las 7 pruebas pasan; APK Android debug y Windows Release compilan.
 - **Resultado después del formato:** análisis vuelve a pasar sin errores/warnings; las 7 pruebas siguen pasando. `dart format lib test` formateó 21 archivos.
@@ -534,9 +534,9 @@ Rama de trabajo: `feature/plan-pendiente`
 
 - **Estado:** [!] Hecho — pendiente de validación en dispositivo.
 - **Esquema v5 (24 dic):** `books` gana `ebook_path`, `ebook_chapter_index`, `ebook_position_cfi` y `ebook_reader_prefs_json` (todas nullable); `Book` las expone en constructor, `copyWith`, `toJson`/`fromJson`; migración `from < 5` con `addColumn` ×4. Los tests de migración que simulan bases antiguas ahora borran también estas columnas.
-- **Backend:** `GutenbergService` (búsqueda y descarga EPUB vía Gutendex, `http.Client` inyectable), `EbookService` (guarda el `.epub` en almacenamiento privado, aplanado de capítulos y metadatos con `epub_pro`, parser inyectable), `EbookImportService` (`importFromGutenberg`, `attachFromGutenberg`, `attachEpub`) y modelo `EbookReaderPrefs` (tamaño, interlineado, tema; JSON por libro en `ebook_reader_prefs_json`). `AppSettings` gana los ajustes globales del lector.
+- **Backend:** `GutenbergService` (búsqueda y descarga EPUB vía el feed OPDS de gutenberg.org (sustituyó a Gutendex el 25 dic, caído ese día), `http.Client` inyectable), `EbookService` (guarda el `.epub` en almacenamiento privado, aplanado de capítulos y metadatos con `epub_pro`, parser inyectable), `EbookImportService` (`importFromGutenberg`, `attachFromGutenberg`, `attachEpub`) y modelo `EbookReaderPrefs` (tamaño, interlineado, tema; JSON por libro en `ebook_reader_prefs_json`). `AppSettings` gana los ajustes globales del lector.
 - **UI:** opción «Libros gratuitos (Gutenberg)» en la hoja del botón + (`/add-book/gutenberg`, con modo `attachBookId` para adjuntar a un libro existente); pantalla de resultados que no se cierra y cambia «Descargar» por «Leer»; «Agregar Ebook» en la ficha del libro (archivo local o Gutenberg) y «Quitar ebook». Lector en `/reader/:bookId`: capítulos con `HtmlWidget` (`flutter_widget_from_html_core`, sin WebView), posición guardada como `{"scroll": fracción}` en `ebook_position_cfi`, lista de capítulos, ajustes globales+por libro, sesiones con `chaptersRead` y progreso por capítulos.
-- **Verificación:** `flutter test` 226 pruebas en verde (unitarias de Gutendex/EbookService/importación, progreso por capítulos, widget del lector con parser falso); `flutter analyze` sin errores en los archivos tocados.
+- **Verificación:** `flutter test` 226 pruebas en verde (unitarias de GutenbergService (OPDS)/EbookService/importación, progreso por capítulos, widget del lector con parser falso); `flutter analyze` sin errores en los archivos tocados.
 - **Medición APK:** release android-arm64 con `--analyze-size`: 64.481.403 bytes frente a los 62.842.679 de la medición de L1 (**+1,64 MB**); el desglose muestra `flutter_widget_from_html_core` 352 KB, `html` 210 KB y `csslib` 107 KB de símbolos Dart, más `epub_pro`/`archive`.
 
 ### L3 — Marcadores y citas desde el lector
@@ -555,7 +555,7 @@ Rama de trabajo: `feature/plan-pendiente`
   - Los ajustes del lector se guardan **globales y por libro** (el libro puede sobreescribir los globales).
   - El tiempo en el lector genera `ReadingSession` igual que la lectura física; el avance por capítulos actualiza el progreso del libro.
   - El progreso del ebook se muestra como **porcentaje por capítulos** (`cap. N de M` ≈ N/M usando `chaptersTotal`).
-  - Alcance técnico: fuente Gutendex (API pública de Gutenberg), EPUB con `epub_pro`, archivo guardado en almacenamiento privado como las portadas, progreso = capítulo + posición (CFI). Cambia la base a `schemaVersion` 5 con migración (regla 6).
+  - Alcance técnico: fuente feed OPDS de gutenberg.org (cambió desde Gutendex el 25 dic), EPUB con `epub_pro`, archivo guardado en almacenamiento privado como las portadas, progreso = capítulo + posición (CFI). Cambia la base a `schemaVersion` 5 con migración (regla 6).
 
 ### Imágenes propias en la sincronización de Drive (25 dic)
 
