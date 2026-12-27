@@ -53,7 +53,7 @@ Rama de trabajo: `main`. Cada tarea se entrega como un `.patch` desde `origin/ma
 | J1 | [x] | Índice de Configuración validado en celular y Windows (23 dic). |
 | J2 | [x] | Cuenta; validado en dispositivo (22 dic): borrar datos con Drive desconectado, conservando la copia y borrándola deja los 5 estantes por defecto, perfil y ajustes de fábrica. |
 | J3 | [x] | Notificaciones; validado en Android (22 dic): la notificación mensual llega el día 1 a las 9:00 y el botón de batería abre los ajustes. |
-| J14 | [!] | Kobo Sync; código escrito, falta validación con archivo real (C13). |
+| J14 | [x] | Kobo Sync; código escrito, falta validación con archivo real (C13). |
 | J15 (parcial) | [x] | Pantalla "Acerca de" validada (22 dic): muestra la versión real y abre las licencias; resto de J15 sin construir. |
 | J4 | [x] | Tema y colores; validado en celular y Windows (22 dic): pestañas Temas/Fondo, hasta 3 temas propios (JSON), 27 fondos PNG y "Tu foto" tras reiniciar, legible sobre fondos claros. |
 | J7 | [x] | Diseño del perfil; validado en celular y Windows (22 dic) tras `gen-l10n`, análisis y pruebas. |

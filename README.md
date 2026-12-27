@@ -2,7 +2,9 @@
 
 Readlog es una app de seguimiento de lectura para **Android** y **Windows**, hecha con Flutter y Dart. Organiza tu biblioteca, registra tus lecturas, sigue tus metas y muestra estadísticas. Funciona sin servidor: tus datos viven en tu dispositivo y, si lo quieres, se sincronizan con tu Google Drive.
 
-**Política de privacidad:** [ver aquí](https://ikcraft22.github.io/readlog/privacidad.html)
+**Política de privacidad:** [ver aquí](https://ikergarm.github.io/Readlog/)
+
+**Condiciones:** [ver aquí](https://ikergarm.github.io/Readlog/terminos)
 
 ## Funciones
 
@@ -63,8 +65,3 @@ test/            Pruebas unitarias y de widgets
 ## Licencia
 
 Distribuido bajo la licencia MIT. Consulta [LICENSE](LICENSE).
-
-## Autoría
-
-- **Autor:** [Ikcraft22](https://github.com/Ikcraft22)
-- **Coautores:** Claude (Anthropic) y Antigravity (Google)
