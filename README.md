@@ -7,10 +7,12 @@ Readlog es una app de seguimiento de lectura para **Android** y **Windows**, hec
 ## Funciones
 
 - **Biblioteca y estantes:** portadas, lomos 3D y vista de lista; estantes, géneros, etiquetas y series personalizables.
-- **Alta de libros:** manual, búsqueda en Google Books y Open Library, y escaneo de ISBN con la cámara.
+- **Alta de libros:** manual, búsqueda en Google Books y Open Library, escaneo de ISBN con la cámara y libros gratuitos de Gutenberg, Open Library e Internet Archive (fuentes configurables).
 - **Seguimiento de lectura:** progreso por páginas y capítulos, sesiones con temporizador, reseñas, citas y notas, y registro de compras o préstamos.
+- **Lector de ebooks:** EPUB y PDF con progreso por capítulo o página, ajustes de letra, interlineado y tema, y marcadores.
 - **Estadísticas y metas:** cinco pestañas de estadísticas, metas por periodo y resúmenes mensuales y anuales que puedes compartir como imagen.
 - **Recordatorios:** avisos de lectura en días y hora que tú elijas (Android).
+- **Idioma:** español e inglés, con cambio inmediato desde Configuración.
 - **Sincronización:** con Google Drive, en una carpeta privada de la app (opcional).
 - **Importar y exportar:** copias completas en ZIP; importación desde Goodreads, StoryGraph, Bookmory, Readlog y Kobo.
 

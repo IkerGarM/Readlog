@@ -2,7 +2,7 @@
 
 Rama de trabajo: `main`. Cada tarea se entrega como un `.patch` desde `origin/main` y se registra con commit propio.
 
-> **Historial por tarea.** Lo actualiza automáticamente el agente de IA que trabaja por CLI al terminar cada tarea (regla 9 de `ESTADO_Y_PLAN_READLOG.md`). Es el único lugar con comandos, causas y resultados detallados. El estado y el plan vigentes viven en `ESTADO_Y_PLAN_READLOG.md`; si algo aquí lo contradice, prevalece ese documento. `PLAN_PENDIENTE.md`, `BLOQUEOS.md`, `VALIDACION_MANUAL.md` e `IMPLEMENTATION_STATUS.md` fueron eliminados; las menciones a ellos son históricas.
+> **Historial por tarea.** Lo actualiza automáticamente el agente de IA que trabaja por CLI al terminar cada tarea (regla 7 de `ESTADO_Y_PLAN_READLOG.md`). Es el único lugar con comandos, causas y resultados detallados. El estado y el plan vigentes viven en `ESTADO_Y_PLAN_READLOG.md`; si algo aquí lo contradice, prevalece ese documento. `PLAN_PENDIENTE.md`, `BLOQUEOS.md`, `VALIDACION_MANUAL.md` e `IMPLEMENTATION_STATUS.md` fueron eliminados; las menciones a ellos son históricas.
 
 ## Registro de tareas
 
@@ -39,8 +39,8 @@ Rama de trabajo: `main`. Cada tarea se entrega como un `.patch` desde `origin/ma
 | C10 | [x] | Decoraciones arrastrables y redimensionables con pellizco (versión original; F4 la sustituye por tocar para redimensionar y mantener pulsado para arrastrar); probado en celular y Windows. Ilustraciones PNG en `assets/decorations/`. |
 | C11 | [x] | Buscador, editor de colores, fondos y velocidad; prueba de UI aprobada.
 | C12 | [x] | «Ordenar y limpiar biblioteca» con vista previa, confirmación y deshacer; probado en celular.
-| C13 | [X] | Importador Kobo tolerante con valoración; Probado con .sqlite
-| C14 | [X] | Validación de ISBN y campo con foco para lector USB; ISBN probado, lector físico funcional.
+| C13 | [x] | Importador Kobo tolerante con valoración; Probado con .sqlite
+| C14 | [x] | Validación de ISBN y campo con foco para lector USB; ISBN probado, lector físico funcional.
 | D1 | [x] | Recordatorios semanales probados en celular (requiere batería «Sin restricciones»); en release, el recordatorio llega a la hora programada (confirmado 22 dic). |
 | D2 | [x] | Widgets Android validados en celular (7 widgets, modo claro/oscuro, opacidad, radio, modo discreto y densidad compacta). |
 | E1 | [x] | Pruebas separadas en `test/unit/` y `test/widget/`; 61 pasaban al cerrar E1, 103 en J14 y 146 en el último registro (20 dic).
@@ -234,7 +234,7 @@ Rama de trabajo: `main`. Cada tarea se entrega como un `.patch` desde `origin/ma
 - **Persistencia y pruebas:** `test/spine_image_editor_test.dart` comprueba el procesamiento de píxeles, errores de formato, controles de giro del editor y persistencia del archivo/ruta al reabrir Drift.
 - **Verificación:** `flutter gen-l10n`; `dart format` sobre archivos modificados; `flutter test test/spine_image_editor_test.dart --reporter expanded`; `flutter analyze --no-fatal-infos`; `flutter test --reporter expanded`; `flutter build apk --debug`; `flutter build windows`.
 - **Resultado:** 42 pruebas pasan; análisis sin errores ni warnings (53 diagnósticos informativos/deprecaciones); APK debug Android compila. Windows falla en `flutter_secure_storage_windows` porque falta `atlstr.h`. Se intentó modificar Visual Studio desde el shell, pero requiere elevación no disponible en esta sesión.
-- **Acción pendiente:** instalar como administrador el componente **C++ ATL for v143 build tools** de Visual Studio Build Tools 2022 y repetir `flutter build windows`. Ver `BLOQUEOS.md`.
+- **Acción pendiente:** instalar como administrador el componente **C++ ATL for v143 build tools** de Visual Studio Build Tools 2022 y repetir `flutter build windows`.
 - **Commit:** este registro se versiona en el commit `C9` de la tarea.
 
 ### E2 — Verificación final (parcial; reemplazada por la entrada E2 posterior)
@@ -242,7 +242,7 @@ Rama de trabajo: `main`. Cada tarea se entrega como un `.patch` desde `origin/ma
 - **Estado:** [!] Histórico: build Windows bloqueado entonces por ATL, ya resuelto.
 - **Comandos:** `dart format lib test`; `flutter analyze --no-fatal-infos`; `flutter test --reporter expanded`; `flutter build apk --debug`; `flutter build windows` (intentado previamente).
 - **Resultado:** formato sin cambios; análisis exit 0, sin errores ni warnings y con 53 diagnósticos informativos/deprecaciones; 42 pruebas pasan; APK Android debug compila. Windows no compila por falta de `atlstr.h`; requiere el componente ATL para VS Build Tools 2022 con permisos de administrador.
-- **Bloqueo:** registrado en `BLOQUEOS.md`; no se repitió el build Windows sin haber instalado el componente.
+- **Bloqueo:** no se repitió el build Windows sin haber instalado el componente.
 
 ### E3 — Informe y validación manual (reemplazada por la entrada E3 posterior)
 
@@ -259,7 +259,7 @@ Rama de trabajo: `main`. Cada tarea se entrega como un `.patch` desde `origin/ma
 - **Cambio:** se fuerza `initialLocation` de GoRouter, se registran los delegates de `flutter_localizations`, el botón abre el selector existente y el selector se puede desplazar en pantallas bajas.
 - **Prueba:** `test/widget_test.dart` abre la app desde la ruta de plataforma `/`, verifica Biblioteca y el selector «Buscar en línea».
 - **Verificación:** `dart format` sobre los archivos modificados; `flutter analyze --no-fatal-infos`; `flutter test --reporter expanded`; `flutter build apk --debug`.
-- **Resultado:** análisis exit 0, sin errores ni warnings (55 infos/deprecaciones); 43 pruebas pasan; APK debug Android compila. El build Windows permanece bloqueado por ATL (BLOQUEOS.md).
+- **Resultado:** análisis exit 0, sin errores ni warnings (55 infos/deprecaciones); 43 pruebas pasan; APK debug Android compila. El build Windows permanece bloqueado por ATL.
 
 ### F3 (parcial) — Decoraciones apoyadas en la tabla y margen uniforme (reemplazada por la entrada F3 posterior)
 
@@ -358,7 +358,7 @@ Rama de trabajo: `main`. Cada tarea se entrega como un `.patch` desde `origin/ma
 ### I1 — Prompts para Gemini (fondos y patrones)
 
 - **Estado:** [x] Validado por Iker el 23 dic (implementación e integración). Comandos no registrados.
-- **Cambio:** generados prompts para 10 nuevos patrones de fondo (Madera, Ladrillo, Pergamino, Biblioteca, Galaxia, Seda, Hojas, Nubes, Tela tejida, Piedra) que encajen con el estilo de Readlog (procedurales, tileables, sin objetos definidos). Cada patrón debe tener versión clara y oscura. Los prompts solo existían en la conversación: guardarlos en `docs/PROMPTS_GEMINI.md`.
+- **Cambio:** generados prompts para 10 nuevos patrones de fondo (Madera, Ladrillo, Pergamino, Biblioteca, Galaxia, Seda, Hojas, Nubes, Tela tejida, Piedra) que encajen con el estilo de Readlog (procedurales, tileables, sin objetos definidos). Cada patrón debe tener versión clara y oscura. Los prompts solo existían en la conversación y no se guardaron en el repositorio.
 - **Verificación:** validación de Iker del 23 dic, sin comandos registrados; el plan vigente está en `ESTADO_Y_PLAN_READLOG.md`.
 
 ### J14 — Dispositivos: Kobo Sync

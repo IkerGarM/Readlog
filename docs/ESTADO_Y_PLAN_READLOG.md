@@ -14,7 +14,7 @@ Fecha de corte: 26 dic 2026. Este documento es la única fuente de estado y plan
 6. Si una tarea necesita algo que no tienes (dispositivo, archivo real), impleméntala con datos de ejemplo, márcala `[!]` y anota qué falta en la sección 6.
 7. Registra cada tarea en `PROGRESO.md`: ID, estado, comandos y resultado. Cuando trabaja un agente de IA por CLI, lo hace automáticamente.
 8. Textos de interfaz mediante ARB, en el idioma elegido en la app (hoy español; inglés con J5). Ningún texto visible puede estar en un idioma distinto al elegido. Imágenes en `assets/`, con el icono de Material como respaldo si falta la imagen.
-9. Editar solo `lib/l10n/app_es.arb` y regenerar con `flutter gen-l10n`; no editar a mano `lib/l10n/generated/`.
+9. Editar solo `lib/l10n/app_es.arb` y `lib/l10n/app_en.arb` (mismas claves) y regenerar con `flutter gen-l10n`; no editar a mano `lib/l10n/generated/`.
 
 Estados: `[ ]` pendiente, `[x]` hecho y verificado, `[!]` hecho en lo posible, falta validación humana, `[-]` descartado a propósito.
 
@@ -123,8 +123,8 @@ Estados: `[ ]` pendiente, `[x]` hecho y verificado, `[!]` hecho en lo posible, f
 | 6 | **J15 Ayuda e información** | Consejos (guías cortas con botón "Ir a"), Actualizaciones anteriores (`assets/changelog.md` por versión), Sugerencias (abre las incidencias del repositorio con `url_launcher`), Términos y Política de privacidad (`assets/legal/terms.md` y `privacy.md`, con el contenido ya publicado). La política debe describir los datos locales, la copia en `appDataFolder` de Drive y las consultas a Google Books y Open Library. "Repetir introducción" la activa H1. | Cada fila abre su contenido, hay prueba de widget y los textos de `assets/legal/` coinciden con los ya publicados. | Los textos legales publicados (Iker los aporta) |
 | 7 | **J16 Cierre de Configuración** | Buscador con todas las filas y subpantallas, prueba de ruta por fila, barrido de desbordes a 360, 768 y 1280 px con tema claro y oscuro (ampliar `visual_review_f6_test.dart`), sin claves ARB huérfanas ni textos en un idioma distinto al elegido. Actualizar este documento. | `flutter analyze --no-fatal-infos` y `flutter test` pasan; si falta revisión humana, `[!]` con entrada en sección 6. | Después de J5–J15 |
 | 8 | **H1 Onboarding** | Solo la primera vez, se puede omitir y repetir desde Configuración. Siete pasos: bienvenida; nombre; ritmo y duración de sesión; hora del recordatorio con permiso; meta anual de libros; "qué estás leyendo ahora"; estilo de estantería. Guarda en perfil, metas y recordatorios existentes. | Aparece solo la primera vez, los datos persisten y hay pruebas de widget. | Después de J5–J16 e I1; antes de L1–L3 |
-| — | C13 Kobo real | Probar valoración, progreso y anotaciones con `KoboReader.sqlite`. | Importación verificada. | Archivo real |
-| — | C14 Lector USB | Probar en Windows con un lector tipo teclado; desconectarlo y verificar entrada manual. | ISBN escaneado busca el libro. | Lector físico |
+| [x] | C13 Kobo real | Probar valoración, progreso y anotaciones con `KoboReader.sqlite`. | Hecho: probado con `KoboReader.sqlite`. | — |
+| [x] | C14 Lector USB | Probar en Windows con un lector tipo teclado; desconectarlo y verificar entrada manual. | Hecho: ISBN escaneado busca el libro con lector físico. | — |
 
 ## 6. Bloqueos y validaciones humanas abiertas
 
