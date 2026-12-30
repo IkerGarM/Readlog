@@ -7,7 +7,6 @@ import 'package:go_router/go_router.dart';
 
 import '../../../data/repositories/readlog_repository.dart';
 import '../../../data/services/google_drive_sync_service.dart';
-import '../../../domain/models/goal_and_profile.dart';
 import '../../../l10n/catalog_labels.dart';
 import '../../../l10n/generated/app_localizations.dart';
 
@@ -69,7 +68,7 @@ class _AccountScreenState extends State<AccountScreen> {
     } on Exception catch (error) {
       if (!mounted) return;
       ScaffoldMessenger.of(context).showSnackBar(
-        SnackBar(content: Text(AppLocalizations.of(context)!.profilePhotoError(error.toString()))),
+        SnackBar(content: Text(AppLocalizations.of(context).profilePhotoError(error.toString()))),
       );
     } finally {
       if (mounted) setState(() => _isPickingAvatar = false);
@@ -96,14 +95,14 @@ class _AccountScreenState extends State<AccountScreen> {
       );
       if (mounted) {
         ScaffoldMessenger.of(context).showSnackBar(
-          SnackBar(content: Text(AppLocalizations.of(context)!.profileSaved)),
+          SnackBar(content: Text(AppLocalizations.of(context).profileSaved)),
         );
         context.pop();
       }
     } on Exception catch (error) {
       if (!mounted) return;
       ScaffoldMessenger.of(context).showSnackBar(
-        SnackBar(content: Text(AppLocalizations.of(context)!.profileSaveError(error.toString()))),
+        SnackBar(content: Text(AppLocalizations.of(context).profileSaveError(error.toString()))),
       );
     } finally {
       if (mounted) setState(() => _isSaving = false);
@@ -114,16 +113,16 @@ class _AccountScreenState extends State<AccountScreen> {
     final confirmed = await showDialog<bool>(
       context: context,
       builder: (dialogContext) => AlertDialog(
-        title: Text(AppLocalizations.of(dialogContext)!.disconnect),
-        content: Text(AppLocalizations.of(dialogContext)!.driveDisconnectConfirm),
+        title: Text(AppLocalizations.of(dialogContext).disconnect),
+        content: Text(AppLocalizations.of(dialogContext).driveDisconnectConfirm),
         actions: [
           TextButton(
             onPressed: () => Navigator.pop(dialogContext, false),
-            child: Text(AppLocalizations.of(dialogContext)!.cancel),
+            child: Text(AppLocalizations.of(dialogContext).cancel),
           ),
           FilledButton(
             onPressed: () => Navigator.pop(dialogContext, true),
-            child: Text(AppLocalizations.of(dialogContext)!.disconnect),
+            child: Text(AppLocalizations.of(dialogContext).disconnect),
           ),
         ],
       ),
@@ -132,7 +131,7 @@ class _AccountScreenState extends State<AccountScreen> {
     await repository.disconnectGoogleDrive();
     if (mounted) {
       ScaffoldMessenger.of(context).showSnackBar(
-        SnackBar(content: Text(AppLocalizations.of(context)!.driveDisconnected)),
+        SnackBar(content: Text(AppLocalizations.of(context).driveDisconnected)),
       );
     }
   }
@@ -141,16 +140,16 @@ class _AccountScreenState extends State<AccountScreen> {
     final confirmed = await showDialog<bool>(
       context: context,
       builder: (dialogContext) => AlertDialog(
-        title: Text(AppLocalizations.of(dialogContext)!.signOut),
-        content: Text(AppLocalizations.of(dialogContext)!.signOutConfirm),
+        title: Text(AppLocalizations.of(dialogContext).signOut),
+        content: Text(AppLocalizations.of(dialogContext).signOutConfirm),
         actions: [
           TextButton(
             onPressed: () => Navigator.pop(dialogContext, false),
-            child: Text(AppLocalizations.of(dialogContext)!.cancel),
+            child: Text(AppLocalizations.of(dialogContext).cancel),
           ),
           FilledButton(
             onPressed: () => Navigator.pop(dialogContext, true),
-            child: Text(AppLocalizations.of(dialogContext)!.signOut),
+            child: Text(AppLocalizations.of(dialogContext).signOut),
           ),
         ],
       ),
@@ -159,7 +158,7 @@ class _AccountScreenState extends State<AccountScreen> {
     await repository.disconnectGoogleDrive();
     if (mounted) {
       ScaffoldMessenger.of(context).showSnackBar(
-        SnackBar(content: Text(AppLocalizations.of(context)!.signedOut)),
+        SnackBar(content: Text(AppLocalizations.of(context).signedOut)),
       );
     }
   }
@@ -168,16 +167,16 @@ class _AccountScreenState extends State<AccountScreen> {
     final exportConfirmed = await showDialog<bool>(
       context: context,
       builder: (dialogContext) => AlertDialog(
-        title: Text(AppLocalizations.of(dialogContext)!.deleteAccount),
-        content: Text(AppLocalizations.of(dialogContext)!.deleteAccountExportWarning),
+        title: Text(AppLocalizations.of(dialogContext).deleteAccount),
+        content: Text(AppLocalizations.of(dialogContext).deleteAccountExportWarning),
         actions: [
           TextButton(
             onPressed: () => Navigator.pop(dialogContext, false),
-            child: Text(AppLocalizations.of(dialogContext)!.cancel),
+            child: Text(AppLocalizations.of(dialogContext).cancel),
           ),
           FilledButton(
             onPressed: () => Navigator.pop(dialogContext, true),
-            child: Text(AppLocalizations.of(dialogContext)!.deleteAccountContinue),
+            child: Text(AppLocalizations.of(dialogContext).deleteAccountContinue),
           ),
         ],
       ),
@@ -189,17 +188,17 @@ class _AccountScreenState extends State<AccountScreen> {
       builder: (dialogContext) {
         final controller = TextEditingController();
         return AlertDialog(
-          title: Text(AppLocalizations.of(dialogContext)!.deleteAccount),
+          title: Text(AppLocalizations.of(dialogContext).deleteAccount),
           content: Column(
             mainAxisSize: MainAxisSize.min,
             children: [
-              Text(AppLocalizations.of(dialogContext)!.deleteAccountTypeToConfirm),
+              Text(AppLocalizations.of(dialogContext).deleteAccountTypeToConfirm),
               const SizedBox(height: 16),
               TextField(
                 controller: controller,
                 autofocus: true,
                 decoration: InputDecoration(
-                  labelText: AppLocalizations.of(dialogContext)!.deleteAccountConfirmWord,
+                  labelText: AppLocalizations.of(dialogContext).deleteAccountConfirmWord,
                 ),
               ),
             ],
@@ -207,14 +206,14 @@ class _AccountScreenState extends State<AccountScreen> {
           actions: [
             TextButton(
               onPressed: () => Navigator.pop(dialogContext, false),
-              child: Text(AppLocalizations.of(dialogContext)!.cancel),
+              child: Text(AppLocalizations.of(dialogContext).cancel),
             ),
             FilledButton(
               onPressed: () {
                 final confirmed = controller.text.trim().toLowerCase() == 'eliminar';
                 Navigator.pop(dialogContext, confirmed);
               },
-              child: Text(AppLocalizations.of(dialogContext)!.delete),
+              child: Text(AppLocalizations.of(dialogContext).delete),
             ),
           ],
         );
@@ -229,16 +228,16 @@ class _AccountScreenState extends State<AccountScreen> {
       deleteDriveCopy = await showDialog<bool>(
         context: context,
         builder: (dialogContext) => AlertDialog(
-          title: Text(AppLocalizations.of(dialogContext)!.deleteAccountDrive),
-          content: Text(AppLocalizations.of(dialogContext)!.deleteAccountDriveWarning),
+          title: Text(AppLocalizations.of(dialogContext).deleteAccountDrive),
+          content: Text(AppLocalizations.of(dialogContext).deleteAccountDriveWarning),
           actions: [
             TextButton(
               onPressed: () => Navigator.pop(dialogContext, false),
-              child: Text(AppLocalizations.of(dialogContext)!.deleteAccountKeepDriveCopy),
+              child: Text(AppLocalizations.of(dialogContext).deleteAccountKeepDriveCopy),
             ),
             FilledButton(
               onPressed: () => Navigator.pop(dialogContext, true),
-              child: Text(AppLocalizations.of(dialogContext)!.delete),
+              child: Text(AppLocalizations.of(dialogContext).delete),
             ),
           ],
         ),
@@ -250,7 +249,7 @@ class _AccountScreenState extends State<AccountScreen> {
         deleteDriveCopy: deleteDriveCopy,
       );
       if (mounted) {
-        final l10n = AppLocalizations.of(context)!;
+        final l10n = AppLocalizations.of(context);
         ScaffoldMessenger.of(context).showSnackBar(
           SnackBar(
             content: Text(
@@ -263,14 +262,14 @@ class _AccountScreenState extends State<AccountScreen> {
     } on Exception catch (error) {
       if (!mounted) return;
       ScaffoldMessenger.of(context).showSnackBar(
-        SnackBar(content: Text('${AppLocalizations.of(context)!.deleteAccountError}: $error')),
+        SnackBar(content: Text('${AppLocalizations.of(context).deleteAccountError}: $error')),
       );
     }
   }
 
   @override
   Widget build(BuildContext context) {
-    final l10n = AppLocalizations.of(context)!;
+    final l10n = AppLocalizations.of(context);
     final profile = repository.profile;
     final driveAccount = repository.driveAccount;
 
@@ -367,7 +366,7 @@ class _AccountScreenState extends State<AccountScreen> {
                     repository.syncError ??
                         (driveAccount == null
                             ? l10n.driveNotConnected
-                            : l10n.driveAccount(driveAccount!.email)),
+                            : l10n.driveAccount(driveAccount.email)),
                   ),
                 ),
                 Padding(

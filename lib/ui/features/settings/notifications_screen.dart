@@ -1,8 +1,6 @@
 import 'dart:io';
 
 import 'package:flutter/material.dart';
-import 'package:flutter_local_notifications/flutter_local_notifications.dart';
-import 'package:go_router/go_router.dart';
 
 import '../../../data/repositories/readlog_repository.dart';
 import '../../../data/services/reading_reminder_service.dart';
@@ -55,7 +53,7 @@ class _NotificationsScreenState extends State<NotificationsScreen> {
     );
     if (mounted) {
       ScaffoldMessenger.of(context).showSnackBar(
-        SnackBar(content: Text(AppLocalizations.of(context)!.settingsSaved)),
+        SnackBar(content: Text(AppLocalizations.of(context).settingsSaved)),
       );
     }
   }
@@ -65,7 +63,7 @@ class _NotificationsScreenState extends State<NotificationsScreen> {
     if (!mounted) return granted;
     if (!granted) {
       ScaffoldMessenger.of(context).showSnackBar(
-        SnackBar(content: Text(AppLocalizations.of(context)!.notificationsPermissionDenied)),
+        SnackBar(content: Text(AppLocalizations.of(context).notificationsPermissionDenied)),
       );
     }
     return granted;
@@ -75,15 +73,14 @@ class _NotificationsScreenState extends State<NotificationsScreen> {
     final abierto = await openBatteryOptimizationSettings();
     if (!abierto && mounted) {
       ScaffoldMessenger.of(context).showSnackBar(
-        SnackBar(content: Text(AppLocalizations.of(context)!.batterySettingsError)),
+        SnackBar(content: Text(AppLocalizations.of(context).batterySettingsError)),
       );
     }
   }
 
   @override
   Widget build(BuildContext context) {
-    final l10n = AppLocalizations.of(context)!;
-    final settings = repository.settings;
+    final l10n = AppLocalizations.of(context);
 
     // En Windows, mostrar aviso
     if (!Platform.isAndroid) {

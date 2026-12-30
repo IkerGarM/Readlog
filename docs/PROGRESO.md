@@ -589,3 +589,17 @@ Rama de trabajo: `main`. Cada tarea se entrega como un `.patch` desde `origin/ma
 - **UI:** nueva pantalla `/settings/language` («Idioma») con `RadioGroup` Español/English que guarda `localeCode` en ajustes (se sincroniza con Drive). La fila «Idioma» del índice ya no abre «Próximamente».
 - **Catálogos (J5b):** los textos fijos de `catalogs.dart` (géneros, velocidades de lectura, maderas, buckets de páginas, hitos, estados de sync, etiquetas de fuentes) se muestran traducidos mediante `lib/l10n/catalog_labels.dart` (`localizedLabel(context)` + helpers). **Los valores guardados en la base de datos no cambian**: géneros, presets y ajustes siguen en español; solo cambia lo que se ve.
 - **Tests:** `arb_keys_test.dart` gana el test de paridad ES/EN (mismas claves, sin `@`); `language_settings_test.dart` nuevo (locale en caliente); `settings_test.dart` fija `locale: es` y saca «language» de la lista de «Próximamente». `flutter test` 257 en verde; `flutter analyze` solo infos preexistentes.
+
+### J15 — Ayuda e información (completo)
+
+- **Estado:** [!] Hecho — pendiente de validación en dispositivo.
+- **Commit:** `452ef55`.
+- **Cambio:** se añadieron `assets/legal/privacy.md`, `assets/legal/terms.md` (copiados de los textos publicados, sin frontmatter YAML) y `assets/changelog.md`, registrados en `pubspec.yaml`. Nuevas pantallas `TipsSettingsScreen` (guías cortas con botón «Ir a»), `SuggestionsSettingsScreen` (enlace a incidencias de GitHub con `url_launcher`) y `MarkdownAssetScreen` (reutilizada para Actualizaciones anteriores, Términos y Política de privacidad). Rutas `/settings/tips`, `/settings/previous-updates`, `/settings/suggestions`, `/settings/terms` y `/settings/privacy` conectadas en `settings_routes.dart` y `settings_search_index.dart`.
+- **ARB:** claves ES/EN añadidas en `app_es.arb` y `app_en.arb`; `flutter gen-l10n` regenerado.
+- **Pruebas:** `test/widget/help_info_settings_test.dart` (3 casos) y `test/unit/arb_keys_test.dart` (2 casos): `flutter test` **5/5 en verde**. `flutter analyze --no-fatal-infos`: 0 errores, 0 warnings nuevos.
+
+### Limpieza de warnings del analizador
+
+- **Estado:** [x] Hecho y verificado.
+- **Cambio:** eliminados los 40 `warning` del analizador (imports sin usar, variable `settings` sin usar en `notifications_screen.dart` y operadores `!` innecesarios en `AppLocalizations.of(...)` / `driveAccount`) en `account_screen.dart`, `kobo_sync_screen.dart`, `notifications_screen.dart` y `test/widget/language_settings_test.dart`.
+- **Verificación:** `flutter analyze --no-fatal-infos` pasó de 209 a **169 issues** (0 errores, 0 warnings; solo `infos`/deprecaciones de `material.dart`); `flutter test test/widget/account_screen_test.dart test/widget/language_settings_test.dart --reporter compact` **5/5 en verde**.

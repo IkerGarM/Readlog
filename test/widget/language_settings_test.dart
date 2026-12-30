@@ -37,7 +37,7 @@ void main() {
           body: ListenableBuilder(
             listenable: repository,
             builder: (context, _) => Text(
-              AppLocalizations.of(context)!.settings,
+              AppLocalizations.of(context).settings,
             ),
           ),
         ),
