@@ -2252,5 +2252,21 @@
   "milestoneStreakUnit": "days",
   "milestoneEpicBooksTitle": "Epic books",
   "milestoneEpicBooksDesc": "Finish books of 500 pages or more.",
-  "milestoneEpicBooksUnit": "books"
+  "milestoneEpicBooksUnit": "books",
+  "helpGoTo": "Go to",
+  "helpLoadError": "Could not load this document.",
+  "tipsIntro": "Quick guides to get the most out of Readlog.",
+  "tipShelfTitle": "Organize your shelf",
+  "tipShelfBody": "Customize wood, lighting, wall backdrop, and add decorations on the shelves with edit mode.",
+  "tipEbooksTitle": "Read EPUB and PDF in the app",
+  "tipEbooksBody": "Attach local files or search free books from Gutenberg, Open Library, and Internet Archive.",
+  "tipSyncTitle": "Sync with Google Drive",
+  "tipSyncBody": "Connect your Google account to keep your library in sync across Android and Windows with no custom server.",
+  "tipBackupTitle": "Back up your data",
+  "tipBackupBody": "Export a full ZIP backup or import your reads from Goodreads, StoryGraph, Bookmory, or Kobo.",
+  "tipRemindersTitle": "Set reading reminders",
+  "tipRemindersBody": "Choose the days and time to receive weekly reminders and your monthly summary.",
+  "suggestionsIntro": "Have an idea or found a bug? Open an issue in the Readlog repository on GitHub.",
+  "suggestionsOpenButton": "Open issues on GitHub",
+  "suggestionsOpenError": "Could not open the link in the browser."
 }

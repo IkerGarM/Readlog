@@ -2,6 +2,7 @@ import 'package:go_router/go_router.dart';
 
 import '../../../data/repositories/readlog_repository.dart';
 import '../../../data/services/reading_reminder_service.dart';
+import '../../../l10n/context_localizations.dart';
 import 'about_screen.dart';
 import 'account_screen.dart';
 import 'background_settings_screen.dart';
@@ -14,6 +15,7 @@ import 'home_widgets_settings_screen.dart';
 import 'import_export_settings_screen.dart';
 import 'kobo_sync_screen.dart';
 import 'language_settings_screen.dart';
+import 'markdown_asset_screen.dart';
 import 'notifications_screen.dart';
 import 'profile_design_screen.dart';
 import 'reading_speed_settings_screen.dart';
@@ -22,8 +24,10 @@ import 'settings_placeholder_screen.dart';
 import 'settings_screen.dart';
 import 'shelf_settings_screen.dart';
 import 'shelves_settings_screen.dart';
+import 'suggestions_screen.dart';
 import 'sync_settings_screen.dart';
 import 'theme_settings_screen.dart';
+import 'tips_screen.dart';
 
 /// Rutas `/settings` y sus subpantallas. `app.dart` solo las registra.
 List<GoRoute> settingsRoutes({
@@ -119,6 +123,35 @@ List<GoRoute> settingsRoutes({
       GoRoute(
         path: 'about',
         builder: (_, _) => AboutScreen(appVersionLoader: appVersionLoader),
+      ),
+      GoRoute(
+        path: 'tips',
+        builder: (_, _) => const TipsSettingsScreen(),
+      ),
+      GoRoute(
+        path: 'previous-updates',
+        builder: (context, _) => MarkdownAssetScreen(
+          title: context.l10n.settingsPreviousUpdates,
+          assetPath: 'assets/changelog.md',
+        ),
+      ),
+      GoRoute(
+        path: 'suggestions',
+        builder: (_, _) => const SuggestionsSettingsScreen(),
+      ),
+      GoRoute(
+        path: 'terms',
+        builder: (context, _) => MarkdownAssetScreen(
+          title: context.l10n.settingsTerms,
+          assetPath: 'assets/legal/terms.md',
+        ),
+      ),
+      GoRoute(
+        path: 'privacy',
+        builder: (context, _) => MarkdownAssetScreen(
+          title: context.l10n.settingsPrivacy,
+          assetPath: 'assets/legal/privacy.md',
+        ),
       ),
       GoRoute(
         path: 'shelves',

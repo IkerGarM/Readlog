@@ -98,6 +98,8 @@ flutter:
     - assets/decorations/
     - assets/shelf/
     - assets/fondos/
+    - assets/legal/
+    - assets/changelog.md
 
   # To add assets to your application, add an assets section, like this:
   # assets:

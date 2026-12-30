@@ -7204,6 +7204,102 @@ abstract class AppLocalizations {
   /// In es, this message translates to:
   /// **'libros'**
   String get milestoneEpicBooksUnit;
+
+  /// No description provided for @helpGoTo.
+  ///
+  /// In es, this message translates to:
+  /// **'Ir a'**
+  String get helpGoTo;
+
+  /// No description provided for @helpLoadError.
+  ///
+  /// In es, this message translates to:
+  /// **'No se pudo cargar este documento.'**
+  String get helpLoadError;
+
+  /// No description provided for @tipsIntro.
+  ///
+  /// In es, this message translates to:
+  /// **'Guías rápidas para sacar partido a Readlog.'**
+  String get tipsIntro;
+
+  /// No description provided for @tipShelfTitle.
+  ///
+  /// In es, this message translates to:
+  /// **'Organiza tu estantería'**
+  String get tipShelfTitle;
+
+  /// No description provided for @tipShelfBody.
+  ///
+  /// In es, this message translates to:
+  /// **'Personaliza madera, luz, fondo de pared y añade decoraciones en las baldas con el modo edición.'**
+  String get tipShelfBody;
+
+  /// No description provided for @tipEbooksTitle.
+  ///
+  /// In es, this message translates to:
+  /// **'Lee EPUB y PDF en la app'**
+  String get tipEbooksTitle;
+
+  /// No description provided for @tipEbooksBody.
+  ///
+  /// In es, this message translates to:
+  /// **'Adjunta tus archivos locales o busca libros gratuitos en Gutenberg, Open Library e Internet Archive.'**
+  String get tipEbooksBody;
+
+  /// No description provided for @tipSyncTitle.
+  ///
+  /// In es, this message translates to:
+  /// **'Sincroniza con Google Drive'**
+  String get tipSyncTitle;
+
+  /// No description provided for @tipSyncBody.
+  ///
+  /// In es, this message translates to:
+  /// **'Conecta tu cuenta de Google para mantener tu biblioteca al día entre Android y Windows sin servidor propio.'**
+  String get tipSyncBody;
+
+  /// No description provided for @tipBackupTitle.
+  ///
+  /// In es, this message translates to:
+  /// **'Haz copias de seguridad'**
+  String get tipBackupTitle;
+
+  /// No description provided for @tipBackupBody.
+  ///
+  /// In es, this message translates to:
+  /// **'Exporta un archivo ZIP completo o importa tus lecturas desde Goodreads, StoryGraph, Bookmory o Kobo.'**
+  String get tipBackupBody;
+
+  /// No description provided for @tipRemindersTitle.
+  ///
+  /// In es, this message translates to:
+  /// **'Configura recordatorios'**
+  String get tipRemindersTitle;
+
+  /// No description provided for @tipRemindersBody.
+  ///
+  /// In es, this message translates to:
+  /// **'Elige los días y la hora para recibir avisos semanales y tu resumen mensual.'**
+  String get tipRemindersBody;
+
+  /// No description provided for @suggestionsIntro.
+  ///
+  /// In es, this message translates to:
+  /// **'¿Tienes una idea o encontraste un error? Abre una incidencia en el repositorio de Readlog en GitHub.'**
+  String get suggestionsIntro;
+
+  /// No description provided for @suggestionsOpenButton.
+  ///
+  /// In es, this message translates to:
+  /// **'Abrir incidencias en GitHub'**
+  String get suggestionsOpenButton;
+
+  /// No description provided for @suggestionsOpenError.
+  ///
+  /// In es, this message translates to:
+  /// **'No se pudo abrir el enlace en el navegador.'**
+  String get suggestionsOpenError;
 }
 
 class _AppLocalizationsDelegate

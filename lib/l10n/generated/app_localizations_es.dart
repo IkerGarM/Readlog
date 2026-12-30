@@ -4011,4 +4011,59 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get milestoneEpicBooksUnit => 'libros';
+
+  @override
+  String get helpGoTo => 'Ir a';
+
+  @override
+  String get helpLoadError => 'No se pudo cargar este documento.';
+
+  @override
+  String get tipsIntro => 'Guías rápidas para sacar partido a Readlog.';
+
+  @override
+  String get tipShelfTitle => 'Organiza tu estantería';
+
+  @override
+  String get tipShelfBody =>
+      'Personaliza madera, luz, fondo de pared y añade decoraciones en las baldas con el modo edición.';
+
+  @override
+  String get tipEbooksTitle => 'Lee EPUB y PDF en la app';
+
+  @override
+  String get tipEbooksBody =>
+      'Adjunta tus archivos locales o busca libros gratuitos en Gutenberg, Open Library e Internet Archive.';
+
+  @override
+  String get tipSyncTitle => 'Sincroniza con Google Drive';
+
+  @override
+  String get tipSyncBody =>
+      'Conecta tu cuenta de Google para mantener tu biblioteca al día entre Android y Windows sin servidor propio.';
+
+  @override
+  String get tipBackupTitle => 'Haz copias de seguridad';
+
+  @override
+  String get tipBackupBody =>
+      'Exporta un archivo ZIP completo o importa tus lecturas desde Goodreads, StoryGraph, Bookmory o Kobo.';
+
+  @override
+  String get tipRemindersTitle => 'Configura recordatorios';
+
+  @override
+  String get tipRemindersBody =>
+      'Elige los días y la hora para recibir avisos semanales y tu resumen mensual.';
+
+  @override
+  String get suggestionsIntro =>
+      '¿Tienes una idea o encontraste un error? Abre una incidencia en el repositorio de Readlog en GitHub.';
+
+  @override
+  String get suggestionsOpenButton => 'Abrir incidencias en GitHub';
+
+  @override
+  String get suggestionsOpenError =>
+      'No se pudo abrir el enlace en el navegador.';
 }

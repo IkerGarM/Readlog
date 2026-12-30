@@ -27,6 +27,11 @@ abstract final class SettingsRoutes {
   static const notifications = '/settings/notifications';
   static const koboSync = '/settings/kobo-sync';
   static const about = '/settings/about';
+  static const tips = '/settings/tips';
+  static const previousUpdates = '/settings/previous-updates';
+  static const suggestions = '/settings/suggestions';
+  static const terms = '/settings/terms';
+  static const privacy = '/settings/privacy';
   static const homeWidgets = '/settings/home-widgets';
   static const shelves = '/settings/shelves';
   static const genres = '/settings/genres';
@@ -352,7 +357,7 @@ List<SettingsEntry> buildSettingsEntries(
       icon: Icons.lightbulb_outline,
       title: l10n.settingsTips,
       subtitle: l10n.settingsTipsSubtitle,
-      route: SettingsRoutes.soon('tips'),
+      route: SettingsRoutes.tips,
     ),
     SettingsEntry(
       id: 'previous-updates',
@@ -360,7 +365,7 @@ List<SettingsEntry> buildSettingsEntries(
       icon: Icons.history_rounded,
       title: l10n.settingsPreviousUpdates,
       subtitle: l10n.settingsPreviousUpdatesSubtitle,
-      route: SettingsRoutes.soon('previous-updates'),
+      route: SettingsRoutes.previousUpdates,
     ),
     SettingsEntry(
       id: 'suggestions',
@@ -368,7 +373,7 @@ List<SettingsEntry> buildSettingsEntries(
       icon: Icons.chat_bubble_outline,
       title: l10n.settingsSuggestions,
       subtitle: l10n.settingsSuggestionsSubtitle,
-      route: SettingsRoutes.soon('suggestions'),
+      route: SettingsRoutes.suggestions,
     ),
     SettingsEntry(
       id: 'about',
@@ -384,7 +389,7 @@ List<SettingsEntry> buildSettingsEntries(
       icon: Icons.description_outlined,
       title: l10n.settingsTerms,
       subtitle: l10n.settingsTermsSubtitle,
-      route: SettingsRoutes.soon('terms'),
+      route: SettingsRoutes.terms,
     ),
     SettingsEntry(
       id: 'privacy',
@@ -392,7 +397,7 @@ List<SettingsEntry> buildSettingsEntries(
       icon: Icons.privacy_tip_outlined,
       title: l10n.settingsPrivacy,
       subtitle: l10n.settingsPrivacySubtitle,
-      route: SettingsRoutes.soon('privacy'),
+      route: SettingsRoutes.privacy,
     ),
 
     // Ajustes que viven dentro de una subpantalla.

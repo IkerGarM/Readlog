@@ -2252,5 +2252,21 @@
   "milestoneStreakUnit": "días",
   "milestoneEpicBooksTitle": "Libros épicos",
   "milestoneEpicBooksDesc": "Termina libros de 500 páginas o más.",
-  "milestoneEpicBooksUnit": "libros"
+  "milestoneEpicBooksUnit": "libros",
+  "helpGoTo": "Ir a",
+  "helpLoadError": "No se pudo cargar este documento.",
+  "tipsIntro": "Guías rápidas para sacar partido a Readlog.",
+  "tipShelfTitle": "Organiza tu estantería",
+  "tipShelfBody": "Personaliza madera, luz, fondo de pared y añade decoraciones en las baldas con el modo edición.",
+  "tipEbooksTitle": "Lee EPUB y PDF en la app",
+  "tipEbooksBody": "Adjunta tus archivos locales o busca libros gratuitos en Gutenberg, Open Library e Internet Archive.",
+  "tipSyncTitle": "Sincroniza con Google Drive",
+  "tipSyncBody": "Conecta tu cuenta de Google para mantener tu biblioteca al día entre Android y Windows sin servidor propio.",
+  "tipBackupTitle": "Haz copias de seguridad",
+  "tipBackupBody": "Exporta un archivo ZIP completo o importa tus lecturas desde Goodreads, StoryGraph, Bookmory o Kobo.",
+  "tipRemindersTitle": "Configura recordatorios",
+  "tipRemindersBody": "Elige los días y la hora para recibir avisos semanales y tu resumen mensual.",
+  "suggestionsIntro": "¿Tienes una idea o encontraste un error? Abre una incidencia en el repositorio de Readlog en GitHub.",
+  "suggestionsOpenButton": "Abrir incidencias en GitHub",
+  "suggestionsOpenError": "No se pudo abrir el enlace en el navegador."
 }
