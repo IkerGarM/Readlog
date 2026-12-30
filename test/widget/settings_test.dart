@@ -15,14 +15,17 @@ import 'package:readlog/ui/features/settings/background_settings_screen.dart';
 import 'package:readlog/ui/features/settings/catalog_keys_settings_screen.dart';
 import 'package:readlog/ui/features/settings/cover_colors_screen.dart';
 import 'package:readlog/ui/features/settings/import_export_settings_screen.dart';
+import 'package:readlog/ui/features/settings/markdown_asset_screen.dart';
 import 'package:readlog/ui/features/settings/profile_design_screen.dart';
 import 'package:readlog/ui/features/settings/reading_speed_settings_screen.dart';
 import 'package:readlog/ui/features/settings/settings_placeholder_screen.dart';
 import 'package:readlog/ui/features/settings/settings_routes.dart';
 import 'package:readlog/ui/features/settings/settings_screen.dart';
 import 'package:readlog/ui/features/settings/shelf_settings_screen.dart';
+import 'package:readlog/ui/features/settings/suggestions_screen.dart';
 import 'package:readlog/ui/features/settings/sync_settings_screen.dart';
 import 'package:readlog/ui/features/settings/theme_settings_screen.dart';
+import 'package:readlog/ui/features/settings/tips_screen.dart';
 
 void main() {
   testWidgets('about shows the real app version', (tester) async {
@@ -68,6 +71,11 @@ void main() {
       'reading-speed': ReadingSpeedSettingsScreen,
       'profile-design': ProfileDesignScreen,
       'cover-colors': CoverColorsScreen,
+      'tips': TipsSettingsScreen,
+      'previous-updates': MarkdownAssetScreen,
+      'suggestions': SuggestionsSettingsScreen,
+      'terms': MarkdownAssetScreen,
+      'privacy': MarkdownAssetScreen,
     };
     for (final entry in screens.entries) {
       final row = find.byKey(ValueKey('settings-row-${entry.key}'));
@@ -92,14 +100,7 @@ void main() {
     await tester.pumpWidget(_settingsApp(repository));
     await tester.pumpAndSettle();
 
-    for (final id in [
-      'summaries',
-      'tips',
-      'previous-updates',
-      'suggestions',
-      'terms',
-      'privacy',
-    ]) {
+    for (final id in ['summaries']) {
       final row = find.byKey(ValueKey('settings-row-$id'));
       expect(row, findsOneWidget, reason: 'falta la fila $id');
       await tester.tap(row);

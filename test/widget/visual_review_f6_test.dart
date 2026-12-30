@@ -11,6 +11,7 @@ import 'package:readlog/domain/models/shelf.dart';
 import 'package:readlog/l10n/generated/app_localizations.dart';
 import 'package:readlog/ui/core/theme/readlog_theme.dart';
 import 'package:readlog/ui/features/library/library_screen.dart';
+import 'package:readlog/ui/features/settings/settings_screen.dart';
 
 Widget _wrapApp(Widget home, AppSettings settings) => MaterialApp(
   theme: ReadlogTheme.buildTheme(settings),
@@ -121,6 +122,55 @@ void main() {
             tester.takeException(),
             isNull,
             reason: 'desborde o error en $sizeName / $themeName',
+          );
+        }
+      }
+      addTearDown(tester.view.resetPhysicalSize);
+      addTearDown(tester.view.resetDevicePixelRatio);
+    },
+  );
+
+  testWidgets(
+    'Configuración sin desbordes en móvil, tablet y escritorio (claro y oscuro)',
+    (tester) async {
+      final database = AppDatabase(NativeDatabase.memory());
+      final repository = ReadlogRepository(database: database);
+      addTearDown(() async {
+        repository.dispose();
+        await tester.runAsync(database.close);
+      });
+      await tester.runAsync(repository.reloadAll);
+
+      const sizes = [
+        (Size(360, 640), 'móvil'),
+        (Size(768, 1024), 'tablet'),
+        (Size(1280, 800), 'escritorio'),
+      ];
+      const themes = [('midnight', 'oscuro'), ('parchment', 'claro')];
+
+      for (final (size, sizeName) in sizes) {
+        tester.view.physicalSize = size;
+        tester.view.devicePixelRatio = 1.0;
+        for (final (preset, themeName) in themes) {
+          await tester.runAsync(() async {
+            await repository.updateSettings(
+              repository.settings.copyWith(themePreset: preset),
+            );
+          });
+          await tester.pumpWidget(
+            _wrapApp(
+              SettingsScreen(
+                repository: repository,
+                appVersionLoader: () async => '1.0.0',
+              ),
+              repository.settings,
+            ),
+          );
+          await tester.pumpAndSettle();
+          expect(
+            tester.takeException(),
+            isNull,
+            reason: 'desborde o error en Configuración $sizeName / $themeName',
           );
         }
       }

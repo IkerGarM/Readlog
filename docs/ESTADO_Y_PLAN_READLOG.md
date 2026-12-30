@@ -121,11 +121,14 @@ Estados: `[ ]` pendiente, `[x]` hecho y verificado, `[!]` hecho en lo posible, f
   - Nuevas pantallas `TipsSettingsScreen` (guías cortas con botón «Ir a»), `SuggestionsSettingsScreen` (enlace a incidencias de GitHub con `url_launcher`) y `MarkdownAssetScreen` (reutilizada para Actualizaciones anteriores, Términos y Política de privacidad).
   - Pruebas: `help_info_settings_test.dart` + `arb_keys_test.dart` (5/5 en verde). `flutter analyze --no-fatal-infos`: 0 errores, 0 warnings (169 `infos` tras la limpieza de warnings en `account_screen.dart`, `kobo_sync_screen.dart`, `notifications_screen.dart` y `language_settings_test.dart`).
 
+- **J16 Cierre de Configuración** (29 dic; validado en suite automatizada):
+  - `settings_test.dart` actualizado tras J15 (solo `summaries` sigue en «Próximamente»), `settings_search_index_test.dart` ampliado a todas las rutas de `/settings`, y `visual_review_f6_test.dart` ampliado con el barrido de `SettingsScreen` en 360×640, 768×1024 y 1280×800 (claro y oscuro). 17/17 pruebas en verde.
+
 ## 5. Pendiente
 
 | Orden | Tarea | Qué incluye | Listo cuando | Requiere |
 |---|---|---|---|---|
-| 7 | **J16 Cierre de Configuración** | Buscador con todas las filas y subpantallas, prueba de ruta por fila, barrido de desbordes a 360, 768 y 1280 px con tema claro y oscuro (ampliar `visual_review_f6_test.dart`), sin claves ARB huérfanas ni textos en un idioma distinto al elegido. Actualizar este documento. | `flutter analyze --no-fatal-infos` y `flutter test` pasan; si falta revisión humana, `[!]` con entrada en sección 6. | Después de J5–J15 |
+| 8 | **H1 Onboarding** | Solo la primera vez, se puede omitir y repetir desde Configuración. Siete pasos: bienvenida; nombre; ritmo y duración de sesión; hora del recordatorio con permiso; meta anual de libros; "qué estás leyendo ahora"; estilo de estantería. Guarda en perfil, metas y recordatorios existentes. | Aparece solo la primera vez, los datos persisten y hay pruebas de widget. | Después de J5–J16 e I1; antes de L1–L3 |
 | 8 | **H1 Onboarding** | Solo la primera vez, se puede omitir y repetir desde Configuración. Siete pasos: bienvenida; nombre; ritmo y duración de sesión; hora del recordatorio con permiso; meta anual de libros; "qué estás leyendo ahora"; estilo de estantería. Guarda en perfil, metas y recordatorios existentes. | Aparece solo la primera vez, los datos persisten y hay pruebas de widget. | Después de J5–J16 e I1; antes de L1–L3 |
 | [x] | C13 Kobo real | Probar valoración, progreso y anotaciones con `KoboReader.sqlite`. | Hecho: probado con `KoboReader.sqlite`. | — |
 | [x] | C14 Lector USB | Probar en Windows con un lector tipo teclado; desconectarlo y verificar entrada manual. | Hecho: ISBN escaneado busca el libro con lector físico. | — |

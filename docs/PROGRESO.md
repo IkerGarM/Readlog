@@ -603,3 +603,9 @@ Rama de trabajo: `main`. Cada tarea se entrega como un `.patch` desde `origin/ma
 - **Estado:** [x] Hecho y verificado.
 - **Cambio:** eliminados los 40 `warning` del analizador (imports sin usar, variable `settings` sin usar en `notifications_screen.dart` y operadores `!` innecesarios en `AppLocalizations.of(...)` / `driveAccount`) en `account_screen.dart`, `kobo_sync_screen.dart`, `notifications_screen.dart` y `test/widget/language_settings_test.dart`.
 - **Verificación:** `flutter analyze --no-fatal-infos` pasó de 209 a **169 issues** (0 errores, 0 warnings; solo `infos`/deprecaciones de `material.dart`); `flutter test test/widget/account_screen_test.dart test/widget/language_settings_test.dart --reporter compact` **5/5 en verde**.
+
+### J16 — Cierre de Configuración
+
+- **Estado:** [x] Hecho y verificado.
+- **Cambio:** `test/widget/settings_test.dart` actualizado tras J15 (`tips`, `previous-updates`, `suggestions`, `terms` y `privacy` verifican sus pantallas reales; solo `summaries` sigue en «Próximamente»). `test/unit/settings_search_index_test.dart` amplía la comprobación de unicidad y prefijo `/settings` a todas las rutas nuevas. `test/widget/visual_review_f6_test.dart` añade el barrido de desbordes para `SettingsScreen` en 360×640, 768×1024 y 1280×800 con tema claro (`parchment`) y oscuro (`midnight`).
+- **Verificación:** `flutter test test/widget/settings_test.dart test/unit/settings_search_index_test.dart test/widget/visual_review_f6_test.dart test/unit/arb_keys_test.dart --reporter compact` **17/17 en verde**.
